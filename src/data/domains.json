@@ -1,0 +1,7765 @@
+{
+  "प्राणी/Animals": [
+    {
+      "english": "bandicoot",
+      "madiya_latin": "gusī",
+      "marathi": "घूस",
+      "madiya_dev": "गुसी",
+      "linkId": 2919
+    },
+    {
+      "english": "bat",
+      "madiya_latin": "gable",
+      "marathi": "वटवाघूळ",
+      "madiya_dev": "गबले",
+      "linkId": 2851
+    },
+    {
+      "english": "bear",
+      "madiya_latin": "eḍjū",
+      "marathi": "अस्वल",
+      "madiya_dev": "एडजू",
+      "linkId": 501
+    },
+    {
+      "english": "buffalo",
+      "madiya_latin": "barre",
+      "marathi": "म्हैस",
+      "madiya_dev": "बर्रे",
+      "linkId": 1990
+    },
+    {
+      "english": "buffalo",
+      "madiya_latin": "ermī",
+      "marathi": "म्हैस",
+      "madiya_dev": "एरमी",
+      "linkId": null
+    },
+    {
+      "english": "bull, ox",
+      "madiya_latin": "koṃdā",
+      "marathi": "बैल",
+      "madiya_dev": "कोंदा",
+      "linkId": 1073
+    },
+    {
+      "english": "calf",
+      "madiya_latin": "paḍḍāpiyo",
+      "marathi": "वासरू, कालवड",
+      "madiya_dev": "पड्डापियो",
+      "linkId": 1585
+    },
+    {
+      "english": "calf",
+      "madiya_latin": "piyo",
+      "marathi": "वासरू, कालवड",
+      "madiya_dev": "पियो",
+      "linkId": 1717
+    },
+    {
+      "english": "camel",
+      "madiya_latin": "laṭbeṭe",
+      "marathi": "उंट",
+      "madiya_dev": "लटबेटे",
+      "linkId": 2556
+    },
+    {
+      "english": "cat",
+      "madiya_latin": "pūsāl",
+      "marathi": "मांजर",
+      "madiya_dev": "पूसाल",
+      "linkId": 1826
+    },
+    {
+      "english": "chameleon",
+      "madiya_latin": "neynoṃje",
+      "marathi": "रंग बदलणारा सरडा",
+      "madiya_dev": "नेयनोंजे",
+      "linkId": 3134
+    },
+    {
+      "english": "cobra",
+      "madiya_latin": "naitaras",
+      "marathi": "नाग",
+      "madiya_dev": "नैतरस",
+      "linkId": 3159
+    },
+    {
+      "english": "cow",
+      "madiya_latin": "paḍḍā",
+      "marathi": "गाय",
+      "madiya_dev": "पड्डा",
+      "linkId": 1584
+    },
+    {
+      "english": "cow",
+      "madiya_latin": "mure",
+      "marathi": "गाय",
+      "madiya_dev": "मुरे",
+      "linkId": 2381
+    },
+    {
+      "english": "crab",
+      "madiya_latin": "eṭe",
+      "marathi": "खेकडा",
+      "madiya_dev": "एटे",
+      "linkId": 498
+    },
+    {
+      "english": "crocodile",
+      "madiya_latin": "mogur",
+      "marathi": "मगर",
+      "madiya_dev": "मोगुर",
+      "linkId": 2429
+    },
+    {
+      "english": "deer",
+      "madiya_latin": "māv",
+      "marathi": "हरिण",
+      "madiya_dev": "माव",
+      "linkId": 2263
+    },
+    {
+      "english": "deer",
+      "madiya_latin": "luppī",
+      "marathi": "हरिण",
+      "madiya_dev": "लुप्पी",
+      "linkId": 2585
+    },
+    {
+      "english": "dog",
+      "madiya_latin": "nayyū",
+      "marathi": "कुत्रा",
+      "madiya_dev": "नय्यू",
+      "linkId": 3004
+    },
+    {
+      "english": "donkey",
+      "madiya_latin": "gāḍdī",
+      "marathi": "गाढव",
+      "madiya_dev": "गाडदी",
+      "linkId": 2861
+    },
+    {
+      "english": "elephant",
+      "madiya_latin": "enī",
+      "marathi": "हत्ती",
+      "madiya_dev": "एनी",
+      "linkId": 518
+    },
+    {
+      "english": "fox",
+      "madiya_latin": "koyle",
+      "marathi": "कोल्हा",
+      "madiya_dev": "कोयले",
+      "linkId": 1045
+    },
+    {
+      "english": "frog",
+      "madiya_latin": "paṃḍe",
+      "marathi": "बेडूक",
+      "madiya_dev": "पंडे",
+      "linkId": 1638
+    },
+    {
+      "english": "goat- kid",
+      "madiya_latin": "pāṭūmpiyo",
+      "marathi": "शेळीचे पिल्लू",
+      "madiya_dev": "पाटूमपियो",
+      "linkId": 1648
+    },
+    {
+      "english": "he-goat",
+      "madiya_latin": "bokḍā",
+      "marathi": "बोकड",
+      "madiya_dev": "बोकडा",
+      "linkId": 2143
+    },
+    {
+      "english": "horse",
+      "madiya_latin": "koḍā",
+      "marathi": "घोडा",
+      "madiya_dev": "कोडा",
+      "linkId": 1029
+    },
+    {
+      "english": "hyena",
+      "madiya_latin": "goṃdre",
+      "marathi": "तरस",
+      "madiya_dev": "गोंदरे",
+      "linkId": 2980
+    },
+    {
+      "english": "Indian bison",
+      "madiya_latin": "permāvū",
+      "marathi": "गवा",
+      "madiya_dev": "पेरमावू",
+      "linkId": 1850
+    },
+    {
+      "english": "Indian giant squirrel",
+      "madiya_latin": "varse",
+      "marathi": "देवखार, शेकरू",
+      "madiya_dev": "वर्से",
+      "linkId": 2685
+    },
+    {
+      "english": "krait- a poisonous snake",
+      "madiya_latin": "naɣkākalle",
+      "marathi": "मण्यार- विषारी साप",
+      "madiya_dev": "नग़काकल्ले",
+      "linkId": 2988
+    },
+    {
+      "english": "leopard",
+      "madiya_latin": "nyeɣāl",
+      "marathi": "बिबट्या",
+      "madiya_dev": "न्येग़ाल",
+      "linkId": 3190
+    },
+    {
+      "english": "lizard",
+      "madiya_latin": "ānāḍokke",
+      "marathi": "सरडा",
+      "madiya_dev": "आनाडोक्के",
+      "linkId": 201
+    },
+    {
+      "english": "lizard",
+      "madiya_latin": "ḍokke",
+      "marathi": "सरडा, पाल",
+      "madiya_dev": "डोक्के",
+      "linkId": 1182
+    },
+    {
+      "english": "male calf",
+      "madiya_latin": "kurrā",
+      "marathi": "(गायीचा) गोऱ्हा",
+      "madiya_dev": "कुर्रा",
+      "linkId": 932
+    },
+    {
+      "english": "male calf",
+      "madiya_latin": "kurrāpiyo",
+      "marathi": "(गायीचा) गोऱ्हा",
+      "madiya_dev": "कुर्रापियो",
+      "linkId": 933
+    },
+    {
+      "english": "monitor lizard",
+      "madiya_latin": "oɣpāl",
+      "marathi": "घोरपड",
+      "madiya_dev": "ओग़पाल",
+      "linkId": 603
+    },
+    {
+      "english": "monkey",
+      "madiya_latin": "kove",
+      "marathi": "माकड",
+      "madiya_dev": "कोवे",
+      "linkId": 1058
+    },
+    {
+      "english": "monkey, langur",
+      "madiya_latin": "muṃjū",
+      "marathi": "वानर",
+      "madiya_dev": "मुंजू",
+      "linkId": 2394
+    },
+    {
+      "english": "mouse",
+      "madiya_latin": "ellū",
+      "marathi": "उंदीर",
+      "madiya_dev": "एल्लू",
+      "linkId": 563
+    },
+    {
+      "english": "ox",
+      "madiya_latin": "doyo",
+      "marathi": "बैल",
+      "madiya_dev": "दोयो",
+      "linkId": 3296
+    },
+    {
+      "english": "pangolin",
+      "madiya_latin": "jāḍūm",
+      "marathi": "खवलेमांजर",
+      "madiya_dev": "जाडूम",
+      "linkId": 1236
+    },
+    {
+      "english": "pig",
+      "madiya_latin": "paddī",
+      "marathi": "डुक्कर",
+      "madiya_dev": "पद्दी",
+      "linkId": 1591
+    },
+    {
+      "english": "pig",
+      "madiya_latin": "gino",
+      "marathi": "डुक्कर",
+      "madiya_dev": "गिनो",
+      "linkId": 2874
+    },
+    {
+      "english": "porcupine",
+      "madiya_latin": "oyyū",
+      "marathi": "साळींदर",
+      "madiya_dev": "ओय्यू",
+      "linkId": 650
+    },
+    {
+      "english": "python",
+      "madiya_latin": "māsūṃḍtaras",
+      "marathi": "अजगर",
+      "madiya_dev": "मासूंडतरस",
+      "linkId": 2266
+    },
+    {
+      "english": "rabbit",
+      "madiya_latin": "morūl",
+      "marathi": "ससा",
+      "madiya_dev": "मोरूल",
+      "linkId": 2456
+    },
+    {
+      "english": "rat",
+      "madiya_latin": "koṭīl",
+      "marathi": "एक प्रकारचा उंदीर",
+      "madiya_dev": "कोटील",
+      "linkId": 1018
+    },
+    {
+      "english": "rat snake",
+      "madiya_latin": "goḍīyāltaras",
+      "marathi": "धामण",
+      "madiya_dev": "गोडीयालतरस",
+      "linkId": 2966
+    },
+    {
+      "english": "russell’s viper",
+      "madiya_latin": "peramīltaras",
+      "marathi": "घोणस",
+      "madiya_dev": "पेरमीलतरस",
+      "linkId": 1851
+    },
+    {
+      "english": "Sambar deer",
+      "madiya_latin": "koḍḍāmāv",
+      "marathi": "सांबर",
+      "madiya_dev": "कोड्डामाव",
+      "linkId": null
+    },
+    {
+      "english": "scorpion",
+      "madiya_latin": "eṭemicco",
+      "marathi": "विंचू",
+      "madiya_dev": "एटेमिच्चो",
+      "linkId": 499
+    },
+    {
+      "english": "sheep",
+      "madiya_latin": "gorre",
+      "marathi": "मेंढी",
+      "madiya_dev": "गोर्रे",
+      "linkId": 2977
+    },
+    {
+      "english": "she-goat",
+      "madiya_latin": "erre",
+      "marathi": "शेळी, बकरी",
+      "madiya_dev": "एर्रे",
+      "linkId": 552
+    },
+    {
+      "english": "she-goat",
+      "madiya_latin": "pāṭūm",
+      "marathi": "शेळी",
+      "madiya_dev": "पाटूम",
+      "linkId": 1647
+    },
+    {
+      "english": "snake",
+      "madiya_latin": "taras",
+      "marathi": "साप",
+      "madiya_dev": "तरस",
+      "linkId": 1345
+    },
+    {
+      "english": "snake- a non- venomous snake",
+      "madiya_latin": "pālemoṃḍo",
+      "marathi": "एक बिनविषारी साप",
+      "madiya_dev": "पालेमोंडो",
+      "linkId": 1679
+    },
+    {
+      "english": "squirrel",
+      "madiya_latin": "ciṭāl",
+      "marathi": "खार",
+      "madiya_dev": "चिटाल",
+      "linkId": 1084
+    },
+    {
+      "english": "tiger",
+      "madiya_latin": "ḍuvāl",
+      "marathi": "वाघ",
+      "madiya_dev": "डुवाल",
+      "linkId": 1161
+    },
+    {
+      "english": "tiger’s cub",
+      "madiya_latin": "ḍuvālpillā",
+      "marathi": "वाघाचा बछडा",
+      "madiya_dev": "डुवालपिल्ला",
+      "linkId": 1164
+    },
+    {
+      "english": "tortoise- hard shell",
+      "madiya_latin": "koḍoɣ",
+      "marathi": "कासव (कडक पाठीचे)",
+      "madiya_dev": "कोडोग़",
+      "linkId": 1032
+    },
+    {
+      "english": "turtle",
+      "madiya_latin": "guṃḍīl",
+      "marathi": "एक प्रकारचे कासव",
+      "madiya_dev": "गुंडील",
+      "linkId": 2927
+    },
+    {
+      "english": "turtle (softshell)",
+      "madiya_latin": "emīl",
+      "marathi": "कासव (नरम)",
+      "madiya_dev": "एमील",
+      "linkId": 526
+    },
+    {
+      "english": "watersnake",
+      "madiya_latin": "pyāɣtaras",
+      "marathi": "पाणसाप",
+      "madiya_dev": "प्याग़तरस",
+      "linkId": 1975
+    },
+    {
+      "english": "wild boar",
+      "madiya_latin": "geḍāpaddī",
+      "marathi": "रानडुक्कर",
+      "madiya_dev": "गेडापद्दी",
+      "linkId": 2938
+    },
+    {
+      "english": "wild buffalo",
+      "madiya_latin": "geḍābarre",
+      "marathi": "जंगली म्हैस",
+      "madiya_dev": "गेडाबर्रे",
+      "linkId": 2939
+    },
+    {
+      "english": "wild cat",
+      "madiya_latin": "narkāl",
+      "marathi": "रानमांजर",
+      "madiya_dev": "नरकाल",
+      "linkId": 3005
+    },
+    {
+      "english": "wild dog",
+      "madiya_latin": "geḍānayyū",
+      "marathi": "रानकुत्रा",
+      "madiya_dev": "गेडानय्यू",
+      "linkId": 2937
+    },
+    {
+      "english": "wolf",
+      "madiya_latin": "loḍaṃgā",
+      "marathi": "लांडगा",
+      "madiya_dev": "लोडंगा",
+      "linkId": 2622
+    },
+    {
+      "english": "cave, den",
+      "madiya_latin": "pāṃjā",
+      "marathi": "गुहा",
+      "madiya_dev": "पांजा",
+      "linkId": 1686
+    },
+    {
+      "english": "cow dung",
+      "madiya_latin": "nāpī",
+      "marathi": "शेण",
+      "madiya_dev": "नापी",
+      "linkId": 3032
+    },
+    {
+      "english": "cow’s teat",
+      "madiya_latin": "rāvā",
+      "marathi": "गायीचे सड",
+      "madiya_dev": "रावा",
+      "linkId": 2481
+    },
+    {
+      "english": "den, nest, burrow",
+      "madiya_latin": "puttī",
+      "marathi": "वारूळ",
+      "madiya_dev": "पुत्ती",
+      "linkId": 1784
+    },
+    {
+      "english": "domestic animal",
+      "madiya_latin": "nāṭenā jānvar",
+      "marathi": "पाळीव प्राणी",
+      "madiya_dev": "नाटेना जानवर",
+      "linkId": 1238
+    },
+    {
+      "english": "elephant’s trunk",
+      "madiya_latin": "soṃḍem",
+      "marathi": "हत्तीची सोंड",
+      "madiya_dev": "सोंडेम",
+      "linkId": 1561
+    },
+    {
+      "english": "hide of an ox",
+      "madiya_latin": "koṃdātā tolā",
+      "marathi": "बैलाचे चामडे",
+      "madiya_dev": "कोंदाता तोला",
+      "linkId": 1485
+    },
+    {
+      "english": "horn of an animal",
+      "madiya_latin": "koɣ",
+      "marathi": "शिंग (प्राण्याचे)",
+      "madiya_dev": "कोग़",
+      "linkId": 1001
+    },
+    {
+      "english": "log tied around a cow’s neck",
+      "madiya_latin": "koṭlā",
+      "marathi": "गाईच्या गळ्यातील लोढणे",
+      "madiya_dev": "कोटला",
+      "linkId": 1015
+    },
+    {
+      "english": "tail",
+      "madiya_latin": "tokā",
+      "marathi": "शेपूट",
+      "madiya_dev": "तोका",
+      "linkId": 1459
+    },
+    {
+      "english": "tigers’s paw",
+      "madiya_latin": "ḍuvāltā nallā",
+      "marathi": "वाघाचा  पंजा",
+      "madiya_dev": "डुवालता नल्ला",
+      "linkId": 3010
+    },
+    {
+      "english": "tiger' whiskers",
+      "madiya_latin": "ḍuvāl misāṃg",
+      "marathi": "वाघाच्या मिशा",
+      "madiya_dev": "डुवाल मिसांग",
+      "linkId": null
+    },
+    {
+      "english": "to graze",
+      "madiya_latin": "meyanā",
+      "marathi": "चरणे",
+      "madiya_dev": "मेयना",
+      "linkId": 2409
+    },
+    {
+      "english": "to ruminate",
+      "madiya_latin": "nemur vāṭnā",
+      "marathi": "रवंथ करणे",
+      "madiya_dev": "नेमुर वाटना",
+      "linkId": 3129
+    },
+    {
+      "english": "wild animal",
+      "madiya_latin": "geḍātā jānvar",
+      "marathi": "जंगली प्राणी",
+      "madiya_dev": "गेडाता जानवर",
+      "linkId": 1239
+    }
+  ],
+  "कला/Art": [
+    {
+      "english": "a string instrument",
+      "madiya_latin": "jattūr",
+      "marathi": "एक तंतुवाद्य",
+      "madiya_dev": "जत्तूर",
+      "linkId": null
+    },
+    {
+      "english": "anklet made of small round bells generally worn while dancing",
+      "madiya_latin": "muyā",
+      "marathi": "घुंगरू",
+      "madiya_dev": "मुया",
+      "linkId": 2370
+    },
+    {
+      "english": "dance step",
+      "madiya_latin": "eṃdanā ḍākā",
+      "marathi": "नृत्यातील पदन्यास",
+      "madiya_dev": "एंदना डाका",
+      "linkId": 1142
+    },
+    {
+      "english": "drummer",
+      "madiya_latin": "pāṭāḍ",
+      "marathi": "ढोलकी वाजवणारा",
+      "madiya_dev": "पाटाड",
+      "linkId": 1645
+    },
+    {
+      "english": "flute",
+      "madiya_latin": "turuṃjī",
+      "marathi": "बासरी",
+      "madiya_dev": "तुरुंजी",
+      "linkId": 1427
+    },
+    {
+      "english": "flute",
+      "madiya_latin": "turel",
+      "marathi": "बासरी",
+      "madiya_dev": "तुरेल",
+      "linkId": 1428
+    },
+    {
+      "english": "horn (a wind instrument)",
+      "madiya_latin": "akūm",
+      "marathi": "शिंग (एक वाद्य)",
+      "madiya_dev": "अकूम",
+      "linkId": 1
+    },
+    {
+      "english": "Indian percussion instrument",
+      "madiya_latin": "ḍol",
+      "marathi": "ढोल",
+      "madiya_dev": "डोल",
+      "linkId": 1192
+    },
+    {
+      "english": "Indian tassa drum",
+      "madiya_latin": "kuṃḍuḍ",
+      "marathi": "ताशा",
+      "madiya_dev": "कुंडुड",
+      "linkId": 950
+    },
+    {
+      "english": "percussionist",
+      "madiya_latin": "ḍoliyā",
+      "marathi": "ढोल वाजवणारा वादक",
+      "madiya_dev": "डोलिया",
+      "linkId": 1199
+    },
+    {
+      "english": "song",
+      "madiya_latin": "pāṭā",
+      "marathi": "गाणे",
+      "madiya_dev": "पाटा",
+      "linkId": 1644
+    },
+    {
+      "english": "stick used to play (/beat) the Indian tassa drum",
+      "madiya_latin": "baḍagā",
+      "marathi": "ताशा वाजविण्याची काठी",
+      "madiya_dev": "बडगा",
+      "linkId": 1983
+    },
+    {
+      "english": "story",
+      "madiya_latin": "piṭo",
+      "marathi": "गोष्ट",
+      "madiya_dev": "पिटो",
+      "linkId": 1706
+    },
+    {
+      "english": "to carve, to chip,  to file",
+      "madiya_latin": "cekkanā (/cekanā)",
+      "marathi": "(लाकूड) तासणे",
+      "madiya_dev": "चेक्कना (/चेकना)",
+      "linkId": null
+    },
+    {
+      "english": "to carve stone, wood",
+      "madiya_latin": "kornā",
+      "marathi": "कोरणे (दगड, लाकूड)",
+      "madiya_dev": "कोरना",
+      "linkId": 1048
+    },
+    {
+      "english": "to dance",
+      "madiya_latin": "eṃdanā",
+      "marathi": "नाचणे",
+      "madiya_dev": "एंदना",
+      "linkId": 581
+    },
+    {
+      "english": "to sing  (a song)",
+      "madiya_latin": "oyanā",
+      "marathi": "(गाणे) म्हणणे",
+      "madiya_dev": "ओयना",
+      "linkId": 646
+    },
+    {
+      "english": "to sing a song",
+      "madiya_latin": "pāṭā iṃdānā",
+      "marathi": "गाणे म्हणणे",
+      "madiya_dev": "पाटा इंदाना",
+      "linkId": null
+    },
+    {
+      "english": "to sing in a chorus",
+      "madiya_latin": "roce oyanā",
+      "marathi": "समुहात (कोरसमधे) गाणे",
+      "madiya_dev": "रोचे ओयना",
+      "linkId": null
+    },
+    {
+      "english": "two- headed Indian Drum",
+      "madiya_latin": "pāɣayī",
+      "marathi": "ढोलके",
+      "madiya_dev": "पाग़यी",
+      "linkId": 1642
+    },
+    {
+      "english": "wooden carved pillar used in wedding rituals",
+      "madiya_latin": "ālemuṃḍā (/sālemuṃḍā)",
+      "marathi": "कोरीवकाम केलेला लाकडी खांब - हा लग्नाच्या विधीमध्ये लागतो.",
+      "madiya_dev": "आलेमुंडा(/सालेमुंडा)",
+      "linkId": null
+    }
+  ],
+  "पक्षी/Birds": [
+    {
+      "english": "black drongo",
+      "madiya_latin": "ācī",
+      "marathi": "कोतवाल",
+      "madiya_dev": "आची",
+      "linkId": 179
+    },
+    {
+      "english": "common tailorbird",
+      "madiya_latin": "ṭirālī",
+      "marathi": "शिंपी पक्षी",
+      "madiya_dev": "टिराली",
+      "linkId": null
+    },
+    {
+      "english": "cormorant",
+      "madiya_latin": "æɣte maṃdānād kākāḍ",
+      "marathi": "पाण्यात राहणारा कावळा, पाणकावळा",
+      "madiya_dev": "ॲग़ते मंदानाद काकाड",
+      "linkId": 692
+    },
+    {
+      "english": "crow",
+      "madiya_latin": "kākāḍ",
+      "marathi": "कावळा",
+      "madiya_dev": "काकाड",
+      "linkId": 799
+    },
+    {
+      "english": "cuckoo",
+      "madiya_latin": "kumānkukaḍī",
+      "marathi": "कोकिळ",
+      "madiya_dev": "कुमानकुकडी",
+      "linkId": 922
+    },
+    {
+      "english": "duck",
+      "madiya_latin": "badak",
+      "marathi": "बदक",
+      "madiya_dev": "बदक",
+      "linkId": 1989
+    },
+    {
+      "english": "eagle",
+      "madiya_latin": "gaṃdal",
+      "marathi": "गरुड",
+      "madiya_dev": "गंदल",
+      "linkId": 2858
+    },
+    {
+      "english": "eurasian hoopoe",
+      "madiya_latin": "kamar piṭe",
+      "marathi": "हुदहुद्या",
+      "madiya_dev": "कमर पिटे",
+      "linkId": 740
+    },
+    {
+      "english": "hen",
+      "madiya_latin": "poḍaṃjū",
+      "marathi": "कोंबडी",
+      "madiya_dev": "पोडंजू",
+      "linkId": 1915
+    },
+    {
+      "english": "hen, rooster",
+      "madiya_latin": "koɣ",
+      "marathi": "कोंबडी, कोंबडा",
+      "madiya_dev": "कोग़",
+      "linkId": 1002
+    },
+    {
+      "english": "heron",
+      "madiya_latin": "koṃgā",
+      "marathi": "बगळा",
+      "madiya_dev": "कोंगा",
+      "linkId": 1060
+    },
+    {
+      "english": "Indian golden oriole",
+      "madiya_latin": "kamkāl piṭe",
+      "marathi": "हळद्या",
+      "madiya_dev": "कमकाल पिटे",
+      "linkId": 739
+    },
+    {
+      "english": "Indian hornbill",
+      "madiya_latin": "beṃdre",
+      "marathi": "मलबारी कवडा धनेश",
+      "madiya_dev": "बेंद्रे",
+      "linkId": 2142
+    },
+    {
+      "english": "Indian Roller",
+      "madiya_latin": "ṭevve",
+      "marathi": "नीलकंठ",
+      "madiya_dev": "टेव्वे",
+      "linkId": 1128
+    },
+    {
+      "english": "kingfisher",
+      "madiya_latin": "kiḍkāl piṭe",
+      "marathi": "खंड्या",
+      "madiya_dev": "किडकाल पिटे",
+      "linkId": 864
+    },
+    {
+      "english": "munia",
+      "madiya_latin": "gurtī piṭe",
+      "marathi": "मनोली",
+      "madiya_dev": "गुर्ती पिटे",
+      "linkId": 2917
+    },
+    {
+      "english": "name of a bird",
+      "madiya_latin": "ipyā (/upyā) piṭe",
+      "marathi": "एका पक्ष्याचे नाव",
+      "madiya_dev": "इपया (/उपया) पिटे",
+      "linkId": 310
+    },
+    {
+      "english": "name of a bird",
+      "madiya_latin": "kappe (/kape)",
+      "marathi": "एका पक्ष्याचे नाव",
+      "madiya_dev": "कप्पे (कपे)",
+      "linkId": 731
+    },
+    {
+      "english": "owl",
+      "madiya_latin": "kūṃje",
+      "marathi": "घुबड",
+      "madiya_dev": "कुंजे",
+      "linkId": 946
+    },
+    {
+      "english": "parakeet",
+      "madiya_latin": "rāgo piṭe",
+      "marathi": "पोपट",
+      "madiya_dev": "रागो पिटे",
+      "linkId": 2476
+    },
+    {
+      "english": "parrot/parakeet",
+      "madiya_latin": "kerre",
+      "marathi": "पोपट",
+      "madiya_dev": "केर्रें",
+      "linkId": 974
+    },
+    {
+      "english": "peacock",
+      "madiya_latin": "jalayāl",
+      "marathi": "मोर",
+      "madiya_dev": "जलयाल",
+      "linkId": 1221
+    },
+    {
+      "english": "peacock, peahen",
+      "madiya_latin": "mallū",
+      "marathi": "मोर, लांडोर",
+      "madiya_dev": "मल्लू",
+      "linkId": 2213
+    },
+    {
+      "english": "rooster",
+      "madiya_latin": "gogguḍ",
+      "marathi": "कोंबडा",
+      "madiya_dev": "गोग्गुड",
+      "linkId": 2953
+    },
+    {
+      "english": "sparrow",
+      "madiya_latin": "koḍkā piṭe",
+      "marathi": "चिमणी",
+      "madiya_dev": "कोडका पिटे",
+      "linkId": 1024
+    },
+    {
+      "english": "stork",
+      "madiya_latin": "koroɣ piṭe",
+      "marathi": "करकोचा",
+      "madiya_dev": "कोरोग़ पिटे",
+      "linkId": 1053
+    },
+    {
+      "english": "vulture",
+      "madiya_latin": "gidāl",
+      "marathi": "गिधाड",
+      "madiya_dev": "गिदाल",
+      "linkId": 2873
+    },
+    {
+      "english": "wild pigeon",
+      "madiya_latin": "ponāḍ piṭe",
+      "marathi": "जंगली कबुतर",
+      "madiya_dev": "पोनाड पिटे",
+      "linkId": 1926
+    },
+    {
+      "english": "woodpecker",
+      "madiya_latin": "kidyāɣ piṭe",
+      "marathi": "सुतार",
+      "madiya_dev": "किद्याग़ पिटे",
+      "linkId": 865
+    },
+    {
+      "english": "beak",
+      "madiya_latin": "mukoɣ",
+      "marathi": "चोच",
+      "madiya_dev": "मुकोग़",
+      "linkId": 2328
+    },
+    {
+      "english": "bird",
+      "madiya_latin": "piṭe (/piṭṭe)",
+      "marathi": "पक्षी",
+      "madiya_dev": "पिटे (/पिट्टे)",
+      "linkId": 1703
+    },
+    {
+      "english": "cawing (of a crow)",
+      "madiya_latin": "kavar kavar",
+      "marathi": "कावकाव (कावळ्याचे ओरडणे)",
+      "madiya_dev": "कवर कवर",
+      "linkId": 779
+    },
+    {
+      "english": "cock-a-doodle-do",
+      "madiya_latin": "kukūruru",
+      "marathi": "कुकुचुकू - कोंबड्याचे आरवणे",
+      "madiya_dev": "कुकूरुरु",
+      "linkId": 890
+    },
+    {
+      "english": "cockscomb",
+      "madiya_latin": "juṭṭī",
+      "marathi": "कोंबड्याचा तुरा",
+      "madiya_dev": "जुट्टी",
+      "linkId": 1297
+    },
+    {
+      "english": "cockscomb",
+      "madiya_latin": "gogguḍjuṭṭī",
+      "marathi": "कोंबड्याचा तुरा",
+      "madiya_dev": "गोग्गुडजुट्टी",
+      "linkId": 2954
+    },
+    {
+      "english": "feather",
+      "madiya_latin": "bulā",
+      "marathi": "पिस",
+      "madiya_dev": "बुला",
+      "linkId": 2048
+    },
+    {
+      "english": "nest",
+      "madiya_latin": "piṭe guḍā",
+      "marathi": "घरटे",
+      "madiya_dev": "पिटे गुडा",
+      "linkId": 1704
+    },
+    {
+      "english": "peacock’s feather",
+      "madiya_latin": "jallī",
+      "marathi": "मोरपीस",
+      "madiya_dev": "जल्ली",
+      "linkId": 1222
+    },
+    {
+      "english": "(Peacock) spreads its feathers and dances.",
+      "madiya_latin": "jallīṃg pavne kisī eṃdītā.",
+      "marathi": "(मोर) पिसारा  फुलवून नाचतो.",
+      "madiya_dev": "जल्लींग पवने किसी एंदीता.",
+      "linkId": 1223
+    },
+    {
+      "english": "sound of a woodpecker",
+      "madiya_latin": "tīrtīr",
+      "marathi": "सुतार पक्षाचा आवाज",
+      "madiya_dev": "तीरतीर",
+      "linkId": null
+    },
+    {
+      "english": "wing",
+      "madiya_latin": "māre",
+      "marathi": "पंख",
+      "madiya_dev": "मारे",
+      "linkId": 2262
+    }
+  ],
+  "अवयव/Body parts": [
+    {
+      "english": "ankle",
+      "madiya_latin": "gutkāl",
+      "marathi": "घोटा",
+      "madiya_dev": "गुतकाल",
+      "linkId": 2899
+    },
+    {
+      "english": "armpit, underarm",
+      "madiya_latin": "saṃkā",
+      "marathi": "काख",
+      "madiya_dev": "संका",
+      "linkId": 1515
+    },
+    {
+      "english": "back",
+      "madiya_latin": "moḍkoɣ",
+      "marathi": "पाठ",
+      "madiya_dev": "मोडकोग़",
+      "linkId": 2440
+    },
+    {
+      "english": "blood",
+      "madiya_latin": "nettūr",
+      "marathi": "रक्त",
+      "madiya_dev": "नेत्तूर",
+      "linkId": 3121
+    },
+    {
+      "english": "body",
+      "madiya_latin": "meṃdul",
+      "marathi": "शरीर",
+      "madiya_dev": "मेंदुल",
+      "linkId": 2426
+    },
+    {
+      "english": "bone",
+      "madiya_latin": "peḍkā",
+      "marathi": "हाड",
+      "madiya_dev": "पेडका",
+      "linkId": 1833
+    },
+    {
+      "english": "bone",
+      "madiya_latin": "bokkā",
+      "marathi": "हाड",
+      "madiya_dev": "बोक्का",
+      "linkId": 2144
+    },
+    {
+      "english": "brain",
+      "madiya_latin": "tallā medoɣ",
+      "marathi": "मेंदू",
+      "madiya_dev": "तल्ला मेदोग़",
+      "linkId": 1351
+    },
+    {
+      "english": "brain",
+      "madiya_latin": "medoɣ",
+      "marathi": "मेंदू",
+      "madiya_dev": "मेदोग़",
+      "linkId": 2406
+    },
+    {
+      "english": "buttock",
+      "madiya_latin": "kulā",
+      "marathi": "पार्श्वभाग",
+      "madiya_dev": "कुला",
+      "linkId": 937
+    },
+    {
+      "english": "cheek",
+      "madiya_latin": "bukkā",
+      "marathi": "गाल",
+      "madiya_dev": "बुक्का",
+      "linkId": 2033
+    },
+    {
+      "english": "chest",
+      "madiya_latin": "aryul",
+      "marathi": "छाती",
+      "madiya_dev": "अरयुल",
+      "linkId": 103
+    },
+    {
+      "english": "dimple",
+      "madiya_latin": "bukkātā (/bukkātagā) boṃdā",
+      "marathi": "खळी",
+      "madiya_dev": "बुक्काता (/ बुक्कातगा)  बोंदा",
+      "linkId": 2034
+    },
+    {
+      "english": "ear",
+      "madiya_latin": "kev",
+      "marathi": "कान",
+      "madiya_dev": "केव",
+      "linkId": 978
+    },
+    {
+      "english": "elbow",
+      "madiya_latin": "kunaṃgkay",
+      "marathi": "कोपर",
+      "madiya_dev": "कुनंगकय",
+      "linkId": 912
+    },
+    {
+      "english": "eye",
+      "madiya_latin": "koṃḍā",
+      "marathi": "डोळा",
+      "madiya_dev": "कोंडा",
+      "linkId": 1062
+    },
+    {
+      "english": "eyebrow",
+      "madiya_latin": "miṃdī",
+      "marathi": "भुवई",
+      "madiya_dev": "मिंदी",
+      "linkId": 2314
+    },
+    {
+      "english": "face",
+      "madiya_latin": "mokum",
+      "marathi": "चेहरा",
+      "madiya_dev": "मोकुम",
+      "linkId": 2427
+    },
+    {
+      "english": "finger",
+      "madiya_latin": "veḍṃjū",
+      "marathi": "बोट",
+      "madiya_dev": "वेडंजू",
+      "linkId": 2782
+    },
+    {
+      "english": "fist",
+      "madiya_latin": "muṭṭā",
+      "marathi": "मूठ",
+      "madiya_dev": "मुट्टा",
+      "linkId": 2338
+    },
+    {
+      "english": "foot",
+      "madiya_latin": "kojjī",
+      "marathi": "पाऊल",
+      "madiya_dev": "कोज्जी",
+      "linkId": 1008
+    },
+    {
+      "english": "forehead",
+      "madiya_latin": "muṃj",
+      "marathi": "कपाळ",
+      "madiya_dev": "मुंज",
+      "linkId": 2392
+    },
+    {
+      "english": "gall bladder",
+      "madiya_latin": "kāyākaṭṭī",
+      "marathi": "पित्ताशय",
+      "madiya_dev": "कायाकट्टी",
+      "linkId": 825
+    },
+    {
+      "english": "gut",
+      "madiya_latin": "poccā",
+      "marathi": "कोथळा",
+      "madiya_dev": "पोच्चा",
+      "linkId": null
+    },
+    {
+      "english": "hair",
+      "madiya_latin": "kel",
+      "marathi": "केस",
+      "madiya_dev": "केल",
+      "linkId": 975
+    },
+    {
+      "english": "hand",
+      "madiya_latin": "kay",
+      "marathi": "हात",
+      "madiya_dev": "कय",
+      "linkId": 744
+    },
+    {
+      "english": "head",
+      "madiya_latin": "tallā",
+      "marathi": "डोके",
+      "madiya_dev": "तल्ला",
+      "linkId": 1349
+    },
+    {
+      "english": "heart",
+      "madiya_latin": "guṃḍe",
+      "marathi": "हृदय",
+      "madiya_dev": "गुंडे",
+      "linkId": 2928
+    },
+    {
+      "english": "intestine",
+      "madiya_latin": "podoɣ",
+      "marathi": "आतडे",
+      "madiya_dev": "पोदोग़",
+      "linkId": 1925
+    },
+    {
+      "english": "intestine",
+      "madiya_latin": "porm",
+      "marathi": "आतडे",
+      "madiya_dev": "पोर्म",
+      "linkId": 1939
+    },
+    {
+      "english": "knee",
+      "madiya_latin": "kunaṃgkāl",
+      "marathi": "गुडघा",
+      "madiya_dev": "कुनंगकाल",
+      "linkId": 913
+    },
+    {
+      "english": "knee",
+      "madiya_latin": "miṃḍā",
+      "marathi": "गुडघा",
+      "madiya_dev": "मिंडा",
+      "linkId": 2312
+    },
+    {
+      "english": "leg",
+      "madiya_latin": "kāl",
+      "marathi": "पाय",
+      "madiya_dev": "काल",
+      "linkId": 834
+    },
+    {
+      "english": "lip",
+      "madiya_latin": "ilvī",
+      "marathi": "ओठ",
+      "madiya_dev": "इलवी",
+      "linkId": 326
+    },
+    {
+      "english": "little finger",
+      "madiya_latin": "cīcyāɣ veḍṃjū",
+      "marathi": "करंगळी",
+      "madiya_dev": "चीच्याग़ वेडंजू",
+      "linkId": 1098
+    },
+    {
+      "english": "little finger",
+      "madiya_latin": "tityāɣ veḍanjū",
+      "marathi": "करंगळी",
+      "madiya_dev": "तित्याग़ वेडंजू",
+      "linkId": 1390
+    },
+    {
+      "english": "liver",
+      "madiya_latin": "tāḍkī",
+      "marathi": "यकृत",
+      "madiya_dev": "ताडकी",
+      "linkId": 1364
+    },
+    {
+      "english": "mouth",
+      "madiya_latin": "toḍḍī",
+      "marathi": "तोंड",
+      "madiya_dev": "तोड्डी",
+      "linkId": 1476
+    },
+    {
+      "english": "nail",
+      "madiya_latin": "iḍaṃjū",
+      "marathi": "नख",
+      "madiya_dev": "इडंजू",
+      "linkId": 297
+    },
+    {
+      "english": "navel",
+      "madiya_latin": "moḍḍī",
+      "marathi": "नाभी, बेंबी",
+      "madiya_dev": "मोड्डी",
+      "linkId": 2444
+    },
+    {
+      "english": "neck",
+      "madiya_latin": "veḍoɣ",
+      "marathi": "मान",
+      "madiya_dev": "वेडोग़",
+      "linkId": 2783
+    },
+    {
+      "english": "nose",
+      "madiya_latin": "mosoɣ",
+      "marathi": "नाक",
+      "madiya_dev": "मोसोग़",
+      "linkId": 2458
+    },
+    {
+      "english": "palm",
+      "madiya_latin": "nallā",
+      "marathi": "तळहात",
+      "madiya_dev": "नल्ला",
+      "linkId": 3009
+    },
+    {
+      "english": "penis",
+      "madiya_latin": "ḍokkur",
+      "marathi": "लिंग, शिस्न",
+      "madiya_dev": "डोक्कुर",
+      "linkId": 1181
+    },
+    {
+      "english": "penis",
+      "madiya_latin": "buḍḍā",
+      "marathi": "लिंग, शिस्न",
+      "madiya_dev": "बुड्डा",
+      "linkId": 2035
+    },
+    {
+      "english": "rib",
+      "madiya_latin": "maraṃgī",
+      "marathi": "बरगडी",
+      "madiya_dev": "मरंगी",
+      "linkId": 2204
+    },
+    {
+      "english": "scalp",
+      "madiya_latin": "neskuṃḍ",
+      "marathi": "टाळू",
+      "madiya_dev": "नेस्कुंड",
+      "linkId": 3152
+    },
+    {
+      "english": "scalp",
+      "madiya_latin": "neskoɣ",
+      "marathi": "टाळू",
+      "madiya_dev": "नेस्कोग़",
+      "linkId": 3153
+    },
+    {
+      "english": "shoulder",
+      "madiya_latin": "aṭṭā",
+      "marathi": "खांदा",
+      "madiya_dev": "अट्टा",
+      "linkId": 32
+    },
+    {
+      "english": "stomach, abdomen",
+      "madiya_latin": "poṭṭā",
+      "marathi": "पोट",
+      "madiya_dev": "पोट्टा",
+      "linkId": 1896
+    },
+    {
+      "english": "stomach",
+      "madiya_latin": "mudūr",
+      "marathi": "जठर",
+      "madiya_dev": "मुदूर",
+      "linkId": 2357
+    },
+    {
+      "english": "thumb, big toe",
+      "madiya_latin": "boṭṭā veḍaṃjū",
+      "marathi": "अंगठा",
+      "madiya_dev": "बोट्टा वेडंजू",
+      "linkId": 2154
+    },
+    {
+      "english": "tongue",
+      "madiya_latin": "veṃjāɣ",
+      "marathi": "जीभ",
+      "madiya_dev": "वेंजाग़",
+      "linkId": 2823
+    },
+    {
+      "english": "tooth",
+      "madiya_latin": "pal",
+      "marathi": "दात",
+      "madiya_dev": "पल",
+      "linkId": 1603
+    },
+    {
+      "english": "vagina",
+      "madiya_latin": "puḍe",
+      "marathi": "योनी",
+      "madiya_dev": "पुडे",
+      "linkId": 1783
+    },
+    {
+      "english": "vagina",
+      "madiya_latin": "pūk",
+      "marathi": "योनी",
+      "madiya_dev": "पूक",
+      "linkId": 1822
+    },
+    {
+      "english": "vagina",
+      "madiya_latin": "peṃḍā",
+      "marathi": "योनी",
+      "madiya_dev": "पेंडा",
+      "linkId": 1868
+    },
+    {
+      "english": "vagina",
+      "madiya_latin": "makkā",
+      "marathi": "योनी",
+      "madiya_dev": "मक्का",
+      "linkId": 2189
+    },
+    {
+      "english": "vagina",
+      "madiya_latin": "guddā",
+      "marathi": "योनी",
+      "madiya_dev": "गुद्दा",
+      "linkId": 2903
+    },
+    {
+      "english": "waist",
+      "madiya_latin": "naṃḍī",
+      "marathi": "कंबर",
+      "madiya_dev": "नंडी",
+      "linkId": 3011
+    },
+    {
+      "english": "waist",
+      "madiya_latin": "naḍkoɣ",
+      "marathi": "कंबर",
+      "madiya_dev": "नडकोग़",
+      "linkId": 2993
+    },
+    {
+      "english": "wrist",
+      "madiya_latin": "gutkay",
+      "marathi": "मनगट",
+      "madiya_dev": "गुतकय",
+      "linkId": 2898
+    }
+  ],
+  "गुणधर्म/Characteristics": [
+    {
+      "english": "a man/woman who cannot get along with anyone",
+      "madiya_latin": "koʔke",
+      "marathi": "ज्याचे/जिचे कुणाशीच पटत नाही असा पुरुष/ स्त्री",
+      "madiya_dev": "कोअ्के",
+      "linkId": 995
+    },
+    {
+      "english": "bald ( M., F.)",
+      "madiya_latin": "kuṃḍrāl, kuṃḍrī",
+      "marathi": "टकला, टकली",
+      "madiya_dev": "कुंडराल, कुंडरी",
+      "linkId": 947
+    },
+    {
+      "english": "blind",
+      "madiya_latin": "guḍḍī",
+      "marathi": "आंधळा/ळी/ळे, आंधळे/ळ्या/ळी",
+      "madiya_dev": "गुड्डी",
+      "linkId": 2895
+    },
+    {
+      "english": "boastful",
+      "madiya_latin": "poṃguḻ",
+      "marathi": "बढाईखोर",
+      "madiya_dev": "पोंगुळ",
+      "linkId": 1957
+    },
+    {
+      "english": "cross-eyed, squint-eyed",
+      "madiya_latin": "cerre",
+      "marathi": "तिरळा/ळी/ळे,\r\nतिरळे/ळ्या/ळी",
+      "madiya_dev": "चेर्रे",
+      "linkId": 1105
+    },
+    {
+      "english": "crying man/woman, whiner",
+      "madiya_latin": "aḍve",
+      "marathi": "रडणारा, रडणारी/ रडका (रड्या), रडकी",
+      "madiya_dev": "अडवे",
+      "linkId": 37
+    },
+    {
+      "english": "deaf (man, woman)",
+      "madiya_latin": "evḍā (M.) evḍo (F.)",
+      "marathi": "बहिरा, बहिरी",
+      "madiya_dev": "एवडा (पु.), एवडो (स्त्री.)",
+      "linkId": 569
+    },
+    {
+      "english": "delicate",
+      "madiya_latin": "nope",
+      "marathi": "नाजूक",
+      "madiya_dev": "नोपे",
+      "linkId": 3170
+    },
+    {
+      "english": "dishonest, liar",
+      "madiya_latin": "jāḍpe",
+      "marathi": "खोटारडा, खोटारडी",
+      "madiya_dev": "जाडपे",
+      "linkId": 1233
+    },
+    {
+      "english": "dishonest, liar",
+      "madiya_latin": "boḍse",
+      "marathi": "खोटारडा, खोटारडी",
+      "madiya_dev": "बोड्से",
+      "linkId": 2162
+    },
+    {
+      "english": "dumb, mute (M., F.)",
+      "madiya_latin": "mukā (M.), muko (F.)",
+      "marathi": "मुका, मुकी",
+      "madiya_dev": "मुका (पु.), मुको (स्त्री.)",
+      "linkId": 2322
+    },
+    {
+      "english": "fair complexioned (M., F.)",
+      "madiya_latin": "pāṃḍrā (M.), pāṃḍrī (F.)",
+      "marathi": "गोरा, गोरी",
+      "madiya_dev": "पांडरा (पु.),पांडरी (स्त्री.)",
+      "linkId": 1689
+    },
+    {
+      "english": "fair complexioned (M., F.)",
+      "madiya_latin": "veḍtoɣ (M.), veḍtā (F.)",
+      "marathi": "गोरा, गोरी",
+      "madiya_dev": "वेडतोग़ (पु.), वेडता (स्त्री.)",
+      "linkId": 2775
+    },
+    {
+      "english": "fair-complexioned (F.)",
+      "madiya_latin": "burī",
+      "marathi": "गोरी (स्त्री)",
+      "madiya_dev": "बुरी",
+      "linkId": 2046
+    },
+    {
+      "english": "fat",
+      "madiya_latin": "ḍāḍī",
+      "marathi": "जाड",
+      "madiya_dev": "डाडी",
+      "linkId": 1144
+    },
+    {
+      "english": "good (M., F.)",
+      "madiya_latin": "bestoɣ (M.), bestā (F.)",
+      "marathi": "चांगला, चांगली",
+      "madiya_dev": "बेसतोग़ (पु.), बेसता (स्त्री.)",
+      "linkId": 2116
+    },
+    {
+      "english": "good (M., F.)",
+      "madiya_latin": "neʔnoɣ (M.), neʔnāl (F.)",
+      "marathi": "चांगला, चांगली",
+      "madiya_dev": "नेअ्नोग़ (पु.), नेअ्नाल (स्त्री.)",
+      "linkId": 3098
+    },
+    {
+      "english": "good natured (M., F.)",
+      "madiya_latin": "budttoɣ (M.), budttā (F.)",
+      "marathi": "चांगल्या स्वभावाचा, स्वभावाची",
+      "madiya_dev": "बुदत्तोग़ (पु.), बुदत्ता (स्त्री.)",
+      "linkId": 2042
+    },
+    {
+      "english": "greedy, gluttonous",
+      "madiya_latin": "uḍbe",
+      "marathi": "हावरट",
+      "madiya_dev": "उडबे",
+      "linkId": 400
+    },
+    {
+      "english": "greedy, selfish",
+      "madiya_latin": "lāḍām",
+      "marathi": "लोभी, स्वार्थी, हावरट",
+      "madiya_dev": "लाडाम",
+      "linkId": 2575
+    },
+    {
+      "english": "lame, crippled (M., F.)",
+      "madiya_latin": "kuṭā (M.), kuṭo (F.)",
+      "marathi": "लंगडा, लंगडी",
+      "madiya_dev": "कुटा (पु.), कुटो (स्त्री.)",
+      "linkId": 896
+    },
+    {
+      "english": "lazy",
+      "madiya_latin": "laṃḍā",
+      "marathi": "आळशी",
+      "madiya_dev": "लंडा",
+      "linkId": 2562
+    },
+    {
+      "english": "lout, spiteful, unfriendly",
+      "madiya_latin": "kaymūl",
+      "marathi": "खडूस",
+      "madiya_dev": "कयमूल",
+      "linkId": 749
+    },
+    {
+      "english": "mad, insane (M., F.)",
+      "madiya_latin": "pisā (M.), pise (F.)",
+      "marathi": "वेडा, वेडी",
+      "madiya_dev": "पिसा (पु.), पिसे (स्त्री.)",
+      "linkId": 1736
+    },
+    {
+      "english": "maleficious",
+      "madiya_latin": "koṃḍāl",
+      "marathi": "वाईट नजर असणारा/री",
+      "madiya_dev": "कोंडाल",
+      "linkId": 1068
+    },
+    {
+      "english": "miser",
+      "madiya_latin": "bicem",
+      "marathi": "कंजूस",
+      "madiya_dev": "बिचेम",
+      "linkId": 2023
+    },
+    {
+      "english": "miser, stingy",
+      "madiya_latin": "civṭām",
+      "marathi": "कंजूस",
+      "madiya_dev": "चिवटाम",
+      "linkId": 1097
+    },
+    {
+      "english": "naughty, mischievous",
+      "madiya_latin": "viccā",
+      "marathi": "खोडकर",
+      "madiya_dev": "विच्चा",
+      "linkId": 2731
+    },
+    {
+      "english": "paunchy",
+      "madiya_latin": "poṭṭāgaṃjī",
+      "marathi": "ढेरपोटा/टी",
+      "madiya_dev": "पोट्टागंजी",
+      "linkId": 1900
+    },
+    {
+      "english": "poor man, woman",
+      "madiya_latin": "levoɣ (M.), levād (F.)",
+      "marathi": "गरीब (पुरुष), गरीब (स्त्री)",
+      "madiya_dev": "लेवोग़ (पु.),लेवाद (स्त्री.)",
+      "linkId": 2599
+    },
+    {
+      "english": "scary/frightening/ creepy",
+      "madiya_latin": "reyatāvasnāʔ",
+      "marathi": "भीतिदायक",
+      "madiya_dev": "रेयतावसनाअ्",
+      "linkId": 2520
+    },
+    {
+      "english": "short",
+      "madiya_latin": "gaṭī",
+      "marathi": "बुटका, बुटकी",
+      "madiya_dev": "गटी",
+      "linkId": 2831
+    },
+    {
+      "english": "short man, woman",
+      "madiya_latin": "guṭīl (M.), guṭo (F.)",
+      "marathi": "बुटका, बुटकी",
+      "madiya_dev": "गुटील (पु.), गुटो (स्त्री.)",
+      "linkId": 2885
+    },
+    {
+      "english": "short",
+      "madiya_latin": "uḍūu",
+      "marathi": "बुटका, बुटकी",
+      "madiya_dev": "उडूउ",
+      "linkId": null
+    },
+    {
+      "english": "strong-willed/determined",
+      "madiya_latin": "gaḍsī",
+      "marathi": "जिद्दी",
+      "madiya_dev": "गडसी",
+      "linkId": 2845
+    },
+    {
+      "english": "stubborn and wilful",
+      "madiya_latin": "koṃḍāl",
+      "marathi": "स्वतःच्या मनाचेच करणारा/री",
+      "madiya_dev": "कोंडाल",
+      "linkId": 1068
+    },
+    {
+      "english": "stubborn, obstinate",
+      "madiya_latin": "kaiṃgām",
+      "marathi": "हट्टी",
+      "madiya_dev": "कैंगाम",
+      "linkId": 986
+    },
+    {
+      "english": "talkative, jabberer (F.)",
+      "madiya_latin": "ṭeṭṭe (F.)",
+      "marathi": "बडबडी बाई",
+      "madiya_dev": "टेट्टे (स्त्री.)",
+      "linkId": 1124
+    },
+    {
+      "english": "tall",
+      "madiya_latin": "lāṭī",
+      "marathi": "उंच",
+      "madiya_dev": "लाटी",
+      "linkId": 2571
+    },
+    {
+      "english": "tall",
+      "madiya_latin": "vellāu",
+      "marathi": "उंच",
+      "madiya_dev": "वेल्लाउ",
+      "linkId": 2818
+    },
+    {
+      "english": "thin, bony, skinny",
+      "madiya_latin": "vattā",
+      "marathi": "हडकुळा/ळी",
+      "madiya_dev": "वत्ता",
+      "linkId": 2674
+    },
+    {
+      "english": "thin, slim",
+      "madiya_latin": "jiraṃgo",
+      "marathi": "बारीक",
+      "madiya_dev": "जिरंगो",
+      "linkId": 1259
+    },
+    {
+      "english": "timid, cowardly",
+      "madiya_latin": "pirko",
+      "marathi": "भित्रा/त्री",
+      "madiya_dev": "पिरको",
+      "linkId": 1720
+    },
+    {
+      "english": "timid, cowardly",
+      "madiya_latin": "pyāɣkī",
+      "marathi": "भित्रा/त्री",
+      "madiya_dev": "प्याग़की",
+      "linkId": 1967
+    },
+    {
+      "english": "timid, cowardly",
+      "madiya_latin": "pyāɣkyāl",
+      "marathi": "भित्रा/त्री",
+      "madiya_dev": "प्याग़क्याल",
+      "linkId": 1972
+    },
+    {
+      "english": "true, honest",
+      "madiya_latin": "sattem",
+      "marathi": "सच्चा",
+      "madiya_dev": "सत्तेम",
+      "linkId": 1501
+    }
+  ],
+  "कपडे/Clothing": [
+    {
+      "english": "a piece of clothing, clothes",
+      "madiya_latin": "gette, getteṃg",
+      "marathi": "कपडा, कपडे",
+      "madiya_dev": "गेत्ते, गेत्तेंग",
+      "linkId": 2941
+    },
+    {
+      "english": "a piece of clothing, clothes",
+      "madiya_latin": "geṃde, geṃdeṃg",
+      "marathi": "कपडा, कपडे",
+      "madiya_dev": "गेंदे, गेंदेंग",
+      "linkId": 2951
+    },
+    {
+      "english": "handkerchief",
+      "madiya_latin": "dastī",
+      "marathi": "रूमाल",
+      "madiya_dev": "दस्ती",
+      "linkId": 3206
+    },
+    {
+      "english": "(old-fashioned) loincloth",
+      "madiya_latin": "poḍiyā",
+      "marathi": "(जुन्या पद्धतीची) लंगोटी",
+      "madiya_dev": "पोडिया",
+      "linkId": 1916
+    },
+    {
+      "english": "one end of a saree - generally draped across one’s chest onto one shoulder",
+      "madiya_latin": "koṃgī",
+      "marathi": "साडीचा पदर",
+      "madiya_dev": "कोंगी",
+      "linkId": 1061
+    },
+    {
+      "english": "shirt",
+      "madiya_latin": "āṃgī",
+      "marathi": "सदरा, शर्ट",
+      "madiya_dev": "आंगी",
+      "linkId": 256
+    },
+    {
+      "english": "shirt",
+      "madiya_latin": "jagā",
+      "marathi": "सदरा, शर्ट",
+      "madiya_dev": "जगा",
+      "linkId": 1206
+    },
+    {
+      "english": "slipper, flip-flop, sandal",
+      "madiya_latin": "elpuṃj",
+      "marathi": "चप्पल",
+      "madiya_dev": "एलपुंज",
+      "linkId": 556
+    },
+    {
+      "english": "to change one’s clothes",
+      "madiya_latin": "idū gette kūḍkisī adū gette kæɣayanā",
+      "marathi": "कपडे बदलणे - हा कपडा काढून तो कपडा घालणे",
+      "madiya_dev": "इदू गेत्ते कूडकिसी अदू गेत्ते कॅग़यना",
+      "linkId": 1076
+    },
+    {
+      "english": "to undress",
+      "madiya_latin": "kuḍ kiyanā",
+      "marathi": "(अंगातून) कपडे काढणे",
+      "madiya_dev": "कुड कियना",
+      "linkId": 898
+    },
+    {
+      "english": "to wear clothes",
+      "madiya_latin": "getteṃg kæɣayānā",
+      "marathi": "कपडे घालणे",
+      "madiya_dev": "गेत्तेंग कॅग़याना",
+      "linkId": null
+    },
+    {
+      "english": "traditional white saree worn by the Madiya women",
+      "madiya_latin": "dopā",
+      "marathi": "माडिया बायकांची पारंपरिक पांढरी साडी",
+      "madiya_dev": "दोपा",
+      "linkId": 3293
+    }
+  ],
+  "अन्न/Food": [
+    {
+      "english": "a type of fritter",
+      "madiya_latin": "gārkā",
+      "marathi": "एक प्रकारचा वडा",
+      "madiya_dev": "गारका",
+      "linkId": 2867
+    },
+    {
+      "english": "chutney/ sauce made from the big red ants",
+      "madiya_latin": "lāīṃg",
+      "marathi": "लाल मुंग्यांची चटणी",
+      "madiya_dev": "लाईंग",
+      "linkId": 2565
+    },
+    {
+      "english": "colostrum",
+      "madiya_latin": "evyāɣ pāl",
+      "marathi": "दुधाचा चिक",
+      "madiya_dev": "एव्याग़ पाल",
+      "linkId": 578
+    },
+    {
+      "english": "cooked rice",
+      "madiya_latin": "gāṭo",
+      "marathi": "भात",
+      "madiya_dev": "गाटो",
+      "linkId": 2860
+    },
+    {
+      "english": "cooked vegetable",
+      "madiya_latin": "pullā",
+      "marathi": "शिजलेली भाजी",
+      "madiya_dev": "पुल्ला",
+      "linkId": 1800
+    },
+    {
+      "english": "egg",
+      "madiya_latin": "meṃjū",
+      "marathi": "अंडे",
+      "madiya_dev": "मेंजू",
+      "linkId": 2420
+    },
+    {
+      "english": "ghee - clarified butter",
+      "madiya_latin": "pālney",
+      "marathi": "तूप",
+      "madiya_dev": "पालनेय",
+      "linkId": 1676
+    },
+    {
+      "english": "gruel",
+      "madiya_latin": "jāvā",
+      "marathi": "आंबील",
+      "madiya_dev": "जावा",
+      "linkId": 1247
+    },
+    {
+      "english": "jaggery",
+      "madiya_latin": "belem",
+      "marathi": "गूळ",
+      "madiya_dev": "बेलेम",
+      "linkId": 2109
+    },
+    {
+      "english": "juice (of a fruit/ a vegetable)",
+      "madiya_latin": "jommā",
+      "marathi": "रस (फळाचा/  भाजीचा)",
+      "madiya_dev": "जोम्मा",
+      "linkId": 1318
+    },
+    {
+      "english": "meal",
+      "madiya_latin": "ḍoḍo",
+      "marathi": "जेवण",
+      "madiya_dev": "डोडो",
+      "linkId": 1187
+    },
+    {
+      "english": "meal",
+      "madiya_latin": "gāṭo",
+      "marathi": "जेवण",
+      "madiya_dev": "गाटो",
+      "linkId": 2860
+    },
+    {
+      "english": "meat, chicken",
+      "madiya_latin": "avī",
+      "marathi": "मटण, चिकन",
+      "madiya_dev": "अवी",
+      "linkId": 124
+    },
+    {
+      "english": "milk",
+      "madiya_latin": "pāl",
+      "marathi": "दूध",
+      "madiya_dev": "पाल",
+      "linkId": 1672
+    },
+    {
+      "english": "rice flakes",
+      "madiya_latin": "vāɣkok",
+      "marathi": "पोहे",
+      "madiya_dev": "वाग़कोक",
+      "linkId": 2701
+    },
+    {
+      "english": "salt",
+      "madiya_latin": "uvūr",
+      "marathi": "मीठ",
+      "madiya_dev": "उवूर",
+      "linkId": 437
+    },
+    {
+      "english": "sugar",
+      "madiya_latin": "sākar",
+      "marathi": "साखर",
+      "madiya_dev": "साकर",
+      "linkId": 1518
+    },
+    {
+      "english": "sweet round Indian flat bread made with oil",
+      "madiya_latin": "ārī",
+      "marathi": "गोड तेलपोळी",
+      "madiya_dev": "आरी",
+      "linkId": 234
+    },
+    {
+      "english": "bitter",
+      "madiya_latin": "kaytā",
+      "marathi": "कडू",
+      "madiya_dev": "कयता",
+      "linkId": 745
+    },
+    {
+      "english": "salty",
+      "madiya_latin": "gargar",
+      "marathi": "खारट",
+      "madiya_dev": "गरगर",
+      "linkId": 2854
+    },
+    {
+      "english": "sour",
+      "madiya_latin": "oytā",
+      "marathi": "आंबट",
+      "madiya_dev": "ओयता",
+      "linkId": 638
+    },
+    {
+      "english": "sweet (food,dish)",
+      "madiya_latin": "miṃgtā",
+      "marathi": "गोड (पदार्थ)",
+      "madiya_dev": "मिंगता",
+      "linkId": 2311
+    },
+    {
+      "english": "taste",
+      "madiya_latin": "miṭṭās",
+      "marathi": "चव",
+      "madiya_dev": "मिट्टास",
+      "linkId": 2274
+    },
+    {
+      "english": "tasty, delicious",
+      "madiya_latin": "miṭṭās",
+      "marathi": "चविष्ट",
+      "madiya_dev": "मिट्टास",
+      "linkId": 2274
+    },
+    {
+      "english": "to taste astringent",
+      "madiya_latin": "tūdtānā",
+      "marathi": "तुरट लागणे",
+      "madiya_dev": "तूडताना",
+      "linkId": 1434
+    },
+    {
+      "english": "oil",
+      "madiya_latin": "ney",
+      "marathi": "तेल",
+      "madiya_dev": "नेय",
+      "linkId": 3131
+    },
+    {
+      "english": "oil of mahua flowers",
+      "madiya_latin": "gārā ney",
+      "marathi": "मोहाच्या फळाचे तेल",
+      "madiya_dev": "गारा नेय",
+      "linkId": 2869
+    },
+    {
+      "english": "to temper oil with mustard, cumin, asafoetida, turmeric, curry leaves etc.",
+      "madiya_latin": "karatānā",
+      "marathi": "फोडणी देणे",
+      "madiya_dev": "करताना",
+      "linkId": 754
+    },
+    {
+      "english": "turmeric",
+      "madiya_latin": "kamkā",
+      "marathi": "हळद",
+      "madiya_dev": "कमका",
+      "linkId": 737
+    },
+    {
+      "english": "alcohol",
+      "madiya_latin": "kalū (/kallū)",
+      "marathi": "दारू",
+      "madiya_dev": "कलू (/कल्लू)",
+      "linkId": 767
+    },
+    {
+      "english": "alcohol made from the Fishtail palm / Bastard sago tree",
+      "madiya_latin": "goɣgā kallū",
+      "marathi": "सुरमाड झाडाची दारू",
+      "madiya_dev": "गोग़गा कल्लू",
+      "linkId": 2957
+    },
+    {
+      "english": "alcohol made from rice flour",
+      "madiya_latin": "laṃdā kallū",
+      "marathi": "तांदूळाच्या पिठाची व धान्याची दारू",
+      "madiya_dev": "लंदा कल्लू",
+      "linkId": 2564
+    },
+    {
+      "english": "alcohol made from the mahua flowers",
+      "madiya_latin": "irap kallū",
+      "marathi": "मोहाच्या फुलाची दारू",
+      "madiya_dev": "इरपकल्लू",
+      "linkId": null
+    },
+    {
+      "english": "the first lot of distilled liquor",
+      "madiya_latin": "pulā kallū",
+      "marathi": "पहिल्या धारेची दारू",
+      "madiya_dev": "पुला कल्लू",
+      "linkId": null
+    }
+  ],
+  "देव/Gods": [
+    {
+      "english": "Names of Gods",
+      "madiya_latin": null,
+      "marathi": null,
+      "madiya_dev": "Names of Goddesses",
+      "linkId": null
+    },
+    {
+      "english": "bāblāy ṭhākūr",
+      "madiya_latin": "बाबलाय ठाकूर",
+      "marathi": "1",
+      "madiya_dev": "ānā gaṭā",
+      "linkId": null
+    },
+    {
+      "english": "boḍāl pen",
+      "madiya_latin": "बोडाल पेन",
+      "marathi": "2",
+      "madiya_dev": "bāblāy",
+      "linkId": null
+    },
+    {
+      "english": "būmirayā",
+      "madiya_latin": "बूमइरया",
+      "marathi": "3",
+      "madiya_dev": "jaṃgo",
+      "linkId": null
+    },
+    {
+      "english": "ḍeḍā maidāl",
+      "madiya_latin": "डेडा मैदाल",
+      "marathi": "4",
+      "madiya_dev": "jaṃtācirī",
+      "linkId": null
+    },
+    {
+      "english": "dudī kolāl",
+      "madiya_latin": "दुदी कोलाल",
+      "marathi": "5",
+      "madiya_dev": "kamār mutte",
+      "linkId": null
+    },
+    {
+      "english": "idūr kolā",
+      "madiya_latin": "इदूर कोला",
+      "marathi": "6",
+      "madiya_dev": "mārī kope",
+      "linkId": null
+    },
+    {
+      "english": "ivā muso",
+      "madiya_latin": "इवा मुसो",
+      "marathi": "7",
+      "madiya_dev": "omḍe bamḍe",
+      "linkId": null
+    },
+    {
+      "english": "jāburuṃgāl",
+      "madiya_latin": "जाबुरउंगाल",
+      "marathi": "8",
+      "madiya_dev": "siṃgār avāl",
+      "linkId": null
+    },
+    {
+      "english": "jaḍakā muyatoɣ",
+      "madiya_latin": "जडका मुयतोग़",
+      "marathi": "9",
+      "madiya_dev": "talloɣ mutte",
+      "linkId": null
+    },
+    {
+      "english": "kāṃɣāl",
+      "madiya_latin": "कांग़गाल",
+      "marathi": null,
+      "madiya_dev": null,
+      "linkId": null
+    },
+    {
+      "english": "karamaī kolā",
+      "madiya_latin": "करमई कोला",
+      "marathi": null,
+      "madiya_dev": null,
+      "linkId": null
+    },
+    {
+      "english": "kolā pekāl",
+      "madiya_latin": "कोला पेकाल",
+      "marathi": null,
+      "madiya_dev": null,
+      "linkId": null
+    },
+    {
+      "english": "kolāgiḍī",
+      "madiya_latin": "कोलागिडी",
+      "marathi": null,
+      "madiya_dev": null,
+      "linkId": null
+    },
+    {
+      "english": "kupār liṃgo",
+      "madiya_latin": "कुपार लिंगो",
+      "marathi": null,
+      "madiya_dev": null,
+      "linkId": null
+    },
+    {
+      "english": "kuʔguṃḍo",
+      "madiya_latin": "कुअ्गुंडो",
+      "marathi": null,
+      "madiya_dev": null,
+      "linkId": null
+    },
+    {
+      "english": "liṃgo pen",
+      "madiya_latin": "लिंगो पेन",
+      "marathi": null,
+      "madiya_dev": null,
+      "linkId": null
+    },
+    {
+      "english": "muyā pekāl",
+      "madiya_latin": "मुया पेकाल",
+      "marathi": null,
+      "madiya_dev": null,
+      "linkId": null
+    },
+    {
+      "english": "naṃgī velā",
+      "madiya_latin": "नंगी वेला",
+      "marathi": null,
+      "madiya_dev": null,
+      "linkId": null
+    },
+    {
+      "english": "persā pen",
+      "madiya_latin": "पेरसा पेन",
+      "marathi": null,
+      "madiya_dev": null,
+      "linkId": null
+    },
+    {
+      "english": "puṃgāṭ ekkā",
+      "madiya_latin": "पुंगाट एक्का",
+      "marathi": null,
+      "madiya_dev": null,
+      "linkId": null
+    },
+    {
+      "english": "puṃgyāɣ ḍekāl",
+      "madiya_latin": "पुंग्याग़ डेकाल",
+      "marathi": null,
+      "madiya_dev": null,
+      "linkId": null
+    },
+    {
+      "english": "rāsā kolā",
+      "madiya_latin": "रासा कोला",
+      "marathi": null,
+      "madiya_dev": null,
+      "linkId": null
+    },
+    {
+      "english": "usapār uṃgāl",
+      "madiya_latin": "उसपार उंगाल",
+      "marathi": null,
+      "madiya_dev": null,
+      "linkId": null
+    },
+    {
+      "english": "vācām muytoɣ",
+      "madiya_latin": "वाचाम मुयतोग़",
+      "marathi": null,
+      "madiya_dev": null,
+      "linkId": null
+    }
+  ],
+  "आरोग्य/Health": [
+    {
+      "english": "a feeling of illness and uneasiness",
+      "madiya_latin": "guṃḍe, tāḍkī  kālstāp",
+      "marathi": "हृदय, यकृत, सगळे कालवल्यासारखे वाटणे",
+      "madiya_dev": "गुंडे, ताडकी कालस्ताप",
+      "linkId": 843
+    },
+    {
+      "english": "athlete’s foot - clefts formed in feet (in between toes) due to treading too much in mud or water",
+      "madiya_latin": "oṃgkāl",
+      "marathi": "चिखली",
+      "madiya_dev": "ओंगकाल",
+      "linkId": 672
+    },
+    {
+      "english": "blister, boil",
+      "madiya_latin": "boṭṭā",
+      "marathi": "फोड",
+      "madiya_dev": "बोट्टा",
+      "linkId": 2153
+    },
+    {
+      "english": "boil, abscess",
+      "madiya_latin": "gaḍḍā",
+      "marathi": "गळू",
+      "madiya_dev": "गड्डा",
+      "linkId": 2850
+    },
+    {
+      "english": "cancer",
+      "madiya_latin": "māṃdā",
+      "marathi": "कर्करोग",
+      "madiya_dev": "मांदा",
+      "linkId": 2272
+    },
+    {
+      "english": "cold, catarrh",
+      "madiya_latin": "paḍsek",
+      "marathi": "पडसे",
+      "madiya_dev": "पडसेक",
+      "linkId": 1580
+    },
+    {
+      "english": "cough",
+      "madiya_latin": "dagī",
+      "marathi": "खोकला",
+      "madiya_dev": "दगी",
+      "linkId": 3194
+    },
+    {
+      "english": "disease",
+      "madiya_latin": "rogām",
+      "marathi": "रोग",
+      "madiya_dev": "रोगाम",
+      "linkId": 2539
+    },
+    {
+      "english": "earthworms and sesame seeds- a medicine to increase lactation.",
+      "madiya_latin": "cāro oso nuṃg",
+      "marathi": "गांडूळ आणि तीळ- आईला दूध येण्यासाठी औषध",
+      "madiya_dev": "चारो  ओसो नुंग",
+      "linkId": 1082
+    },
+    {
+      "english": "epilepsy",
+      "madiya_latin": "kuḍaṃdīl rogām",
+      "marathi": "फिट येण्याचा आजार, अपस्मार",
+      "madiya_dev": "कुडंदील रोगाम",
+      "linkId": 905
+    },
+    {
+      "english": "fever",
+      "madiya_latin": "daṃḍ",
+      "marathi": "ताप",
+      "madiya_dev": "दंड",
+      "linkId": 3209
+    },
+    {
+      "english": "fruit of Indian Elm\r\ntree+ These sour fruits are eaten to get back the taste in the mouth during illnesses.",
+      "madiya_latin": "dulī",
+      "marathi": "वावळा झाडाचे फळ. आजारी असताना तोंडाला चव येण्यासाठी ही फळे खातात.",
+      "madiya_dev": "दुली",
+      "linkId": 3261
+    },
+    {
+      "english": "I have a heavy head.",
+      "madiya_latin": "tallā pūatā.",
+      "marathi": "डोके जड झाले.",
+      "madiya_dev": "तल्ला पूअता.",
+      "linkId": 1350
+    },
+    {
+      "english": "ill, unwell",
+      "madiya_latin": "dukyāl",
+      "marathi": "आजारी",
+      "madiya_dev": "दुकयाल",
+      "linkId": 3253
+    },
+    {
+      "english": "leprosy",
+      "madiya_latin": "moṃḍīrogām",
+      "marathi": "कुष्ठरोग",
+      "madiya_dev": "मोंडीरोगाम",
+      "linkId": 2467
+    },
+    {
+      "english": "marking nut",
+      "madiya_latin": "koʔkā",
+      "marathi": "बिब्बा",
+      "madiya_dev": "कोअ्का",
+      "linkId": 993
+    },
+    {
+      "english": "medicinal plant, herb",
+      "madiya_latin": "geḍāmattu",
+      "marathi": "जडीबुट्टी",
+      "madiya_dev": "गेडामत्तु",
+      "linkId": 2940
+    },
+    {
+      "english": "medicine",
+      "madiya_latin": "mattū",
+      "marathi": "औषध",
+      "madiya_dev": "मत्तू",
+      "linkId": 2199
+    },
+    {
+      "english": "My hand is broken.",
+      "madiya_latin": "nāvā kay oṃɣtā.",
+      "marathi": "माझा हात मोडला.",
+      "madiya_dev": "नावा कय ओंग़ता.",
+      "linkId": 675
+    },
+    {
+      "english": "My stomach/head aches.",
+      "madiya_latin": "nākū poṭṭā / tallā noytā/nostā.",
+      "marathi": "माझे पोट/डोके  दुखते.",
+      "madiya_dev": "नाकू पोट्टा / तल्ला नोयता/नोस्ता.",
+      "linkId": 3181
+    },
+    {
+      "english": "Myrobalan (Terminalia chebula)+This fruit is roasted and applied in case of a fungal infection called the Athlete’s foot. This fruit is eaten raw to cure a cough.",
+      "madiya_latin": "kaɣkā",
+      "marathi": "हिरडा (एक फळ)\r\n+चिखल्या झाल्यावर हिरडा भाजून लावतात. खोकल्याचे औषध म्हणून कच्चे खातात.",
+      "madiya_dev": "कग़का",
+      "linkId": 708
+    },
+    {
+      "english": "pus",
+      "madiya_latin": "kulūm",
+      "marathi": "पू",
+      "madiya_dev": "कुलूम",
+      "linkId": 941
+    },
+    {
+      "english": "sickly (F.)",
+      "madiya_latin": "rogāmtā",
+      "marathi": "रोगट (स्त्री.)",
+      "madiya_dev": "रोगामता",
+      "linkId": 2540
+    },
+    {
+      "english": "sickly (M.)",
+      "madiya_latin": "rogāmatoɣ",
+      "marathi": "रोगट (पु.)",
+      "madiya_dev": "रोगामतोग़",
+      "linkId": 2541
+    },
+    {
+      "english": "Take the smell of big red ants. (to cure the cold)",
+      "madiya_latin": "lāīṃg muskā.",
+      "marathi": "लाल मुंग्यांचा वास घे. ( सर्दी बरी होण्यासाठी)",
+      "madiya_dev": "लाईंग मुस्का.",
+      "linkId": 2391
+    },
+    {
+      "english": "the reaction of marking nut on the skin.",
+      "madiya_latin": "koʔkā borknā",
+      "marathi": "बिब्बा उतणे",
+      "madiya_dev": "कोअ्का बोर्कना",
+      "linkId": null
+    },
+    {
+      "english": "to bloat (stomach)",
+      "madiya_latin": "poɣtānā",
+      "marathi": "(पोट) फुगणे",
+      "madiya_dev": "पोग़ताना",
+      "linkId": 1881
+    },
+    {
+      "english": "to blow one’s nose",
+      "madiya_latin": "icnā",
+      "marathi": "नाक शिंकरणे",
+      "madiya_dev": "इचना",
+      "linkId": 276
+    },
+    {
+      "english": "to cough",
+      "madiya_latin": "dagnā",
+      "marathi": "खोकणे",
+      "madiya_dev": "दगना",
+      "linkId": 3192
+    },
+    {
+      "english": "to cough with a hacking sound",
+      "madiya_latin": "joɣk dāynā",
+      "marathi": "ठसका लागणे",
+      "madiya_dev": "जोग़क दायना",
+      "linkId": 1308
+    },
+    {
+      "english": "to faint",
+      "madiya_latin": "rīmmā vāynā",
+      "marathi": "चक्कर येणे",
+      "madiya_dev": "रीम्मा वायना",
+      "linkId": 2498
+    },
+    {
+      "english": "to feel dizzy/giddy",
+      "madiya_latin": "rīmmāṃg rīmmāṃg āynā",
+      "marathi": "गरगरणे",
+      "madiya_dev": "रीम्मांग रीम्मांग आयना",
+      "linkId": 2500
+    },
+    {
+      "english": "to feel feverish",
+      "madiya_latin": "daṃḍing daṃḍing āynā",
+      "marathi": "कणकण वाटणे",
+      "madiya_dev": "दंडिंग दंडिंग  आयना",
+      "linkId": 3214
+    },
+    {
+      "english": "to get a feeling of tingling and numbness",
+      "madiya_latin": "kāṃdul poytānā",
+      "marathi": "मुंग्या येणे, \r\nबधीर होणे",
+      "madiya_dev": "कांदुल पोयताना",
+      "linkId": 858
+    },
+    {
+      "english": "to get a sharp pain",
+      "madiya_latin": "noppī tedanā",
+      "marathi": "कळ येणे",
+      "madiya_dev": "नोप्पी तेदना",
+      "linkId": null
+    },
+    {
+      "english": "to get burnt",
+      "madiya_latin": "veynā",
+      "marathi": "भाजणे",
+      "madiya_dev": "वेयना",
+      "linkId": 2792
+    },
+    {
+      "english": "to get pregnant, to miss the menstrual periods",
+      "madiya_latin": "nellāṃg avkanā",
+      "marathi": "महिना चुकणे, दिवस राहणे",
+      "madiya_dev": "नेल्लांग अव्कना",
+      "linkId": null
+    },
+    {
+      "english": "to give an injection",
+      "madiya_latin": "ujī koṭnā",
+      "marathi": "इंजेक्शन देणे",
+      "madiya_dev": "उजी कोटना",
+      "linkId": null
+    },
+    {
+      "english": "to have fever",
+      "madiya_latin": "daṃḍ poytānā",
+      "marathi": "ताप येणे",
+      "madiya_dev": "दंड पोयताना",
+      "linkId": null
+    },
+    {
+      "english": "to have loose motions",
+      "madiya_latin": "poṭṭā reatānā",
+      "marathi": "जुलाब होणे",
+      "madiya_dev": "पोट्टा रेअताना",
+      "linkId": null
+    },
+    {
+      "english": "to itch",
+      "madiya_latin": "oʔtānā",
+      "marathi": "खाजणे",
+      "madiya_dev": "ओअ्ताना",
+      "linkId": 590
+    },
+    {
+      "english": "to limp",
+      "madiya_latin": "kuṭnā",
+      "marathi": "लंगडणे",
+      "madiya_dev": "कुटना",
+      "linkId": 894
+    },
+    {
+      "english": "to lose energy, physical power / to be drained",
+      "madiya_latin": "jīvā levāp āynā",
+      "marathi": "शक्तिपात होणे",
+      "madiya_dev": "जीवा लेवाप आयना",
+      "linkId": 1286
+    },
+    {
+      "english": "to menstruate",
+      "madiya_latin": "palāte āynā",
+      "marathi": "बाजूला/ बाहेर बसणे, मासिक पाळी येणे",
+      "madiya_dev": "पलाते आयना",
+      "linkId": 1605
+    },
+    {
+      "english": "to pain, to ache",
+      "madiya_latin": "noynā",
+      "marathi": "दुखणे",
+      "madiya_dev": "नोयना",
+      "linkId": 3180
+    },
+    {
+      "english": "to recover (from an illness)",
+      "madiya_latin": "tyāknā",
+      "marathi": "बरे होणे",
+      "madiya_dev": "त्याकना",
+      "linkId": 1487
+    },
+    {
+      "english": "to sneeze",
+      "madiya_latin": "tuʔknā",
+      "marathi": "शिंकणे",
+      "madiya_dev": "तुअ्कना",
+      "linkId": 1417
+    },
+    {
+      "english": "to sprain",
+      "madiya_latin": "kiḍaknā",
+      "marathi": "लचकणे",
+      "madiya_dev": "किडकना",
+      "linkId": 862
+    },
+    {
+      "english": "to swell",
+      "madiya_latin": "toytānā",
+      "marathi": "सुजणे",
+      "madiya_dev": "तोयताना",
+      "linkId": 1480
+    },
+    {
+      "english": "to vomit",
+      "madiya_latin": "porsnā",
+      "marathi": "उलटी होणे",
+      "madiya_dev": "पोर्सना",
+      "linkId": 1940
+    },
+    {
+      "english": "wound, bruise, injury",
+      "madiya_latin": "nomur",
+      "marathi": "घाव, जखम",
+      "madiya_dev": "नोमुर",
+      "linkId": 3177
+    }
+  ],
+  "घर/Home": [
+    {
+      "english": "backyard of a house",
+      "madiya_latin": "neṭṭā",
+      "marathi": "घरामागचे परस",
+      "madiya_dev": "नेट्टा",
+      "linkId": 3119
+    },
+    {
+      "english": "bamboo / wicker door",
+      "madiya_latin": "taṭūḍ",
+      "marathi": "तट्ट्याचे दार",
+      "madiya_dev": "तटूड",
+      "linkId": 1328
+    },
+    {
+      "english": "beam",
+      "madiya_latin": "pāṭī",
+      "marathi": "तुळई",
+      "madiya_dev": "पाटी",
+      "linkId": 1646
+    },
+    {
+      "english": "coop",
+      "madiya_latin": "koɣ guḍā",
+      "marathi": "कोंबडीचे खुराडे",
+      "madiya_dev": "कोग़ गुडा",
+      "linkId": 1003
+    },
+    {
+      "english": "cowshed",
+      "madiya_latin": "koḍkā",
+      "marathi": "गोठा",
+      "madiya_dev": "कोडका",
+      "linkId": 1023
+    },
+    {
+      "english": "door",
+      "madiya_latin": "talpī",
+      "marathi": "दार",
+      "madiya_dev": "तल्पी",
+      "linkId": 1348
+    },
+    {
+      "english": "door made of horizontal bamboo rails",
+      "madiya_latin": "tāḍrā",
+      "marathi": "आडव्या बांबूचे दार",
+      "madiya_dev": "ताड्रा",
+      "linkId": 1366
+    },
+    {
+      "english": "goat pen",
+      "madiya_latin": "erre koḍkā",
+      "marathi": "शेळीचे खुराडे",
+      "madiya_dev": "एर्रे कोडका",
+      "linkId": 554
+    },
+    {
+      "english": "house",
+      "madiya_latin": "lon",
+      "marathi": "घर",
+      "madiya_dev": "लोन",
+      "linkId": 2629
+    },
+    {
+      "english": "iron rod",
+      "madiya_latin": "pusūl",
+      "marathi": "लोखंडाची सळई",
+      "madiya_dev": "पुसूल",
+      "linkId": 1804
+    },
+    {
+      "english": "kitchen",
+      "madiya_latin": "aṭnād lon",
+      "marathi": "स्वयंपाकघर",
+      "madiya_dev": "अटनाद लोन",
+      "linkId": 31
+    },
+    {
+      "english": "kitchen (in the yard)",
+      "madiya_latin": "cāpā",
+      "marathi": "(अंगणातील) स्वयंपाकघर",
+      "madiya_dev": "चापा",
+      "linkId": 1078
+    },
+    {
+      "english": "kitchen (in the yard)",
+      "madiya_latin": "sāvāḍ",
+      "marathi": "(अंगणातील) स्वयंपाकघर",
+      "madiya_dev": "सावाड",
+      "linkId": 1526
+    },
+    {
+      "english": "menstruation hut",
+      "madiya_latin": "kurmā lon (/guḍse)",
+      "marathi": "स्त्रियांसाठी पाळीच्या दिवसात बाजूला बसायचे घर",
+      "madiya_dev": "कुरमा लोन (/गुडसे)",
+      "linkId": 928
+    },
+    {
+      "english": "mesh of bamboo (for fencing)",
+      "madiya_latin": "tāṭrā",
+      "marathi": "बांबूची जाळी (कुंपणासाठी)",
+      "madiya_dev": "ताटरा",
+      "linkId": 1363
+    },
+    {
+      "english": "pig sty",
+      "madiya_latin": "paddī guḍā",
+      "marathi": "डुकराचे खुराडे",
+      "madiya_dev": "पद्दी गुडा",
+      "linkId": 1592
+    },
+    {
+      "english": "post and rail fence made of bamboo",
+      "madiya_latin": "velmī",
+      "marathi": "आडव्या बांबूंचे कुंपण",
+      "madiya_dev": "वेलमी",
+      "linkId": 2805
+    },
+    {
+      "english": "roof tile",
+      "madiya_latin": "kavelā",
+      "marathi": "छपराचे कौल",
+      "madiya_dev": "कवेला",
+      "linkId": 780
+    },
+    {
+      "english": "threshold",
+      "madiya_latin": "dārāvaṃḍī",
+      "marathi": "उंबरठा",
+      "madiya_dev": "दारावंडी",
+      "linkId": 3231
+    },
+    {
+      "english": "to thatch a roof",
+      "madiya_latin": "vesnā",
+      "marathi": "शाकारणे",
+      "madiya_dev": "वेसना",
+      "linkId": 2820
+    },
+    {
+      "english": "upper edge of the roof",
+      "madiya_latin": "moɣuṃjī",
+      "marathi": "छपराचे टोक",
+      "madiya_dev": "मोग़ुंजी",
+      "linkId": null
+    },
+    {
+      "english": "well",
+      "madiya_latin": "cuvvā",
+      "marathi": "विहीर",
+      "madiya_dev": "चुव्वा",
+      "linkId": 1102
+    },
+    {
+      "english": "wooden beam of the roof",
+      "madiya_latin": "vāsā",
+      "marathi": "छताचे आडवे लाकूड",
+      "madiya_dev": "वासा",
+      "linkId": 2723
+    },
+    {
+      "english": "wooden fence with pickets",
+      "madiya_latin": "vassī",
+      "marathi": "उभ्या लाकडाचे कुंपण",
+      "madiya_dev": "वस्सी",
+      "linkId": 2693
+    },
+    {
+      "english": "wooden post and rail fence",
+      "madiya_latin": "veṭāḍ",
+      "marathi": "आडव्या लाकडाचे कुंपण",
+      "madiya_dev": "वेटाड",
+      "linkId": 2774
+    },
+    {
+      "english": "woodshed",
+      "madiya_latin": "vaɣkī koḍkā",
+      "marathi": "लाकडाचा गोठा",
+      "madiya_dev": "वग़की कोडका",
+      "linkId": 2648
+    },
+    {
+      "english": "yard",
+      "madiya_latin": "ressā",
+      "marathi": "अंगण",
+      "madiya_dev": "रेस्सा",
+      "linkId": 2527
+    }
+  ],
+  "कीटक/Insects": [
+    {
+      "english": "a small bee",
+      "madiya_latin": "kaṃṭīl",
+      "marathi": "मधमाशीपेक्षा लहान माशी",
+      "madiya_dev": "कंटील",
+      "linkId": null
+    },
+    {
+      "english": "a type of ant",
+      "madiya_latin": "kostīr",
+      "marathi": "एक प्रकारची मुंगी",
+      "madiya_dev": "कोस्तीर",
+      "linkId": 1059
+    },
+    {
+      "english": "a type of bee",
+      "madiya_latin": "gumoɣ",
+      "marathi": "एक प्रकारची माशी",
+      "madiya_dev": "गुमोग़",
+      "linkId": 2915
+    },
+    {
+      "english": "a type of black ant",
+      "madiya_latin": "oɣī",
+      "marathi": "एक प्रकारची काळी मुंगी",
+      "madiya_dev": "ओग़ी",
+      "linkId": 610
+    },
+    {
+      "english": "a type of small bee",
+      "madiya_latin": "messū",
+      "marathi": "एक प्रकारची छोटी माशी",
+      "madiya_dev": "मेस्सू",
+      "linkId": null
+    },
+    {
+      "english": "ant",
+      "madiya_latin": "pette",
+      "marathi": "मुंगी",
+      "madiya_dev": "पेत्ते",
+      "linkId": 1836
+    },
+    {
+      "english": "beehive of a small bee",
+      "madiya_latin": "mesā vaṭṭe",
+      "marathi": "छोट्या मधमाशीचे पोळे",
+      "madiya_dev": "मेसा वट्टे",
+      "linkId": null
+    },
+    {
+      "english": "big black ant",
+      "madiya_latin": "koḍo",
+      "marathi": "मोठा काळा मुंगळा",
+      "madiya_dev": "कोडो",
+      "linkId": 1031
+    },
+    {
+      "english": "big red ant",
+      "madiya_latin": "lāī",
+      "marathi": "मोठी लाल मुंगी",
+      "madiya_dev": "लाई",
+      "linkId": 2565
+    },
+    {
+      "english": "burrow, den, anthill",
+      "madiya_latin": "puttī",
+      "marathi": "(मुंग्यांचे) वारूळ",
+      "madiya_dev": "पुत्ती",
+      "linkId": 1784
+    },
+    {
+      "english": "butterfly",
+      "madiya_latin": "pāpe",
+      "marathi": "फुलपाखरू",
+      "madiya_dev": "पापे",
+      "linkId": 1660
+    },
+    {
+      "english": "butterfly, dragonfly\r\nall kinds of insects",
+      "madiya_latin": "guge",
+      "marathi": "1.फुलपाखरू\r\n2.चतुर \r\n3.सर्व प्रकारचे किडे",
+      "madiya_dev": "गुगे",
+      "linkId": 2884
+    },
+    {
+      "english": "centipede",
+      "madiya_latin": "jarrī",
+      "marathi": "छोटी गोम",
+      "madiya_dev": "जर्री",
+      "linkId": 1220
+    },
+    {
+      "english": "earthworm",
+      "madiya_latin": "cāro",
+      "marathi": "गांडूळ",
+      "madiya_dev": "चारो",
+      "linkId": 1081
+    },
+    {
+      "english": "firefly",
+      "madiya_latin": "goɣmuke",
+      "marathi": "काजवा",
+      "madiya_dev": "गोग़मुके",
+      "linkId": 2959
+    },
+    {
+      "english": "fly",
+      "madiya_latin": "visī",
+      "marathi": "माशी",
+      "madiya_dev": "विसी",
+      "linkId": 2764
+    },
+    {
+      "english": "honeybee",
+      "madiya_latin": "oɣve visī",
+      "marathi": "मधमाशी",
+      "madiya_dev": "ओग़वे विसी",
+      "linkId": 607
+    },
+    {
+      "english": "honeycomb",
+      "madiya_latin": "oɣve ṭeṭṭe",
+      "marathi": "मधमाशीचे पोळे",
+      "madiya_dev": "ओग़वे टेट्टे",
+      "linkId": 605
+    },
+    {
+      "english": "insect",
+      "madiya_latin": "puḍuyū",
+      "marathi": "किडा",
+      "madiya_dev": "पुडुयू",
+      "linkId": 1782
+    },
+    {
+      "english": "insect, bug",
+      "madiya_latin": "goṃgre",
+      "marathi": "किडा",
+      "madiya_dev": "गोंगरे",
+      "linkId": 2979
+    },
+    {
+      "english": "leech",
+      "madiya_latin": "oṃḍe",
+      "marathi": "जळू",
+      "madiya_dev": "ओंडे",
+      "linkId": 678
+    },
+    {
+      "english": "louse",
+      "madiya_latin": "porkī",
+      "marathi": "ऊ",
+      "madiya_dev": "पोरकी",
+      "linkId": 1932
+    },
+    {
+      "english": "mosquito",
+      "madiya_latin": "nūlle",
+      "marathi": "डास",
+      "madiya_dev": "नूल्ले",
+      "linkId": 3091
+    },
+    {
+      "english": "nest of big red ants",
+      "madiya_latin": "ḍeḍā",
+      "marathi": "मोठ्या लाल मुंग्यांचे  झाडावर पानांनी बनवलेले घर",
+      "madiya_dev": "डेडा",
+      "linkId": 1174
+    },
+    {
+      "english": "rice weevil/ black insect found in grain",
+      "madiya_latin": "nūs",
+      "marathi": "पोरकिडा",
+      "madiya_dev": "नूस",
+      "linkId": 3093
+    },
+    {
+      "english": "shell",
+      "madiya_latin": "ipī",
+      "marathi": "शिंपला",
+      "madiya_dev": "इपी",
+      "linkId": 311
+    },
+    {
+      "english": "snail",
+      "madiya_latin": "koṃḍābukī",
+      "marathi": "गोगलगाय",
+      "madiya_dev": "कोंडाबुकी",
+      "linkId": 1067
+    },
+    {
+      "english": "spider",
+      "madiya_latin": "kopanbāɣā",
+      "marathi": "कोळी (कीटक)",
+      "madiya_dev": "कोपनबाग़ा",
+      "linkId": 1038
+    },
+    {
+      "english": "spider’s web",
+      "madiya_latin": "kopanbāɣā",
+      "marathi": "कोळ्याचे जाळे",
+      "madiya_dev": "कोपनबाग़ा",
+      "linkId": null
+    },
+    {
+      "english": "termite",
+      "madiya_latin": "elm",
+      "marathi": "कसर, उधळी,  वाळवी",
+      "madiya_dev": "एल्म",
+      "linkId": 560
+    },
+    {
+      "english": "the buzzing sound made by mosquitoes",
+      "madiya_latin": "kilīr kilīr",
+      "marathi": "डासांची गुणगुण",
+      "madiya_dev": "किलीर किलीर",
+      "linkId": null
+    },
+    {
+      "english": "tick",
+      "madiya_latin": "uḍmī",
+      "marathi": "गोचीड",
+      "madiya_dev": "उडमी",
+      "linkId": 403
+    }
+  ],
+  "अवजारे/Tools": [
+    {
+      "english": "a tool used to clean and plain the field",
+      "madiya_latin": "jammī",
+      "marathi": "शेतजमीन साफ, सपाट  करण्यासाठीचे एक साधन",
+      "madiya_dev": "जम्मी",
+      "linkId": 1216
+    },
+    {
+      "english": "adze - a tool used in carpentry",
+      "madiya_latin": "bāḍsī",
+      "marathi": "तासणी - सुताराचे एक अवजार",
+      "madiya_dev": "बाडसी",
+      "linkId": 2007
+    },
+    {
+      "english": "axe",
+      "madiya_latin": "māɣs",
+      "marathi": "कुऱ्हाड",
+      "madiya_dev": "माग़स",
+      "linkId": 2231
+    },
+    {
+      "english": "axe handle",
+      "madiya_latin": "kolā",
+      "marathi": "कुऱ्हाडीचा दांडा",
+      "madiya_dev": "कोला",
+      "linkId": 1054
+    },
+    {
+      "english": "de-husker",
+      "madiya_latin": "piroɣ",
+      "marathi": "शेतीतील धान्य आणि ताट वेगळे करण्याचे एक हत्यार",
+      "madiya_dev": "पिरोग़",
+      "linkId": 1726
+    },
+    {
+      "english": "forge fan/ blower - a blacksmith’s tool",
+      "madiya_latin": "paṃkā",
+      "marathi": "पंखा - लोहाराचे एक हत्यार",
+      "madiya_dev": "पंका",
+      "linkId": 1619
+    },
+    {
+      "english": "hammer",
+      "madiya_latin": "muṭṭī",
+      "marathi": "हातोडा",
+      "madiya_dev": "मुट्टी",
+      "linkId": 2339
+    },
+    {
+      "english": "jack-plane",
+      "madiya_latin": "randā",
+      "marathi": "रंधा",
+      "madiya_dev": "रंदा",
+      "linkId": 2469
+    },
+    {
+      "english": "knife",
+      "madiya_latin": "kasæɣ",
+      "marathi": "सुरी, चाकू",
+      "madiya_dev": "कसॅग़",
+      "linkId": 786
+    },
+    {
+      "english": "mattock",
+      "madiya_latin": "pikās",
+      "marathi": "टिकाव",
+      "madiya_dev": "पिकास",
+      "linkId": 1701
+    },
+    {
+      "english": "plough",
+      "madiya_latin": "nāṃgīl",
+      "marathi": "नांगर",
+      "madiya_dev": "नांगील",
+      "linkId": 3044
+    },
+    {
+      "english": "plowshare",
+      "madiya_latin": "pāḍūm",
+      "marathi": "नांगराचा फाळ",
+      "madiya_dev": "पाडूम",
+      "linkId": 1653
+    },
+    {
+      "english": "saw",
+      "madiya_latin": "āre",
+      "marathi": "करवत",
+      "madiya_dev": "आरे",
+      "linkId": 236
+    },
+    {
+      "english": "shovel",
+      "madiya_latin": "pāvḍā",
+      "marathi": "फावडे",
+      "madiya_dev": "पावडा",
+      "linkId": 1682
+    },
+    {
+      "english": "sickle, scythe",
+      "madiya_latin": "eṭṭāḍ /eṭāḍī",
+      "marathi": "विळा",
+      "madiya_dev": "एट्टाड /एटाडी",
+      "linkId": 500
+    },
+    {
+      "english": "small shovel, hoe",
+      "madiya_latin": "gudaḍ",
+      "marathi": "छोटे फावडे",
+      "madiya_dev": "गुदड",
+      "linkId": 2902
+    }
+  ],
+  "नातेवाईक/Kinship": [
+    {
+      "english": "aunt  - paternal -father’s sister",
+      "madiya_latin": "sāsū",
+      "marathi": "आत्या",
+      "madiya_dev": "सासू",
+      "linkId": 1527
+    },
+    {
+      "english": "aunt - paternal - father’s sister",
+      "madiya_latin": "āto",
+      "marathi": "आत्या",
+      "madiya_dev": "आतो",
+      "linkId": 184
+    },
+    {
+      "english": "aunt-  paternal -father’s sister",
+      "madiya_latin": "poye",
+      "marathi": "आत्या",
+      "madiya_dev": "पोये",
+      "linkId": 1931
+    },
+    {
+      "english": "aunt - maternal - the wife of one’s mother’s brother",
+      "madiya_latin": "poye",
+      "marathi": "मामी",
+      "madiya_dev": "पोये",
+      "linkId": 1931
+    },
+    {
+      "english": "aunt- maternal - mother’s sister",
+      "madiya_latin": "kucī",
+      "marathi": "मावशी",
+      "madiya_dev": "कुची",
+      "linkId": 892
+    },
+    {
+      "english": "aunt - paternal - the wife of one’s father’s elder brother",
+      "madiya_latin": "perī",
+      "marathi": "थोरली काकू",
+      "madiya_dev": "पेरी",
+      "linkId": 1852
+    },
+    {
+      "english": "aunt- paternal -  the wife of one’s father’s younger brother",
+      "madiya_latin": "kucī",
+      "marathi": "धाकटी काकू",
+      "madiya_dev": "कुची",
+      "linkId": 892
+    },
+    {
+      "english": "aunt -the wife of the paternal uncle",
+      "madiya_latin": "yāyāl",
+      "marathi": "काकू",
+      "madiya_dev": "यायाल",
+      "linkId": 2468
+    },
+    {
+      "english": "brother- elder brother",
+      "madiya_latin": "dādā",
+      "marathi": "थोरला भाऊ",
+      "madiya_dev": "दादा",
+      "linkId": 3216
+    },
+    {
+      "english": "brother- in- law- husband of the sister",
+      "madiya_latin": "eḍamtoɣ",
+      "marathi": "मेहुणा",
+      "madiya_dev": "एडमतोग़",
+      "linkId": 503
+    },
+    {
+      "english": "brother- in- law- wife’s brother/ sister’s husband",
+      "madiya_latin": "saṃgī",
+      "marathi": "मेहुणा",
+      "madiya_dev": "संगी",
+      "linkId": 1516
+    },
+    {
+      "english": "brother- younger brother",
+      "madiya_latin": "tamo",
+      "marathi": "धाकटा भाऊ",
+      "madiya_dev": "तमो",
+      "linkId": 1340
+    },
+    {
+      "english": "brother-in- law - husband of the elder sister",
+      "madiya_latin": "bāṭo",
+      "marathi": "मोठ्या बहिणीचा नवरा, थोरला मेव्हणा",
+      "madiya_dev": "बाटो",
+      "linkId": 2006
+    },
+    {
+      "english": "brother-in-law -  husband’s younger brother",
+      "madiya_latin": "æɣuṃḍī",
+      "marathi": "नवऱ्याचा धाकटा भाऊ, धाकटा दीर",
+      "madiya_dev": "ॲग़ुंडी",
+      "linkId": 702
+    },
+    {
+      "english": "brother-in-law - elder brother of the husband",
+      "madiya_latin": "murayā",
+      "marathi": "नवऱ्याचा थोरला भाऊ, थोरला दीर",
+      "madiya_dev": "मुरया",
+      "linkId": 2372
+    },
+    {
+      "english": "child, baby boy",
+      "madiya_latin": "māɣī",
+      "marathi": "बाळ, मुलगा",
+      "madiya_dev": "माग़ी",
+      "linkId": 2232
+    },
+    {
+      "english": "children, kids, offspring",
+      "madiya_latin": "māɣmiyāḍ",
+      "marathi": "मुलेबाळे",
+      "madiya_dev": "माग़मियाड",
+      "linkId": 2229
+    },
+    {
+      "english": "cousin brother -  paternal - son of father’s younger brother",
+      "madiya_latin": "kākānā pekāl",
+      "marathi": "चुलत भाऊ (धाकट्या काकाचा मुलगा)",
+      "madiya_dev": "काकाना पेकाल",
+      "linkId": 801
+    },
+    {
+      "english": "cousin brother -maternal - son of mother’s brother",
+      "madiya_latin": "saṃgī",
+      "marathi": "मामेभाऊ",
+      "madiya_dev": "संगी",
+      "linkId": 1516
+    },
+    {
+      "english": "cousin brother - paternal - son of father’s sister",
+      "madiya_latin": "saṃgī",
+      "marathi": "आत्तेभाऊ",
+      "madiya_dev": "संगी",
+      "linkId": 1516
+    },
+    {
+      "english": "cousin sister -  paternal - daughter of father’s younger brother",
+      "madiya_latin": "kākānā pillā",
+      "marathi": "चुलत बहीण (धाकट्या काकाची मुलगी)",
+      "madiya_dev": "काकाना पिल्ला",
+      "linkId": 800
+    },
+    {
+      "english": "cousin sister - maternal -  daughter of mother’s brother",
+      "madiya_latin": "saṃgo",
+      "marathi": "मामेबहीण",
+      "madiya_dev": "संगो",
+      "linkId": 1517
+    },
+    {
+      "english": "cousin sister- paternal - daughter of father’s sister",
+      "madiya_latin": "saṃgo",
+      "marathi": "आत्तेबहीण",
+      "madiya_dev": "संगो",
+      "linkId": 1517
+    },
+    {
+      "english": "cousin sister- daughter of maternal uncle",
+      "madiya_latin": "aṃgo",
+      "marathi": "मामेबहीण",
+      "madiya_dev": "अंगो",
+      "linkId": 145
+    },
+    {
+      "english": "cousin sister- daughter of paternal aunt",
+      "madiya_latin": "aṃgo",
+      "marathi": "आत्तेबहीण",
+      "madiya_dev": "अंगो",
+      "linkId": 145
+    },
+    {
+      "english": "daughter",
+      "madiya_latin": "mayāḍ",
+      "marathi": "मुलगी",
+      "madiya_dev": "मयाड",
+      "linkId": 2202
+    },
+    {
+      "english": "daughter",
+      "madiya_latin": "pillā",
+      "marathi": "मुलगी",
+      "madiya_dev": "पिल्ला",
+      "linkId": 1727
+    },
+    {
+      "english": "daughter- the eldest daughter",
+      "madiya_latin": "modul pillā",
+      "marathi": "थोरली मुलगी",
+      "madiya_dev": "मोदुल पिल्ला",
+      "linkId": 2446
+    },
+    {
+      "english": "daughter-in-law",
+      "madiya_latin": "koyyāḍ",
+      "marathi": "सून",
+      "madiya_dev": "कोय्याड",
+      "linkId": 1046
+    },
+    {
+      "english": "family members",
+      "madiya_latin": "lontā muḍūn",
+      "marathi": "घरचे लोक, कुटुंबीय",
+      "madiya_dev": "लोनता मुडून",
+      "linkId": 2347
+    },
+    {
+      "english": "family members",
+      "madiya_latin": "lotā / lontā  mul",
+      "marathi": "घरचे लोक, कुटुंबीय",
+      "madiya_dev": "लोता / लोनता मुल",
+      "linkId": 2384
+    },
+    {
+      "english": "father",
+      "madiya_latin": "bābāl",
+      "marathi": "वडील",
+      "madiya_dev": "बाबाल",
+      "linkId": 2013
+    },
+    {
+      "english": "father- someone else’s father",
+      "madiya_latin": "tappe",
+      "marathi": "दुसऱ्याचे वडील",
+      "madiya_dev": "तप्पे",
+      "linkId": 1338
+    },
+    {
+      "english": "father- your father",
+      "madiya_latin": "miyamāl",
+      "marathi": "तुझे वडील",
+      "madiya_dev": "मियमाल",
+      "linkId": 2297
+    },
+    {
+      "english": "father-in-law",
+      "madiya_latin": "māmā",
+      "marathi": "सासरा",
+      "madiya_dev": "मामा",
+      "linkId": 2249
+    },
+    {
+      "english": "grandfather- maternal",
+      "madiya_latin": "akko",
+      "marathi": "आजोबा, आईचे वडील",
+      "madiya_dev": "अक्को",
+      "linkId": 8
+    },
+    {
+      "english": "grandfather- paternal",
+      "madiya_latin": "tādo",
+      "marathi": "आजोबा, वडिलांचे वडील",
+      "madiya_dev": "तादो",
+      "linkId": 1367
+    },
+    {
+      "english": "grandmother- maternal",
+      "madiya_latin": "kāko",
+      "marathi": "आज्जी, आईची आई",
+      "madiya_dev": "काको",
+      "linkId": 802
+    },
+    {
+      "english": "grandmother- paternal",
+      "madiya_latin": "bāpī",
+      "marathi": "आज्जी, वडिलांची आई",
+      "madiya_dev": "बापी",
+      "linkId": 2010
+    },
+    {
+      "english": "husband",
+      "madiya_latin": "lotoɣ",
+      "marathi": "नवरा",
+      "madiya_dev": "लोतोग़",
+      "linkId": 2625
+    },
+    {
+      "english": "husband",
+      "madiya_latin": "mujjo",
+      "marathi": "नवरा",
+      "madiya_dev": "मुज्जो",
+      "linkId": 2336
+    },
+    {
+      "english": "mother",
+      "madiya_latin": "avāl",
+      "marathi": "आई",
+      "madiya_dev": "अवाल",
+      "linkId": 123
+    },
+    {
+      "english": "mother /aunt",
+      "madiya_latin": "yāyāl",
+      "marathi": "आई /काकू",
+      "madiya_dev": "यायाल",
+      "linkId": 2468
+    },
+    {
+      "english": "mother- someone else’s mother",
+      "madiya_latin": "taloɣ",
+      "marathi": "दुसऱ्याची आई",
+      "madiya_dev": "तलोग़",
+      "linkId": 1346
+    },
+    {
+      "english": "mother- your mother",
+      "madiya_latin": "miyāl",
+      "marathi": "तुझी आई",
+      "madiya_dev": "मियाल",
+      "linkId": 2299
+    },
+    {
+      "english": "mother-in-law",
+      "madiya_latin": "poye",
+      "marathi": "सासू",
+      "madiya_dev": "पोये",
+      "linkId": 1931
+    },
+    {
+      "english": "mother-in-law",
+      "madiya_latin": "āto",
+      "marathi": "सासू",
+      "madiya_dev": "आतो",
+      "linkId": 184
+    },
+    {
+      "english": "mother-in-law",
+      "madiya_latin": "sāsū",
+      "marathi": "सासू",
+      "madiya_dev": "सासू",
+      "linkId": 1527
+    },
+    {
+      "english": "nephew",
+      "madiya_latin": "anemāɣī",
+      "marathi": "भाचा",
+      "madiya_dev": "अनेमाग़ी",
+      "linkId": 69
+    },
+    {
+      "english": "nephew- son of the elder brother-in-law",
+      "madiya_latin": "murayāmāɣī",
+      "marathi": "पुतण्या (थोरल्या दिराचा मुलगा)",
+      "madiya_dev": "मुरयामाग़ी",
+      "linkId": 2374
+    },
+    {
+      "english": "niece",
+      "madiya_latin": "anemayāḍ",
+      "marathi": "भाची",
+      "madiya_dev": "अनेमयाड",
+      "linkId": 68
+    },
+    {
+      "english": "niece - daughter of the elder brother-in-law",
+      "madiya_latin": "murayāmayāḍ",
+      "marathi": "पुतणी (थोरल्या दिराची मुलगी)",
+      "madiya_dev": "मुरयामयाड",
+      "linkId": 2373
+    },
+    {
+      "english": "one’s child’s in-laws",
+      "madiya_latin": "pārī",
+      "marathi": "व्याही",
+      "madiya_dev": "पारी",
+      "linkId": 1668
+    },
+    {
+      "english": "relative (man)",
+      "madiya_latin": "jīvātalātoɣ",
+      "marathi": "नातेवाईक (पुरुष)",
+      "madiya_dev": "जीवातलातोग़",
+      "linkId": 1289
+    },
+    {
+      "english": "relative (woman)",
+      "madiya_latin": "jīvātalātā",
+      "marathi": "नातेवाईक(स्त्री)",
+      "madiya_dev": "जीवातलाता",
+      "linkId": 1288
+    },
+    {
+      "english": "relatives",
+      "madiya_latin": "tāɣmulū",
+      "marathi": "नातेवाईक",
+      "madiya_dev": "ताग़मुलू",
+      "linkId": 1361
+    },
+    {
+      "english": "sister- elder sister",
+      "madiya_latin": "ayyāl",
+      "marathi": "थोरली बहीण",
+      "madiya_dev": "अय्याल",
+      "linkId": 88
+    },
+    {
+      "english": "sister- younger sister",
+      "madiya_latin": "elāḍ",
+      "marathi": "धाकटी बहीण",
+      "madiya_dev": "एलाड",
+      "linkId": 558
+    },
+    {
+      "english": "sister- younger sister",
+      "madiya_latin": "elo",
+      "marathi": "धाकटी बहीण",
+      "madiya_dev": "एलो",
+      "linkId": 559
+    },
+    {
+      "english": "sister- in- law- wife’s sister",
+      "madiya_latin": "saṃgo",
+      "marathi": "मेव्हणी",
+      "madiya_dev": "संगो",
+      "linkId": 1517
+    },
+    {
+      "english": "sister-in-law - husband’s  elder sister",
+      "madiya_latin": "porāḍ",
+      "marathi": "थोरली नणंद, नवऱ्याची थोरली बहीण",
+      "madiya_dev": "पोराड",
+      "linkId": 1937
+    },
+    {
+      "english": "sister -in-law - husband’s younger sister",
+      "madiya_latin": "kokāḍ",
+      "marathi": "धाकटी नणंद",
+      "madiya_dev": "कोकाड",
+      "linkId": 1000
+    },
+    {
+      "english": "sister-in-law - brother’s wife",
+      "madiya_latin": "aṃge",
+      "marathi": "वहिनी",
+      "madiya_dev": "अंगे",
+      "linkId": 144
+    },
+    {
+      "english": "sister-in-law - wife of brother-in-law",
+      "madiya_latin": "æɣyāḍ",
+      "marathi": "जाऊ - दिराची बायको",
+      "madiya_dev": "ॲग़याड",
+      "linkId": 697
+    },
+    {
+      "english": "son",
+      "madiya_latin": "peḍā",
+      "marathi": "मुलगा",
+      "madiya_dev": "पेडा",
+      "linkId": 1834
+    },
+    {
+      "english": "son",
+      "madiya_latin": "pekāl",
+      "marathi": "मुलगा",
+      "madiya_dev": "पेकाल",
+      "linkId": 1831
+    },
+    {
+      "english": "son",
+      "madiya_latin": "māɣ",
+      "marathi": "मुलगा",
+      "madiya_dev": "माग़",
+      "linkId": 2227
+    },
+    {
+      "english": "son of mother’s brother, maternal cousin",
+      "madiya_latin": "maryoɣ",
+      "marathi": "मामाचा मुलगा, मामेभाऊ",
+      "madiya_dev": "मरयोग़",
+      "linkId": null
+    },
+    {
+      "english": "son- the eldest son",
+      "madiya_latin": "modul pekāl",
+      "marathi": "थोरला मुलगा",
+      "madiya_dev": "मोदुल पेकाल",
+      "linkId": 2447
+    },
+    {
+      "english": "son-in-law",
+      "madiya_latin": "ane",
+      "marathi": "जावई",
+      "madiya_dev": "अने",
+      "linkId": 67
+    },
+    {
+      "english": "son-in- law who lives at his wife’s house",
+      "madiya_latin": "lāmane",
+      "marathi": "घरजावई",
+      "madiya_dev": "लामने",
+      "linkId": 2576
+    },
+    {
+      "english": "step mother",
+      "madiya_latin": "kucī",
+      "marathi": "सावत्र आई",
+      "madiya_dev": "कुची",
+      "linkId": 892
+    },
+    {
+      "english": "uncle - paternal - father’s elder brother",
+      "madiya_latin": "pepī",
+      "marathi": "थोरला काका",
+      "madiya_dev": "पेपी",
+      "linkId": 1848
+    },
+    {
+      "english": "uncle - paternal -father’s younger brother",
+      "madiya_latin": "kākā",
+      "marathi": "धाकटा काका",
+      "madiya_dev": "काका",
+      "linkId": 798
+    },
+    {
+      "english": "uncle -maternal - brother of one's mother",
+      "madiya_latin": "māmā",
+      "marathi": "मामा",
+      "madiya_dev": "मामा",
+      "linkId": 2249
+    },
+    {
+      "english": "wife",
+      "madiya_latin": "lotād",
+      "marathi": "बायको",
+      "madiya_dev": "लोताद",
+      "linkId": 2624
+    },
+    {
+      "english": "wife",
+      "madiya_latin": "mutte",
+      "marathi": "बायको",
+      "madiya_dev": "मुत्ते",
+      "linkId": 2350
+    }
+  ],
+  "कंद/Tubers": [
+    {
+      "english": "a type of tuber",
+      "madiya_latin": "goṃde māṭī",
+      "marathi": "एक प्रकारचा कंद",
+      "madiya_dev": "गोंदे माटी",
+      "linkId": 2982
+    },
+    {
+      "english": "a type of tuber",
+      "madiya_latin": "cunnā māṭī",
+      "marathi": "एक प्रकारचा कंद",
+      "madiya_dev": "चुन्ना माटी",
+      "linkId": 1101
+    },
+    {
+      "english": "air-potato/ air-yam (Dioscorea)",
+      "madiya_latin": "ād māṭī",
+      "marathi": "मटारू/ डुक्करकंद",
+      "madiya_dev": "आद माटी",
+      "linkId": 193
+    },
+    {
+      "english": "Bengal curant (Carissa carandas )",
+      "madiya_latin": "kāyāmāṭī",
+      "marathi": "कारंदा",
+      "madiya_dev": "कायामाटी",
+      "linkId": 826
+    },
+    {
+      "english": "bulb of waterlily",
+      "madiya_latin": "dīpā māṭī",
+      "marathi": "कुमुदिनी फुलाचा कंद",
+      "madiya_dev": "दीपा माटी",
+      "linkId": 3252
+    },
+    {
+      "english": "bulb, tuber",
+      "madiya_latin": "māṭī",
+      "marathi": "कंद",
+      "madiya_dev": "माटी",
+      "linkId": 2237
+    },
+    {
+      "english": "sweet potato",
+      "madiya_latin": "rāsāmāṭī",
+      "marathi": "रताळे",
+      "madiya_dev": "रासामाटी",
+      "linkId": 2487
+    },
+    {
+      "english": "taro root",
+      "madiya_latin": "guṃḍe māṭī",
+      "marathi": "अळूचा कंद",
+      "madiya_dev": "गुंडे माटी",
+      "linkId": 2930
+    },
+    {
+      "english": "tuber of toddy palm",
+      "madiya_latin": "tāḍmāṭī",
+      "marathi": "ताडाचा कंद",
+      "madiya_dev": "ताडमाटी",
+      "linkId": 1365
+    }
+  ],
+  "धातू/Metals": [
+    {
+      "english": "brass",
+      "madiya_latin": "ittuḍ",
+      "marathi": "पितळ",
+      "madiya_dev": "इत्तुड",
+      "linkId": 299
+    },
+    {
+      "english": "charcoal",
+      "madiya_latin": "irkī",
+      "marathi": "कोळसा",
+      "madiya_dev": "इर्की",
+      "linkId": 324
+    },
+    {
+      "english": "copper",
+      "madiya_latin": "rāgī",
+      "marathi": "तांबे",
+      "madiya_dev": "रागी",
+      "linkId": 2474
+    },
+    {
+      "english": "gold",
+      "madiya_latin": "baṃgār",
+      "marathi": "सोने",
+      "madiya_dev": "बंगार",
+      "linkId": 1995
+    },
+    {
+      "english": "iron",
+      "madiya_latin": "kaccī",
+      "marathi": "लोखंड",
+      "madiya_dev": "कच्ची",
+      "linkId": 709
+    },
+    {
+      "english": "silver",
+      "madiya_latin": "veṃḍī",
+      "marathi": "चांदी",
+      "madiya_dev": "वेंडी",
+      "linkId": 2827
+    }
+  ],
+  "झाड/Trees": [
+    {
+      "english": "Bamboo",
+      "madiya_latin": "idī",
+      "marathi": "बांबू",
+      "madiya_dev": "इदी",
+      "linkId": 303
+    },
+    {
+      "english": "Bamboo",
+      "madiya_latin": "vedūr",
+      "marathi": "बांबू",
+      "madiya_dev": "वेदूर",
+      "linkId": 2788
+    },
+    {
+      "english": "Banyan tree",
+      "madiya_latin": "maɣāḍ marrā",
+      "marathi": "वडाचे झाड",
+      "madiya_dev": "मग़ाड मर्रा",
+      "linkId": 2192
+    },
+    {
+      "english": "Ceylon Ironwood (Manilkara hexandra,\r\nHolarrhena pubescens)",
+      "madiya_latin": "pāle marrā",
+      "marathi": "खिरणी, कुडा",
+      "madiya_dev": "पाले मर्रा",
+      "linkId": 1678
+    },
+    {
+      "english": "Ceylon Oak tree (Careya arborea)",
+      "madiya_latin": "kūmuḍ marrā",
+      "marathi": "कुंभा",
+      "madiya_dev": "कुमुड मर्रा",
+      "linkId": 925
+    },
+    {
+      "english": "Cheeseweed",
+      "madiya_latin": "piḍaṃdil marrā",
+      "marathi": "लेंडेबोंडगा",
+      "madiya_dev": "पिडंदिल मर्रा",
+      "linkId": 1709
+    },
+    {
+      "english": "Chilla tree",
+      "madiya_latin": "minyaɣ marrā",
+      "marathi": "पिंपरी/भोकोडा",
+      "madiya_dev": "मिन्याग़ मर्रा",
+      "linkId": 2294
+    },
+    {
+      "english": "Cluster Fig tree (ficus-racemose)",
+      "madiya_latin": "toyā marrā",
+      "marathi": "उंबर",
+      "madiya_dev": "तोया मर्रा",
+      "linkId": 1482
+    },
+    {
+      "english": "Cuddapah Almond tree",
+      "madiya_latin": "rekā marrā",
+      "marathi": "चारोळी",
+      "madiya_dev": "रेका मर्रा",
+      "linkId": 2508
+    },
+    {
+      "english": "East Indian Ebony   (Diospyros melanoxylon)",
+      "madiya_latin": "tumīr marrā",
+      "marathi": "टेंभूर",
+      "madiya_dev": "तुमीर मर्रा",
+      "linkId": 1426
+    },
+    {
+      "english": "Flame of the forest (Bastard Teak, Parrot Tree, Butea gum)",
+      "madiya_latin": "moṃṭoɣmarrā",
+      "marathi": "पळस",
+      "madiya_dev": "मोंटोग़मर्रा",
+      "linkId": null
+    },
+    {
+      "english": "Green Chiretta  (Andrographis paniculata)",
+      "madiya_latin": "kāyākaṭṭī",
+      "marathi": "भुईनिंब",
+      "madiya_dev": "कायाकट्टी",
+      "linkId": 824
+    },
+    {
+      "english": "Indian Bat tree",
+      "madiya_latin": "pipil marrā",
+      "marathi": "पिपली/ पिपरी",
+      "madiya_dev": "पिपिल मर्रा",
+      "linkId": 1714
+    },
+    {
+      "english": "Indian Beech tree (Pongamia pinnata)",
+      "madiya_latin": "gārūm marrā",
+      "marathi": "करंज",
+      "madiya_dev": "गारूम मर्रा",
+      "linkId": 2870
+    },
+    {
+      "english": "Indian Elm/ Jungle Cork tree (Holoptelea integrifolia)",
+      "madiya_latin": "dulī marrā",
+      "marathi": "वावळा",
+      "madiya_dev": "दुली मर्रा",
+      "linkId": 3262
+    },
+    {
+      "english": "Indian Laurel (Terminalia alata)",
+      "madiya_latin": "mard marrā",
+      "marathi": "ऐन/ येन",
+      "madiya_dev": "मर्द मर्रा",
+      "linkId": 2205
+    },
+    {
+      "english": "Indian Tinospora (Tinosphora cordifolia) name of a creeper",
+      "madiya_latin": "māsūṃḍatoṃḍā",
+      "marathi": "गूळवेल",
+      "madiya_dev": "मासूंडतोंडा",
+      "linkId": 2267
+    },
+    {
+      "english": "Lacquer tree (Toxicodendron vernicifluum)",
+      "madiya_latin": "pusī marrā",
+      "marathi": "कुसुम/लाख",
+      "madiya_dev": "पुसी मर्रा",
+      "linkId": 1803
+    },
+    {
+      "english": "Mahua tree   (Madhuca longifolia)",
+      "madiya_latin": "irap marrā",
+      "marathi": "मोहाचे झाड",
+      "madiya_dev": "इरप मर्रा",
+      "linkId": 318
+    },
+    {
+      "english": "Mango tree",
+      "madiya_latin": "maɣkā marrā",
+      "marathi": "आंब्याचे झाड",
+      "madiya_dev": "मग़का मर्रा",
+      "linkId": 2191
+    },
+    {
+      "english": "name of a tree",
+      "madiya_latin": "nemur marrā",
+      "marathi": "एका झाडाचे नाव",
+      "madiya_dev": "नेमुर मर्रा",
+      "linkId": 3128
+    },
+    {
+      "english": "Nandee tree (Lagerstroemia Lanciolata)",
+      "madiya_latin": "veṃɣɔɣ marrā",
+      "marathi": "बोंडारा",
+      "madiya_dev": "वेंग़ॉग़ मर्रा",
+      "linkId": 2822
+    },
+    {
+      "english": "Neem tree (Azadirachta indica)",
+      "madiya_latin": "vepā marrā",
+      "marathi": "कडुलिंब",
+      "madiya_dev": "वेपा मर्रा",
+      "linkId": 2791
+    },
+    {
+      "english": "Peepal tree / Fig tree",
+      "madiya_latin": "āl marrā",
+      "marathi": "पिंपळ",
+      "madiya_dev": "आल मर्रा",
+      "linkId": 243
+    },
+    {
+      "english": "Spinous Kino   (Bridelia retusa)",
+      "madiya_latin": "kassī marrā",
+      "marathi": "आसांना",
+      "madiya_dev": "कस्सी मर्रा",
+      "linkId": 785
+    },
+    {
+      "english": "Teak-wood tree",
+      "madiya_latin": "ṭekā marrā",
+      "marathi": "साग",
+      "madiya_dev": "टेका मर्रा",
+      "linkId": 1121
+    },
+    {
+      "english": "Toxic Gooseberry  (Cleistanthus collinus)",
+      "madiya_latin": "oḍsā marrā",
+      "marathi": "गरारी",
+      "madiya_dev": "ओडसा मर्रा",
+      "linkId": 617
+    },
+    {
+      "english": "tree of Indian jujube",
+      "madiya_latin": "reṃgā marrā",
+      "marathi": "बोराचे झाड",
+      "madiya_dev": "रेंगा मर्रा",
+      "linkId": 2529
+    },
+    {
+      "english": "tree of small java plum",
+      "madiya_latin": "ḍuṃgā marrā",
+      "marathi": "छोट्या जांभळाचे झाड",
+      "madiya_dev": "डुंगा मर्रा",
+      "linkId": 1167
+    },
+    {
+      "english": "White Turmeric",
+      "madiya_latin": "soɣsuṃḍ marrā",
+      "marathi": "कचोरा",
+      "madiya_dev": "सोग़सुंड मर्रा",
+      "linkId": 1550
+    },
+    {
+      "english": "Wild Date palm",
+      "madiya_latin": "iṃdī marrā",
+      "marathi": "शिंदी",
+      "madiya_dev": "इंदी मर्रा",
+      "linkId": 350
+    },
+    {
+      "english": "Zunna berry  (Ziziphus rugosa) - name of a climber",
+      "madiya_latin": "ure toṃḍā",
+      "marathi": "झुन्ना बेरी - एका वेलीचे नाव",
+      "madiya_dev": "उरे तोंडा",
+      "linkId": 432
+    },
+    {
+      "english": "bamboo leaf",
+      "madiya_latin": "id ākī",
+      "marathi": "बांबूचे पान",
+      "madiya_dev": "इद आकी",
+      "linkId": 301
+    },
+    {
+      "english": "bark of a tree",
+      "madiya_latin": "marrātā tolā",
+      "marathi": "झाडाची साल",
+      "madiya_dev": "मर्राता तोला",
+      "linkId": 1484
+    },
+    {
+      "english": "bark/ skin of the mahua tree",
+      "madiya_latin": "irap tolā",
+      "marathi": "मोहाच्या झाडाचे साल",
+      "madiya_dev": "इरप तोला",
+      "linkId": 317
+    },
+    {
+      "english": "base of a tree trunk",
+      "madiya_latin": "modul",
+      "marathi": "सुरुवातीचा, मुळाकडचा  भाग (झाडाचा)",
+      "madiya_dev": "मोदुल",
+      "linkId": 2448
+    },
+    {
+      "english": "big /strong root",
+      "madiya_latin": "maḍḍā",
+      "marathi": "मोठे मूळ",
+      "madiya_dev": "मड्डा",
+      "linkId": 2197
+    },
+    {
+      "english": "branch of a tree",
+      "madiya_latin": "kāṃdā",
+      "marathi": "फांदी",
+      "madiya_dev": "कांदा",
+      "linkId": 857
+    },
+    {
+      "english": "branch of a tree",
+      "madiya_latin": "koɣ",
+      "marathi": "फांदी",
+      "madiya_dev": "कोग़",
+      "linkId": null
+    },
+    {
+      "english": "climber, creeper",
+      "madiya_latin": "toṃḍā",
+      "marathi": "वेल",
+      "madiya_dev": "तोंडा",
+      "linkId": 1486
+    },
+    {
+      "english": "big leaf of the Toddy Palm",
+      "madiya_latin": "ḍekkā",
+      "marathi": "ताडीच्या झाडाचे मोठे पान",
+      "madiya_dev": "डेक्का",
+      "linkId": 1172
+    },
+    {
+      "english": "edible tree gum, sap",
+      "madiya_latin": "evyāɣ",
+      "marathi": "झाडाचा चिक, डिंक",
+      "madiya_dev": "एव्याग़",
+      "linkId": 577
+    },
+    {
+      "english": "leaf of a tree",
+      "madiya_latin": "ākī",
+      "marathi": "झाडाचे पान",
+      "madiya_dev": "आकी",
+      "linkId": 166
+    },
+    {
+      "english": "small root",
+      "madiya_latin": "ir",
+      "marathi": "छोटे मूळ",
+      "madiya_dev": "इर",
+      "linkId": 316
+    },
+    {
+      "english": "the top of a tree",
+      "madiya_latin": "koḍḍī",
+      "marathi": "झाडाचा शेंडा",
+      "madiya_dev": "कोड्डी",
+      "linkId": 1033
+    },
+    {
+      "english": "tree",
+      "madiya_latin": "marrā",
+      "marathi": "झाड",
+      "madiya_dev": "मर्रा",
+      "linkId": 2207
+    },
+    {
+      "english": "trunk of a tree",
+      "madiya_latin": "moddī",
+      "marathi": "झाडाचे खोड",
+      "madiya_dev": "मोद्दी",
+      "linkId": 2449
+    },
+    {
+      "english": "wood",
+      "madiya_latin": "vaɣkī",
+      "marathi": "लाकूड",
+      "madiya_dev": "वग़की",
+      "linkId": 2647
+    }
+  ],
+  "दागिना/Ornaments": [
+    {
+      "english": "a type of anklet",
+      "madiya_latin": "māṃḍrā",
+      "marathi": "पायात घालण्याचा एक प्रकारचा दागिना",
+      "madiya_dev": "मांडरा",
+      "linkId": 2271
+    },
+    {
+      "english": "an ornament of the shape of the peepal leaf worn in the upper part of the ear",
+      "madiya_latin": "āl ākī",
+      "marathi": "पिंपळाच्या पानाच्या आकाराचा कानात वर घालण्याचा एक दागिना",
+      "madiya_dev": "आल आकी",
+      "linkId": 241
+    },
+    {
+      "english": "bangle",
+      "madiya_latin": "gājī",
+      "marathi": "बांगडी",
+      "madiya_dev": "गाजी",
+      "linkId": 2859
+    },
+    {
+      "english": "big ornament worn in the ear",
+      "madiya_latin": "ṭāpsā",
+      "marathi": "कानात घालायचा एक मोठा दागिना",
+      "madiya_dev": "टापसा",
+      "linkId": 1114
+    },
+    {
+      "english": "finger-/toe ring",
+      "madiya_latin": "mudā",
+      "marathi": "अंगठी, जोडवी",
+      "madiya_dev": "मुदा",
+      "linkId": 2353
+    },
+    {
+      "english": "necklace",
+      "madiya_latin": "sutā",
+      "marathi": "गळ्यातील जाड सर",
+      "madiya_dev": "सुता",
+      "linkId": 1547
+    },
+    {
+      "english": "necklace made of coins",
+      "madiya_latin": "ḍabī",
+      "marathi": "पैशाची माळ",
+      "madiya_dev": "डबी",
+      "linkId": 1139
+    },
+    {
+      "english": "necklace of beads",
+      "madiya_latin": "dumme",
+      "marathi": "गळ्यात घालायची मण्याची माळ",
+      "madiya_dev": "दुम्मे",
+      "linkId": 3259
+    },
+    {
+      "english": "nose pin",
+      "madiya_latin": "ḍīmmo",
+      "marathi": "चमकी",
+      "madiya_dev": "डीम्मो",
+      "linkId": 1159
+    },
+    {
+      "english": "nose ring",
+      "madiya_latin": "poṃgul",
+      "marathi": "नथणी",
+      "madiya_dev": "पोंगुल",
+      "linkId": 1956
+    },
+    {
+      "english": "ornament worn in the ear",
+      "madiya_latin": "uṃge",
+      "marathi": "कानात घालायचा एक दागिना",
+      "madiya_dev": "उंगे",
+      "linkId": 462
+    },
+    {
+      "english": "ornament worn in the ear",
+      "madiya_latin": "birī",
+      "marathi": "कानात घालायचा एक दागिना",
+      "madiya_dev": "बिरी",
+      "linkId": 2027
+    },
+    {
+      "english": "silver / white metal jewellery worn around the wrist",
+      "madiya_latin": "cuḍā (/suḍā)",
+      "marathi": "हातात घालण्याचा  चांदीचा/धातुचा दागिना",
+      "madiya_dev": "चुडा (/सुडा)",
+      "linkId": 1100
+    },
+    {
+      "english": "silver necklace",
+      "madiya_latin": "kaṃṭā",
+      "marathi": "चांदीची माळ",
+      "madiya_dev": "कंटा",
+      "linkId": 788
+    },
+    {
+      "english": "silver/white metal ornament worn in the hand",
+      "madiya_latin": "suḍā",
+      "marathi": "हातात घालण्याचा एक चांदीचा/ धातूचा  दागिना",
+      "madiya_dev": "सुडा",
+      "linkId": 1546
+    },
+    {
+      "english": "to remove ornaments",
+      "madiya_latin": "kuḍ kiyanā",
+      "marathi": "(अंगावरून) दागिने काढणे",
+      "madiya_dev": "कुड कियना",
+      "linkId": 898
+    },
+    {
+      "english": "to wear ornaments",
+      "madiya_latin": "kæɣayanā",
+      "marathi": "दागिने घालणे",
+      "madiya_dev": "कॅग़यना",
+      "linkId": 1074
+    }
+  ],
+  "धर्म/Religion": [
+    {
+      "english": "1. a boy who carries rice for worship in a bamboo basket\r\n2. būmiyā",
+      "madiya_latin": "aḍyā",
+      "marathi": "1.पूजेसाठी बांबूच्या टोपलीतून तांदूळ नेणारा मुलगा\r\n2. बूमिया",
+      "madiya_dev": "अडया",
+      "linkId": null
+    },
+    {
+      "english": "a common temple for the families with the same surname",
+      "madiya_latin": "guḍī",
+      "marathi": "एका आडनावाच्या सर्व कुटुंबांचे मिळून एक देवघर",
+      "madiya_dev": "गुडी",
+      "linkId": null
+    },
+    {
+      "english": "a ritual where the Madiyas dance bearing the symbols of Gods on their shoulders",
+      "madiya_latin": "pen kāɣsāḍ",
+      "marathi": "देव नाचवण्याचा विधी",
+      "madiya_dev": "पेन काग़साड",
+      "linkId": 1842
+    },
+    {
+      "english": "a vertical stone in the graveyard",
+      "madiya_latin": "lāṭī baṃḍā",
+      "marathi": "स्मशानातील उभा दगड/ स्मृतीस्तंभ",
+      "madiya_dev": "लाटी बंडा",
+      "linkId": 2574
+    },
+    {
+      "english": "a wedding  custom - It is a tradition to marry the son of the maternal uncle.",
+      "madiya_latin": "puṭūlaṭṭā",
+      "marathi": "मामाच्या मुलाशी लग्न करण्याची रीत",
+      "madiya_dev": "पुटूलअट्टा",
+      "linkId": 1775
+    },
+    {
+      "english": "a wedding ritual - A gift to be given to the maternal uncle of the bride",
+      "madiya_latin": "māmāvārī",
+      "marathi": "लग्नात मुलीच्या मामाला आहेर देण्याची रीत",
+      "madiya_dev": "मामावारी",
+      "linkId": 2250
+    },
+    {
+      "english": "a whip (rope) used to smack oneself as a ritual",
+      "madiya_latin": "jeṭlā",
+      "marathi": "एका विधीत अंगावर मारून घेण्याची दोरी",
+      "madiya_dev": "जेटला",
+      "linkId": 1303
+    },
+    {
+      "english": "an act of complete adoration which devotees perform by lying fully prostrate  with their arms stretched out towards the idols",
+      "madiya_latin": "joār aryānā",
+      "marathi": "साष्टांग नमस्कार करणे",
+      "madiya_dev": "जोआर अरयाना",
+      "linkId": 1304
+    },
+    {
+      "english": "an earthen pot in the house in memory of the dead ancestors",
+      "madiya_latin": "ānāl aḍkā",
+      "marathi": "घरात पितरांसाठी  असलेला माठ",
+      "madiya_dev": "अनाल अडका",
+      "linkId": null
+    },
+    {
+      "english": "auspicious happening",
+      "madiya_latin": "aynām",
+      "marathi": "शुभ घटना",
+      "madiya_dev": "अयनाम",
+      "linkId": 81
+    },
+    {
+      "english": "auspicious time/moment",
+      "madiya_latin": "aynām",
+      "marathi": "चांगला मुहूर्त",
+      "madiya_dev": "अयनाम",
+      "linkId": 81
+    },
+    {
+      "english": "birth place of a Goddess",
+      "madiya_latin": "kumuḍutā",
+      "marathi": "देवीचे जन्मस्थान",
+      "madiya_dev": "कुमुडउता",
+      "linkId": 926
+    },
+    {
+      "english": "būmiyā- He  looks after  the 'Pandum' (festival).",
+      "madiya_latin": "būmiyā",
+      "marathi": "बूमिया- हा  पंडुमची (सणाची) कामे बघतो.",
+      "madiya_dev": "बूमिया",
+      "linkId": 2053
+    },
+    {
+      "english": "cultural centre and gathering place in a village - Here festivals are celebrated.",
+      "madiya_latin": "goṭul",
+      "marathi": "गावाचे एकत्र येण्याचे, सण साजरे करण्याचे  ठिकाण व सांस्कृतिक केंद्र",
+      "madiya_dev": "गोटुल",
+      "linkId": 2960
+    },
+    {
+      "english": "ghost",
+      "madiya_latin": "dayyam (/deyam)",
+      "marathi": "भूत",
+      "madiya_dev": "दय्यम (/देयाम)",
+      "linkId": 3199
+    },
+    {
+      "english": "God",
+      "madiya_latin": "pen",
+      "marathi": "देव",
+      "madiya_dev": "पेन",
+      "linkId": 1839
+    },
+    {
+      "english": "Goddess",
+      "madiya_latin": "pen avāl",
+      "marathi": "देवी",
+      "madiya_dev": "पेन अवाल",
+      "linkId": 1840
+    },
+    {
+      "english": "good deeds",
+      "madiya_latin": "punem",
+      "marathi": "पुण्य",
+      "madiya_dev": "पुनेम",
+      "linkId": 1790
+    },
+    {
+      "english": "human sacrifice as an offering to God",
+      "madiya_latin": "jīvāmukī",
+      "marathi": "नरबळी",
+      "madiya_dev": "जीवामुकी",
+      "linkId": 1296
+    },
+    {
+      "english": "marriage",
+      "madiya_latin": "marmī",
+      "marathi": "लग्न",
+      "madiya_dev": "मरमी",
+      "linkId": 2203
+    },
+    {
+      "english": "material used for worship",
+      "madiya_latin": "esā",
+      "marathi": "पूजेचे साहित्य",
+      "madiya_dev": "एसा",
+      "linkId": 579
+    },
+    {
+      "english": "mermaid",
+      "madiya_latin": "kanayyām, kanayyāmk",
+      "marathi": "जलपरी",
+      "madiya_dev": "कनय्याम, कनय्याम्क",
+      "linkId": null
+    },
+    {
+      "english": "pandal of the bride",
+      "madiya_latin": "dulīnmaṃḍā",
+      "marathi": "नवरीचा मांडव",
+      "madiya_dev": "दुलीनमंडा",
+      "linkId": null
+    },
+    {
+      "english": "red vermillion powder",
+      "madiya_latin": "seṃdūrkukkū",
+      "marathi": "कुंकू",
+      "madiya_dev": "सेंदूरकुक्कू",
+      "linkId": 1549
+    },
+    {
+      "english": "sacrificial offering of an animal",
+      "madiya_latin": "mukkī",
+      "marathi": "बळी",
+      "madiya_dev": "मुक्की",
+      "linkId": 2329
+    },
+    {
+      "english": "sin",
+      "madiya_latin": "pāpām",
+      "marathi": "पाप",
+      "madiya_dev": "पापाम",
+      "linkId": 1655
+    },
+    {
+      "english": "soul, spirit",
+      "madiya_latin": "ānāl",
+      "marathi": "आत्मा",
+      "madiya_dev": "आनाल",
+      "linkId": 202
+    },
+    {
+      "english": "temple priest",
+      "madiya_latin": "devārī",
+      "marathi": "देवारी, पुजारी",
+      "madiya_dev": "देवारी",
+      "linkId": 3283
+    },
+    {
+      "english": "temple priest",
+      "madiya_latin": "māḍvāl",
+      "marathi": "देवारी, पुजारी",
+      "madiya_dev": "माडवाल",
+      "linkId": 2243
+    },
+    {
+      "english": "temple priest for many villages",
+      "madiya_latin": "permā",
+      "marathi": "अनेक गावांचा महत्वाचा पुजारी",
+      "madiya_dev": "पेरमा",
+      "linkId": 1849
+    },
+    {
+      "english": "temple priest,  spiritual healer",
+      "madiya_latin": "pujārī",
+      "marathi": "पुजारी, मांत्रिक",
+      "madiya_dev": "पुजारी",
+      "linkId": 1759
+    },
+    {
+      "english": "the Godess in goṭul",
+      "madiya_latin": "pātī taloɣ",
+      "marathi": "गोटूलधील  देवी",
+      "madiya_dev": "पाती तलोग़",
+      "linkId": 1654
+    },
+    {
+      "english": "tilak - a marking on one's forehead with vermilion",
+      "madiya_latin": "boṭu",
+      "marathi": "टिळा",
+      "madiya_dev": "बोटु",
+      "linkId": null
+    },
+    {
+      "english": "to be possessed by a deity for a short time (It is a belief.)",
+      "madiya_latin": "pen vāynā",
+      "marathi": "अंगात येणे",
+      "madiya_dev": "पेन वायना",
+      "linkId": 1844
+    },
+    {
+      "english": "to be possessed by a deity for a short time (It is a belief.)",
+      "madiya_latin": "sāṃgnā",
+      "marathi": "अंगात येणे",
+      "madiya_dev": "सांगना",
+      "linkId": 1529
+    },
+    {
+      "english": "to be reborn",
+      "madiya_latin": "puṭ vāynā",
+      "marathi": "पुनर्जन्म होणे",
+      "madiya_dev": "पुट वायना",
+      "linkId": 1760
+    },
+    {
+      "english": "to brand someone (with a hot pin) - It is believed, that such branding keeps  sickness at bay.",
+      "madiya_latin": "varsnā",
+      "marathi": "चटका देणे - चटका दिला की आजार होत नाहीत, अशी समजूत आहे.",
+      "madiya_dev": "वर्सना",
+      "linkId": 2682
+    },
+    {
+      "english": "to chant",
+      "madiya_latin": "gunī iṃdānā",
+      "marathi": "मंत्र म्हणणे",
+      "madiya_dev": "गुनी इंदाना",
+      "linkId": null
+    },
+    {
+      "english": "to do black magic",
+      "madiya_latin": "ode kiyanā",
+      "marathi": "जादूटोणा करणे",
+      "madiya_dev": "ओदे कियना",
+      "linkId": 620
+    },
+    {
+      "english": "to draw rangoli designs",
+      "madiya_latin": "varsnā",
+      "marathi": "रांगोळी काढणे",
+      "madiya_dev": "वर्सना",
+      "linkId": 2682
+    },
+    {
+      "english": "to fast",
+      "madiya_latin": "nomnā",
+      "marathi": "उपास करणे",
+      "madiya_dev": "नोमना",
+      "linkId": 3175
+    },
+    {
+      "english": "to impart a chant",
+      "madiya_latin": "gunī veatānā",
+      "marathi": "मंत्र सांगणे",
+      "madiya_dev": "गुनी वेअताना",
+      "linkId": null
+    },
+    {
+      "english": "to offer something (e.g. coconut) to the God",
+      "madiya_latin": "bogu iyanā",
+      "marathi": "देवाला (उदा. नारळ)  वाहणे",
+      "madiya_dev": "बोगु इयना",
+      "linkId": 2145
+    },
+    {
+      "english": "to perform an after death (13th  day) ritual",
+      "madiya_latin": "dinālk kiyanā",
+      "marathi": "तेरावा/ तेरवी करणे",
+      "madiya_dev": "दिनाल्क कियना",
+      "linkId": 3245
+    },
+    {
+      "english": "to sacrifice an animal as an offering to God",
+      "madiya_latin": "nettūr iyanā",
+      "marathi": "बळी देणे",
+      "madiya_dev": "नेत्तूर इयना",
+      "linkId": null
+    },
+    {
+      "english": "tomb",
+      "madiya_latin": "gumyā",
+      "marathi": "समाधी",
+      "madiya_dev": "गुमया",
+      "linkId": 2913
+    },
+    {
+      "english": "values, upbringing",
+      "madiya_latin": "budedī",
+      "marathi": "संस्कार, चांगल्या गोष्टी",
+      "madiya_dev": "बुदएदी",
+      "linkId": 2038
+    },
+    {
+      "english": "vermilion",
+      "madiya_latin": "kukkū",
+      "marathi": "कुंकू",
+      "madiya_dev": "कुक्कू",
+      "linkId": 891
+    },
+    {
+      "english": "village chief",
+      "madiya_latin": "gāytā",
+      "marathi": "गावचा प्रमुख (पाटील)",
+      "madiya_dev": "गायता",
+      "linkId": 2866
+    },
+    {
+      "english": "village temple",
+      "madiya_latin": "pocem",
+      "marathi": "गावाचे मंदिर",
+      "madiya_dev": "पोचेम",
+      "linkId": 1895
+    }
+  ],
+  "धान्य/Grains": [
+    {
+      "english": "barnyard millet",
+      "madiya_latin": "koʔlā",
+      "marathi": "वरई",
+      "madiya_dev": "कोअ्ला",
+      "linkId": 998
+    },
+    {
+      "english": "black gram",
+      "madiya_latin": "pupul",
+      "marathi": "उडीद",
+      "madiya_dev": "पुपुल",
+      "linkId": 1793
+    },
+    {
+      "english": "corn",
+      "madiya_latin": "jonnā",
+      "marathi": "मका",
+      "madiya_dev": "जोन्ना",
+      "linkId": 1313
+    },
+    {
+      "english": "green gram",
+      "madiya_latin": "pesīl",
+      "marathi": "मूग",
+      "madiya_dev": "पेसील",
+      "linkId": 1866
+    },
+    {
+      "english": "green gram pulse",
+      "madiya_latin": "pesīldārī",
+      "marathi": "मूग डाळ",
+      "madiya_dev": "पेसीलदारी",
+      "linkId": 1867
+    },
+    {
+      "english": "horse gram",
+      "madiya_latin": "koḍe",
+      "marathi": "कुळीथ",
+      "madiya_dev": "कोडे",
+      "linkId": 1030
+    },
+    {
+      "english": "jowar",
+      "madiya_latin": "pen jonnā",
+      "marathi": "ज्वारी",
+      "madiya_dev": "पेन जोन्ना",
+      "linkId": 1843
+    },
+    {
+      "english": "jowar/sorghum",
+      "madiya_latin": "neljonnā",
+      "marathi": "ज्वारी",
+      "madiya_dev": "नेलजोन्ना",
+      "linkId": 3139
+    },
+    {
+      "english": "jowar/sorghum",
+      "madiya_latin": "gubbā jonnā",
+      "marathi": "ज्वारी",
+      "madiya_dev": "गुब्बा जोन्ना",
+      "linkId": 2907
+    },
+    {
+      "english": "lentils",
+      "madiya_latin": "dārī",
+      "marathi": "डाळ (सर्व प्रकारची)",
+      "madiya_dev": "दारी",
+      "linkId": 3232
+    },
+    {
+      "english": "lima bean",
+      "madiya_latin": "jāṭā",
+      "marathi": "वाल",
+      "madiya_dev": "जाटा",
+      "linkId": 1229
+    },
+    {
+      "english": "rice grains",
+      "madiya_latin": "nukā",
+      "marathi": "तांदूळ",
+      "madiya_dev": "नुका",
+      "linkId": 3082
+    },
+    {
+      "english": "sesame seed",
+      "madiya_latin": "nūṃg",
+      "marathi": "तीळ",
+      "madiya_dev": "नूंग",
+      "linkId": 3094
+    },
+    {
+      "english": "wheat",
+      "madiya_latin": "goʔk",
+      "marathi": "गहू",
+      "madiya_dev": "गोअ्क",
+      "linkId": 2952
+    },
+    {
+      "english": "corncob",
+      "madiya_latin": "jonnā guṭe",
+      "marathi": "मक्याचे कणीस",
+      "madiya_dev": "जोन्ना गुटे",
+      "linkId": 1314
+    },
+    {
+      "english": "ear (of any crop)",
+      "madiya_latin": "en",
+      "marathi": "धान्याची ओंबी",
+      "madiya_dev": "एन",
+      "linkId": 513
+    },
+    {
+      "english": "flour",
+      "madiya_latin": "piṃḍī",
+      "marathi": "पीठ",
+      "madiya_dev": "पिंडी",
+      "linkId": 1747
+    },
+    {
+      "english": "grain",
+      "madiya_latin": "anām",
+      "marathi": "धान्य",
+      "madiya_dev": "अनाम",
+      "linkId": null
+    },
+    {
+      "english": "grain",
+      "madiya_latin": "peḍem",
+      "marathi": "धान्याचा दाणा",
+      "madiya_dev": "पेडेम",
+      "linkId": 1835
+    },
+    {
+      "english": "grains, cereals",
+      "madiya_latin": "vaṃjī",
+      "marathi": "धान्य",
+      "madiya_dev": "वंजी",
+      "linkId": 2694
+    },
+    {
+      "english": "popped grain",
+      "madiya_latin": "pyāɣkī",
+      "marathi": "लाही",
+      "madiya_dev": "प्याग़की",
+      "linkId": 1968
+    },
+    {
+      "english": "rice flour",
+      "madiya_latin": "nukā piṃḍī",
+      "marathi": "तांदुळाची पिठी",
+      "madiya_dev": "नुका पिंडी",
+      "linkId": 3084
+    },
+    {
+      "english": "seed",
+      "madiya_latin": "peḍem",
+      "marathi": "बी",
+      "madiya_dev": "पेडेम",
+      "linkId": 1835
+    },
+    {
+      "english": "to clean, to winnow grain",
+      "madiya_latin": "eʔcanā",
+      "marathi": "पाखडणे",
+      "madiya_dev": "एअ्चना",
+      "linkId": 483
+    },
+    {
+      "english": "to handpick grain /the process of removing small stones from grain",
+      "madiya_latin": "ācnā",
+      "marathi": "धान्य निवडणे",
+      "madiya_dev": "आचना",
+      "linkId": 177
+    },
+    {
+      "english": "to pound",
+      "madiya_latin": "ussnā",
+      "marathi": "कांडणे, कुटणे",
+      "madiya_dev": "उस्सना",
+      "linkId": 458
+    },
+    {
+      "english": "to pound the grain a second time",
+      "madiya_latin": "veḍsnā",
+      "marathi": "धान्य दुसऱ्यांदा कांडणे",
+      "madiya_dev": "वेड्सना",
+      "linkId": 2784
+    },
+    {
+      "english": "to roast (grain)",
+      "madiya_latin": "piḍtānā",
+      "marathi": "भाजणे (कडधान्य)",
+      "madiya_dev": "पिडताना",
+      "linkId": 1707
+    },
+    {
+      "english": "to sprout (grains)",
+      "madiya_latin": "vaṃjī moḍtānā",
+      "marathi": "धान्य उगवणे",
+      "madiya_dev": "वंजी मोडताना",
+      "linkId": null
+    },
+    {
+      "english": "to thresh grains",
+      "madiya_latin": "visnā",
+      "marathi": "धान्य चुरणे , मळणे",
+      "madiya_dev": "विसना",
+      "linkId": 2759
+    }
+  ],
+  "निसर्ग/Nature": [
+    {
+      "english": "a  type of grass which has thorns",
+      "madiya_latin": "gaḍse",
+      "marathi": "एक प्रकारचे काटे असलेले गवत",
+      "madiya_dev": "गडसे",
+      "linkId": 2849
+    },
+    {
+      "english": "a drop of rain, drops of rain",
+      "madiya_latin": "pyāɣtā / pyāɣdā ḍoṃge, pyāɣtāṃg / pyāɣdāṃg ḍoṃgeṃg",
+      "marathi": "पावसाचा थेंब,पावसाचे थेंब",
+      "madiya_dev": "प्याग़ता/ प्याग़दा डोंगे, प्याग़तांग/ प्याग़दांग डोंगेंग",
+      "linkId": 1203
+    },
+    {
+      "english": "barren land in the forest",
+      "madiya_latin": "baṭ",
+      "marathi": "जंगलातील ओसाड जागा",
+      "madiya_dev": "बट",
+      "linkId": 1981
+    },
+    {
+      "english": "breaking out of a forest fire",
+      "madiya_latin": "geḍā veynā",
+      "marathi": "जंगलात वणवा लागणे",
+      "madiya_dev": "गेडा वेयना",
+      "linkId": null
+    },
+    {
+      "english": "brook, stream",
+      "madiya_latin": "ḍoḍḍā",
+      "marathi": "ओढा",
+      "madiya_dev": "डोड्डा",
+      "linkId": 1189
+    },
+    {
+      "english": "cave",
+      "madiya_latin": "pārūm",
+      "marathi": "गुहा",
+      "madiya_dev": "पारूम",
+      "linkId": null
+    },
+    {
+      "english": "cloud",
+      "madiya_latin": "moyul",
+      "marathi": "ढग",
+      "madiya_dev": "मोयुल",
+      "linkId": 2450
+    },
+    {
+      "english": "cold",
+      "madiya_latin": "iraṃgām",
+      "marathi": "थंडी",
+      "madiya_dev": "इरंगाम",
+      "linkId": 320
+    },
+    {
+      "english": "darkness",
+      "madiya_latin": "ikāḍ",
+      "marathi": "अंधार",
+      "madiya_dev": "इकाड",
+      "linkId": 263
+    },
+    {
+      "english": "dew",
+      "madiya_latin": "mac",
+      "marathi": "दव",
+      "madiya_dev": "मच",
+      "linkId": 2193
+    },
+    {
+      "english": "dust",
+      "madiya_latin": "dubbā",
+      "marathi": "धूळ",
+      "madiya_dev": "दुब्बा",
+      "linkId": 3258
+    },
+    {
+      "english": "dust",
+      "madiya_latin": "durrā",
+      "marathi": "धूळ",
+      "madiya_dev": "दुर्रा",
+      "linkId": 3260
+    },
+    {
+      "english": "earth, soil, land",
+      "madiya_latin": "būmī",
+      "marathi": "पृथ्वी, जमीन",
+      "madiya_dev": "बूमी",
+      "linkId": 2054
+    },
+    {
+      "english": "eclipse",
+      "madiya_latin": "gāḍūmlopitā",
+      "marathi": "ग्रहण",
+      "madiya_dev": "गाडूमलोपिता",
+      "linkId": 2863
+    },
+    {
+      "english": "fire",
+      "madiya_latin": "kisū",
+      "marathi": "आग",
+      "madiya_dev": "किसू",
+      "linkId": 886
+    },
+    {
+      "english": "flat hilltop, plateau",
+      "madiya_latin": "gaḍayī",
+      "marathi": "डोंगरावरचा सपाट भाग, पठार",
+      "madiya_dev": "गडयी",
+      "linkId": 2844
+    },
+    {
+      "english": "flood",
+      "madiya_latin": "uḍrā",
+      "marathi": "पूर",
+      "madiya_dev": "उड्रा",
+      "linkId": 411
+    },
+    {
+      "english": "ford of a river",
+      "madiya_latin": "revī",
+      "marathi": "नदीकाठची पाणी कमी असलेली जागा",
+      "madiya_dev": "रेवी",
+      "linkId": 2526
+    },
+    {
+      "english": "full moon",
+      "madiya_latin": "punām",
+      "marathi": "पौर्णिमा",
+      "madiya_dev": "पुनाम",
+      "linkId": 1788
+    },
+    {
+      "english": "hailstone",
+      "madiya_latin": "ādur",
+      "marathi": "गार",
+      "madiya_dev": "आदुर",
+      "linkId": 195
+    },
+    {
+      "english": "hill, hillock",
+      "madiya_latin": "guḍrā",
+      "marathi": "टेकडी",
+      "madiya_dev": "गुडरा",
+      "linkId": 2890
+    },
+    {
+      "english": "It is drizzling",
+      "madiya_latin": "ḍoṃgeṃg ḍoṃgeṃg pyāɣ vāynā",
+      "marathi": "थेंब थेंब पाऊस येणे",
+      "madiya_dev": "डोंगेंग डोंगेंग प्याग़  वायना",
+      "linkId": null
+    },
+    {
+      "english": "jungle, forest",
+      "madiya_latin": "geḍā",
+      "marathi": "जंगल",
+      "madiya_dev": "गेडा",
+      "linkId": 2932
+    },
+    {
+      "english": "light, brightness",
+      "madiya_latin": "paṃg",
+      "marathi": "उजेड, प्रकाश",
+      "madiya_dev": "पंग",
+      "linkId": 1620
+    },
+    {
+      "english": "light, brightness",
+      "madiya_latin": "veʔc",
+      "marathi": "उजेड, प्रकाश",
+      "madiya_dev": "वेअ्च",
+      "linkId": 2767
+    },
+    {
+      "english": "lightening",
+      "madiya_latin": "kisuḍmī",
+      "marathi": "वीज",
+      "madiya_dev": "किसुडमी",
+      "linkId": 885
+    },
+    {
+      "english": "lump of soil/ mud",
+      "madiya_latin": "ḍelā",
+      "marathi": "मातीचे ढेकूळ",
+      "madiya_dev": "डेला",
+      "linkId": 1179
+    },
+    {
+      "english": "lunar eclipse",
+      "madiya_latin": "nellātūn gāḍūm loptā (/lopitā).",
+      "marathi": "चंद्रग्रहण",
+      "madiya_dev": "नेल्लातून गाडूम लोपता.(/ लोपिता.)",
+      "linkId": 3145
+    },
+    {
+      "english": "moon",
+      "madiya_latin": "nellā",
+      "marathi": "चंद्र",
+      "madiya_dev": "नेल्ला",
+      "linkId": 1861
+    },
+    {
+      "english": "moss, algae",
+      "madiya_latin": "jābur",
+      "marathi": "शेवाळे",
+      "madiya_dev": "जाबुर",
+      "linkId": 1243
+    },
+    {
+      "english": "mud, sticky mud",
+      "madiya_latin": "ciklā",
+      "marathi": "चिखल",
+      "madiya_dev": "चिकला",
+      "linkId": 1083
+    },
+    {
+      "english": "muddy, dirty water",
+      "madiya_latin": "kālaṃgyāɣ",
+      "marathi": "गढूळ पाणी",
+      "madiya_dev": "कालंग्याग़",
+      "linkId": null
+    },
+    {
+      "english": "nature",
+      "madiya_latin": "geḍāguṭṭā",
+      "marathi": "निसर्ग",
+      "madiya_dev": "गेडागुट्टा",
+      "linkId": 2935
+    },
+    {
+      "english": "new moon",
+      "madiya_latin": "nellā ḍoltā",
+      "marathi": "अमावस्या",
+      "madiya_dev": "नेल्ला डोलता.",
+      "linkId": 3143
+    },
+    {
+      "english": "new moon",
+      "madiya_latin": "amās",
+      "marathi": "अमावस्या",
+      "madiya_dev": "अमास",
+      "linkId": 76
+    },
+    {
+      "english": "peak",
+      "madiya_latin": "koṭī",
+      "marathi": "(डोंगराचे) शिखर",
+      "madiya_dev": "कोटी",
+      "linkId": 1017
+    },
+    {
+      "english": "plateau",
+      "madiya_latin": "ḍoṃḍī",
+      "marathi": "पठार",
+      "madiya_dev": "डोंडी",
+      "linkId": 1205
+    },
+    {
+      "english": "pond",
+      "madiya_latin": "kasā",
+      "marathi": "डोह",
+      "madiya_dev": "कसा",
+      "linkId": 781
+    },
+    {
+      "english": "pond",
+      "madiya_latin": "taḍay",
+      "marathi": "तळे",
+      "madiya_dev": "तडय",
+      "linkId": 1330
+    },
+    {
+      "english": "puddle",
+      "madiya_latin": "boṃdā",
+      "marathi": "डबके",
+      "madiya_dev": "बोंदा",
+      "linkId": 2183
+    },
+    {
+      "english": "rain",
+      "madiya_latin": "pyāɣ",
+      "marathi": "पाऊस",
+      "madiya_dev": "प्याग़",
+      "linkId": 1962
+    },
+    {
+      "english": "rainbow",
+      "madiya_latin": "pyāɣtaras",
+      "marathi": "इंद्रधनुष्य",
+      "madiya_dev": "प्याग़तरस",
+      "linkId": 1974
+    },
+    {
+      "english": "river",
+      "madiya_latin": "berāɣ",
+      "marathi": "नदी",
+      "madiya_dev": "बेराग़",
+      "linkId": 2108
+    },
+    {
+      "english": "sand",
+      "madiya_latin": "uskā",
+      "marathi": "वाळू",
+      "madiya_dev": "उस्का",
+      "linkId": 455
+    },
+    {
+      "english": "sea, ocean",
+      "madiya_latin": "jītamkaṃḍī",
+      "marathi": "समुद्र",
+      "madiya_dev": "जीतमकंडी",
+      "linkId": 1261
+    },
+    {
+      "english": "shade",
+      "madiya_latin": "daḍmī",
+      "marathi": "सावली",
+      "madiya_dev": "दडमी",
+      "linkId": 3196
+    },
+    {
+      "english": "soil",
+      "madiya_latin": "toḍay",
+      "marathi": "माती",
+      "madiya_dev": "तोडय",
+      "linkId": 1475
+    },
+    {
+      "english": "solar eclipse",
+      "madiya_latin": "poḍadutūn gāḍūm loptā (/lopitā)",
+      "marathi": "सूर्यग्रहण",
+      "madiya_dev": "पोडदुतून गाडूम लोपता (/लोपिता)",
+      "linkId": 1912
+    },
+    {
+      "english": "star",
+      "madiya_latin": "ukā",
+      "marathi": "तारा",
+      "madiya_dev": "उका",
+      "linkId": 368
+    },
+    {
+      "english": "stone",
+      "madiya_latin": "baṃḍā",
+      "marathi": "दगड",
+      "madiya_dev": "बंडा",
+      "linkId": 1996
+    },
+    {
+      "english": "storm",
+      "madiya_latin": "duṃd",
+      "marathi": "वादळ",
+      "madiya_dev": "दुंद",
+      "linkId": 3265
+    },
+    {
+      "english": "summer",
+      "madiya_latin": "eddītā nellā",
+      "marathi": "ऊन्हाचा महिना, ऊन्हाळा",
+      "madiya_dev": "एद्दीता नेल्ला",
+      "linkId": 511
+    },
+    {
+      "english": "sun",
+      "madiya_latin": "poḍadū",
+      "marathi": "सूर्य",
+      "madiya_dev": "पोडदू",
+      "linkId": 1861
+    },
+    {
+      "english": "sunlight",
+      "madiya_latin": "eddī",
+      "marathi": "ऊन",
+      "madiya_dev": "एद्दी",
+      "linkId": 508
+    },
+    {
+      "english": "the breaking of a storm",
+      "madiya_latin": "duṃd vāynā",
+      "marathi": "वादळ येणे",
+      "madiya_dev": "दुंद वायना",
+      "linkId": null
+    },
+    {
+      "english": "the pole/north star",
+      "madiya_latin": "viyaukkā",
+      "marathi": "ध्रुवतारा",
+      "madiya_dev": "वियउक्का",
+      "linkId": 2747
+    },
+    {
+      "english": "the rising of the sun",
+      "madiya_latin": "poḍadū pesnā",
+      "marathi": "सूर्य उगवणे",
+      "madiya_dev": "पोडदू पेसना",
+      "linkId": null
+    },
+    {
+      "english": "the setting of the moon",
+      "madiya_latin": "nellā mulnā",
+      "marathi": "चंद्र मावळणे",
+      "madiya_dev": "नेल्ला मुलना",
+      "linkId": null
+    },
+    {
+      "english": "the setting of the sun",
+      "madiya_latin": "poḍadū mulnā/dāynā",
+      "marathi": "सूर्य मावळणे",
+      "madiya_dev": "पोडदू मुलना/दायना",
+      "linkId": 1910
+    },
+    {
+      "english": "thicket",
+      "madiya_latin": "jappī",
+      "marathi": "पसरलेली वेल,वेलींचे दाट रान",
+      "madiya_dev": "जप्पी",
+      "linkId": 1210
+    },
+    {
+      "english": "thorn",
+      "madiya_latin": "koyye",
+      "marathi": "काटा",
+      "madiya_dev": "कोय्ये",
+      "linkId": 1047
+    },
+    {
+      "english": "to become cloudy",
+      "madiya_latin": "moyul / mūgḍem āynā",
+      "marathi": "आभाळ येणे",
+      "madiya_dev": "मोयुल / मूगडेम आयना",
+      "linkId": 2450
+    },
+    {
+      "english": "to dawn",
+      "madiya_latin": "paṃg viytānā",
+      "marathi": "पहाट होणे",
+      "madiya_dev": "पंग वियताना",
+      "linkId": null
+    },
+    {
+      "english": "to drizzle",
+      "madiya_latin": "jimir jimir pyāɣ vāynā",
+      "marathi": "रिमझिम पाऊस येणे",
+      "madiya_dev": "जिमिर जिमिर प्याग़ वायना",
+      "linkId": null
+    },
+    {
+      "english": "to quake (earth)",
+      "madiya_latin": "būm muḍaṃdanā",
+      "marathi": "भूकंप होणे",
+      "madiya_dev": "बूम मुडंदना",
+      "linkId": 2051
+    },
+    {
+      "english": "to rain heavily",
+      "madiya_latin": "debaḍ debaḍ pyāɣ vāynā",
+      "marathi": "जोरात पाऊस येणे",
+      "madiya_dev": "देबड देबड प्याग़ वायना",
+      "linkId": null
+    },
+    {
+      "english": "to thunder, to rumble",
+      "madiya_latin": "iḍtānā",
+      "marathi": "गरजणे, गडगडणे",
+      "madiya_dev": "इडताना",
+      "linkId": 289
+    },
+    {
+      "english": "tree hollow",
+      "madiya_latin": "ḍokī",
+      "marathi": "ढोली (झाडातील)",
+      "madiya_dev": "डोकी",
+      "linkId": 1180
+    },
+    {
+      "english": "tree stump",
+      "madiya_latin": "guṭṭā",
+      "marathi": "झाड कापल्यानंतर जमिनीत उरलेले खोड",
+      "madiya_dev": "गुट्टा",
+      "linkId": 2889
+    },
+    {
+      "english": "trees and shrubs",
+      "madiya_latin": "geḍāguṭṭā",
+      "marathi": "झाडेझुडपे",
+      "madiya_dev": "गेडागुट्टा",
+      "linkId": 2935
+    },
+    {
+      "english": "valley",
+      "madiya_latin": "lappā",
+      "marathi": "दरी",
+      "madiya_dev": "लप्पा",
+      "linkId": 2561
+    },
+    {
+      "english": "water",
+      "madiya_latin": "æɣ",
+      "marathi": "पाणी",
+      "madiya_dev": "ॲग़",
+      "linkId": 686
+    },
+    {
+      "english": "whirlwind, hurricane",
+      "madiya_latin": "ure vaḍayū / oɣvaḍiyū",
+      "marathi": "वावटळ, चक्रीवादळ",
+      "madiya_dev": "उरे वडयू / ओग़वडियू",
+      "linkId": 433
+    },
+    {
+      "english": "wind",
+      "madiya_latin": "vaḍayū",
+      "marathi": "वारा",
+      "madiya_dev": "वडयू",
+      "linkId": 2664
+    },
+    {
+      "english": "winter season",
+      "madiya_latin": "iraṃgāmtā nellā",
+      "marathi": "हिवाळा",
+      "madiya_dev": "इरंगामता नेल्ला",
+      "linkId": 322
+    },
+    {
+      "english": "wood",
+      "madiya_latin": "guṭe",
+      "marathi": "लाकूड",
+      "madiya_dev": "गुटे",
+      "linkId": 2886
+    }
+  ],
+  "फूल/Flowers": [
+    {
+      "english": "flower of the Bitter olender tree",
+      "madiya_latin": "pāle puṃgyāɣ",
+      "marathi": "कुडाचे फूल",
+      "madiya_dev": "पाले पुंग्याग़",
+      "linkId": 1677
+    },
+    {
+      "english": "cockscomb",
+      "madiya_latin": "gogguḍjuṭṭī",
+      "marathi": "मोरशिखा",
+      "madiya_dev": "गोग्गुडजुट्टी",
+      "linkId": 2955
+    },
+    {
+      "english": "flower of the Golden shower tree (Cassia fistula)",
+      "madiya_latin": "relā puṃgyāɣ",
+      "marathi": "बहावा",
+      "madiya_dev": "रेला पुंग्याग़",
+      "linkId": 2525
+    },
+    {
+      "english": "Glory lily (Gloriosa Superba)",
+      "madiya_latin": "porā puṃgyāɣ",
+      "marathi": "कळलावी/ गौरीचे हात",
+      "madiya_dev": "पोरा पुंग्याग़",
+      "linkId": 1936
+    },
+    {
+      "english": "lotus",
+      "madiya_latin": "durpā",
+      "marathi": "कमळ",
+      "madiya_dev": "दुरपा",
+      "linkId": null
+    },
+    {
+      "english": "mahua flower",
+      "madiya_latin": "irk",
+      "marathi": "मोहाचे फूल",
+      "madiya_dev": "इर्क",
+      "linkId": 323
+    },
+    {
+      "english": "waterlily",
+      "madiya_latin": "dīpā puṃgyāɣ",
+      "marathi": "कुमुदिनी",
+      "madiya_dev": "दीपा पुंग्याग़",
+      "linkId": 3251
+    },
+    {
+      "english": "Willow leaved water croton (Homonoia riparia) - name of a flower",
+      "madiya_latin": "mogur puṃgyāɣ",
+      "marathi": "रानकण्हेर",
+      "madiya_dev": "मोगुर पुंग्याग़",
+      "linkId": 2430
+    },
+    {
+      "english": "bud",
+      "madiya_latin": "moge",
+      "marathi": "कळी",
+      "madiya_dev": "मोगे",
+      "linkId": 2431
+    },
+    {
+      "english": "flower",
+      "madiya_latin": "puṃgyāɣ",
+      "marathi": "फूल",
+      "madiya_dev": "पुंग्याग़",
+      "linkId": 1807
+    }
+  ],
+  "फळ/Fruits": [
+    {
+      "english": "coconut",
+      "madiya_latin": "nārel",
+      "marathi": "नारळ",
+      "madiya_dev": "नारेल",
+      "linkId": 3037
+    },
+    {
+      "english": "cuddapah almond",
+      "madiya_latin": "rekā",
+      "marathi": "चारोळी",
+      "madiya_dev": "रेका",
+      "linkId": 2507
+    },
+    {
+      "english": "custard apple",
+      "madiya_latin": "pork kāyā",
+      "marathi": "सीताफळ",
+      "madiya_dev": "पोर्क काया",
+      "linkId": 1938
+    },
+    {
+      "english": "East India Ebony fruit",
+      "madiya_latin": "tumrī",
+      "marathi": "टेंभूर – एक फळ",
+      "madiya_dev": "तुमरी",
+      "linkId": 1424
+    },
+    {
+      "english": "fruit of Bitter Olender",
+      "madiya_latin": "pāle marrātā kāyā",
+      "marathi": "खिरणी",
+      "madiya_dev": "पाले मर्राता काया",
+      "linkId": null
+    },
+    {
+      "english": "fruit of Indian Elm",
+      "madiya_latin": "dulī",
+      "marathi": "वावळा झाडाचे फळ",
+      "madiya_dev": "दुली",
+      "linkId": 3261
+    },
+    {
+      "english": "fruit of Lacquer tree",
+      "madiya_latin": "pusī",
+      "marathi": "कुसुम/ लाख झाडाचे फळ",
+      "madiya_dev": "पुसी",
+      "linkId": 1802
+    },
+    {
+      "english": "guava",
+      "madiya_latin": "jāmā",
+      "marathi": "पेरू",
+      "madiya_dev": "जामा",
+      "linkId": 1245
+    },
+    {
+      "english": "ice apple",
+      "madiya_latin": "muṃjā",
+      "marathi": "ताडगोळा",
+      "madiya_dev": "मुंजा",
+      "linkId": 2393
+    },
+    {
+      "english": "Indian gooseberry",
+      "madiya_latin": "nellī",
+      "marathi": "आवळा",
+      "madiya_dev": "नेल्ली",
+      "linkId": 3148
+    },
+    {
+      "english": "Indian jujube, Indian plum",
+      "madiya_latin": "reṃgā",
+      "marathi": "बोर",
+      "madiya_dev": "रेंगा",
+      "linkId": 2528
+    },
+    {
+      "english": "java plum (big)",
+      "madiya_latin": "neṃḍī",
+      "marathi": "जांभूळ (मोठे)",
+      "madiya_dev": "नेंडी",
+      "linkId": 3157
+    },
+    {
+      "english": "java plum (small)",
+      "madiya_latin": "ḍuṃgā",
+      "marathi": "जांभूळ (छोटे)",
+      "madiya_dev": "डुंगा",
+      "linkId": 1166
+    },
+    {
+      "english": "jujube",
+      "madiya_latin": "āʔreṃgā",
+      "marathi": "बोर",
+      "madiya_dev": "आअ् रेंगा",
+      "linkId": null
+    },
+    {
+      "english": "lime, lemon",
+      "madiya_latin": "limā",
+      "marathi": "लिंबू",
+      "madiya_dev": "लिमा",
+      "linkId": 2581
+    },
+    {
+      "english": "mahua fruit",
+      "madiya_latin": "gārā",
+      "marathi": "मोहाचे फळ",
+      "madiya_dev": "गारा",
+      "linkId": 2868
+    },
+    {
+      "english": "mango",
+      "madiya_latin": "maɣkā",
+      "marathi": "आंबा",
+      "madiya_dev": "मग़का",
+      "linkId": 2190
+    },
+    {
+      "english": "name of a fruit",
+      "madiya_latin": "kille kāyā",
+      "marathi": "एका फळाचे नाव",
+      "madiya_dev": "किल्ले काया",
+      "linkId": 881
+    },
+    {
+      "english": "name of a fruit",
+      "madiya_latin": "bodlā",
+      "marathi": "एका फळाचे नाव",
+      "madiya_dev": "बोदला",
+      "linkId": 2166
+    },
+    {
+      "english": "name of a fruit",
+      "madiya_latin": "pāvūr",
+      "marathi": "एका फळाचे नाव",
+      "madiya_dev": "पावूर",
+      "linkId": null
+    },
+    {
+      "english": "papaya",
+      "madiya_latin": "papaī",
+      "marathi": "पपई",
+      "madiya_dev": "पपई",
+      "linkId": 1595
+    },
+    {
+      "english": "red sorrel fruit",
+      "madiya_latin": "jyāɣā ṭoplā",
+      "marathi": "अंबाडीचे लाल फळ",
+      "madiya_dev": "ज्याग़ा टोपला",
+      "linkId": 1326
+    },
+    {
+      "english": "sorrel  fruit",
+      "madiya_latin": "ṭoplā",
+      "marathi": "अंबाडीचे फळ",
+      "madiya_dev": "टोपला",
+      "linkId": 1129
+    },
+    {
+      "english": "tamarind",
+      "madiya_latin": "ittā",
+      "marathi": "चिंच",
+      "madiya_dev": "इत्ता",
+      "linkId": 298
+    },
+    {
+      "english": "wild guava",
+      "madiya_latin": "kumuḍ kāyā",
+      "marathi": "कुंभा झाडाचे फळ",
+      "madiya_dev": "कुमुड काया",
+      "linkId": 923
+    },
+    {
+      "english": "zunnaberry",
+      "madiya_latin": "ure",
+      "marathi": "चुन्ना फळ",
+      "madiya_dev": "उरे",
+      "linkId": 431
+    },
+    {
+      "english": "raw, unripe fruit",
+      "madiya_latin": "kāyā",
+      "marathi": "कच्चे फळ",
+      "madiya_dev": "काया",
+      "linkId": 823
+    },
+    {
+      "english": "ripe fruit",
+      "madiya_latin": "paṃḍī",
+      "marathi": "पिकलेले फळ",
+      "madiya_dev": "पंडी",
+      "linkId": 1636
+    }
+  ],
+  "भाजी/Vegetables": [
+    {
+      "english": "a type of  green leafy vegetable",
+      "madiya_latin": "emil jabā",
+      "marathi": "एक प्रकारची पालेभाजी",
+      "madiya_dev": "एमिल जबा",
+      "linkId": 525
+    },
+    {
+      "english": "a type of green leafy vegetable",
+      "madiya_latin": "bottā jabā",
+      "marathi": "एक प्रकारची पालेभाजी",
+      "madiya_dev": "बोत्ता जबा",
+      "linkId": 2165
+    },
+    {
+      "english": "a type of green leafy vegetable",
+      "madiya_latin": "koakā jabā",
+      "marathi": "एक प्रकारची पालेभाजी",
+      "madiya_dev": "कोअका जबा",
+      "linkId": 999
+    },
+    {
+      "english": "a type of bitter green leafy vegetable",
+      "madiya_latin": "kail jabā",
+      "marathi": "एक प्रकारची कडवट पालेभाजी",
+      "madiya_dev": "कइल जबा",
+      "linkId": 705
+    },
+    {
+      "english": "bottle gourd, calabash",
+      "madiya_latin": "boɣkā",
+      "marathi": "दुधी भोपळा",
+      "madiya_dev": "बोग़का",
+      "linkId": 2146
+    },
+    {
+      "english": "chilly",
+      "madiya_latin": "miryā",
+      "marathi": "मिरची",
+      "madiya_dev": "मिरया",
+      "linkId": 2301
+    },
+    {
+      "english": "cowpea - a green leafy vegetable",
+      "madiya_latin": "nukā jabā",
+      "marathi": "चवळीची भाजी",
+      "madiya_dev": "नुका जबा",
+      "linkId": 3083
+    },
+    {
+      "english": "cucumber",
+      "madiya_latin": "iḍkā",
+      "marathi": "काकडी",
+      "madiya_dev": "इडका",
+      "linkId": 287
+    },
+    {
+      "english": "eggplant, aubergine, brinjal",
+      "madiya_latin": "āpā",
+      "marathi": "वांगे",
+      "madiya_dev": "आपा",
+      "linkId": 205
+    },
+    {
+      "english": "Foetid cassia - a type of green leafy vegetable",
+      "madiya_latin": "ṭīṭūḻ jabā",
+      "marathi": "टाकळा- एक प्रकारची पालेभाजी",
+      "madiya_dev": "टीटूळ जबा",
+      "linkId": 1118
+    },
+    {
+      "english": "garlic",
+      "madiya_latin": "elpāyā",
+      "marathi": "लसूण",
+      "madiya_dev": "एलपाया",
+      "linkId": 555
+    },
+    {
+      "english": "green amaranth - a green leafy vegetable",
+      "madiya_latin": "jāb jabā",
+      "marathi": "हिरवा माठ (पालेभाजी)",
+      "madiya_dev": "जाब जबा",
+      "linkId": 1240
+    },
+    {
+      "english": "green leafy vegetable",
+      "madiya_latin": "jabā",
+      "marathi": "पालेभाजी",
+      "madiya_dev": "जबा",
+      "linkId": 1211
+    },
+    {
+      "english": "Ivy gourd",
+      "madiya_latin": "tuṃḍrī",
+      "marathi": "तोंडले",
+      "madiya_dev": "तुंड्री",
+      "linkId": 1433
+    },
+    {
+      "english": "lima bean",
+      "madiya_latin": "jāṭā",
+      "marathi": "वालपापडी",
+      "madiya_dev": "जाटा",
+      "linkId": 1229
+    },
+    {
+      "english": "mushroom",
+      "madiya_latin": "kuʔkū",
+      "marathi": "अळिंबी/अळंबे (मश्रूम)",
+      "madiya_dev": "कुअ्कू",
+      "linkId": 887
+    },
+    {
+      "english": "onion",
+      "madiya_latin": "ulī",
+      "marathi": "कांदा",
+      "madiya_dev": "उली",
+      "linkId": 436
+    },
+    {
+      "english": "pumpkin",
+      "madiya_latin": "gumuḍ",
+      "marathi": "तांबडा भोपळा",
+      "madiya_dev": "गुमुड",
+      "linkId": 2914
+    },
+    {
+      "english": "red amaranth",
+      "madiya_latin": "errāl jabā",
+      "marathi": "लाल माठ",
+      "madiya_dev": "एर्राल जबा",
+      "linkId": 551
+    },
+    {
+      "english": "ridge gourd",
+      "madiya_latin": "bire",
+      "marathi": "दोडका",
+      "madiya_dev": "बिरे",
+      "linkId": 2028
+    },
+    {
+      "english": "sorrel leaves - a green leafy vegetable",
+      "madiya_latin": "jyāɣā",
+      "marathi": "अंबाडी",
+      "madiya_dev": "ज्याग़ा",
+      "linkId": 1325
+    },
+    {
+      "english": "taro",
+      "madiya_latin": "guṃḍe jabā",
+      "marathi": "अळू",
+      "madiya_dev": "गुंडे जबा",
+      "linkId": 2929
+    },
+    {
+      "english": "tender leaves of sweet potato eaten as a vegetable",
+      "madiya_latin": "rāsā jabā",
+      "marathi": "रताळ्याच्या कोवळ्या पानांची भाजी",
+      "madiya_dev": "रासा जबा",
+      "linkId": 2486
+    },
+    {
+      "english": "tender peepal leaves eaten as a vegetable",
+      "madiya_latin": "āl jabā",
+      "marathi": "पिंपळाच्या कोवळ्या पानांची भाजी",
+      "madiya_dev": "आल जबा",
+      "linkId": 242
+    },
+    {
+      "english": "tomato",
+      "madiya_latin": "bedrī",
+      "marathi": "टोमॅटो",
+      "madiya_dev": "बेदरी",
+      "linkId": 2093
+    },
+    {
+      "english": "Water spinach (Ipomoea aquatica)",
+      "madiya_latin": "bolejabā",
+      "marathi": "नळीची भाजी - एक प्रकारची पालेभाजी",
+      "madiya_dev": "बोलेजबा",
+      "linkId": 2182
+    },
+    {
+      "english": "young  bamboo shoot",
+      "madiya_latin": "kāɣ",
+      "marathi": "कोवळा बांबू (बांबू शूट)",
+      "madiya_dev": "काग़",
+      "linkId": 803
+    }
+  ],
+  "भावना/Emotions": [
+    {
+      "english": "anger",
+      "madiya_latin": "moṭ",
+      "marathi": "राग",
+      "madiya_dev": "मोट",
+      "linkId": 2435
+    },
+    {
+      "english": "boredom",
+      "madiya_latin": "kaṭlā",
+      "marathi": "कंटाळा",
+      "madiya_dev": "कटला",
+      "linkId": 712
+    },
+    {
+      "english": "distress, anxiety, worry",
+      "madiya_latin": "ālsuḻ",
+      "marathi": "चिंता",
+      "madiya_dev": "आलसुळ",
+      "linkId": 246
+    },
+    {
+      "english": "fear",
+      "madiya_latin": "rey",
+      "marathi": "भीती",
+      "madiya_dev": "रेय",
+      "linkId": 2513
+    },
+    {
+      "english": "grief, sorrow",
+      "madiya_latin": "dukām",
+      "marathi": "दुःख",
+      "madiya_dev": "दुकाम",
+      "linkId": 3255
+    },
+    {
+      "english": "joy, happiness",
+      "madiya_latin": "girdā",
+      "marathi": "आनंद",
+      "madiya_dev": "गिरदा",
+      "linkId": 2875
+    },
+    {
+      "english": "to be afraid",
+      "madiya_latin": "jīvā muṭṭāt poytānā",
+      "marathi": "जीव मुठीत धरणे",
+      "madiya_dev": "जीवा मुट्टात पोयताना",
+      "linkId": 1284
+    },
+    {
+      "english": "to be afraid",
+      "madiya_latin": "rey vasnā",
+      "marathi": "भीती वाटणे",
+      "madiya_dev": "रेय वसना",
+      "linkId": null
+    },
+    {
+      "english": "to be afraid/ scared/ frightened",
+      "madiya_latin": "reytānā",
+      "marathi": "घाबरणे",
+      "madiya_dev": "रेयताना",
+      "linkId": 2518
+    },
+    {
+      "english": "to be disgusted/ repelled",
+      "madiya_latin": "æṃɣ vāynā",
+      "marathi": "किळस येणे",
+      "madiya_dev": "अँग़ वायना",
+      "linkId": 703
+    },
+    {
+      "english": "to be helpless, to become desperate",
+      "madiya_latin": "gābār āynā",
+      "marathi": "हतबल होणे",
+      "madiya_dev": "गाबार आयना",
+      "linkId": 2864
+    },
+    {
+      "english": "to be sad, to get hurt",
+      "madiya_latin": "jīvā noynā",
+      "marathi": "जीवाला लागणे, त्रास / दुःख होणे",
+      "madiya_dev": "जीवा नोयना",
+      "linkId": 1274
+    },
+    {
+      "english": "to be tempted /restless",
+      "madiya_latin": "jīvā uynā",
+      "marathi": "जीव खालीवर होणे",
+      "madiya_dev": "जीवा उयना",
+      "linkId": 1270
+    },
+    {
+      "english": "to cry a lot",
+      "madiya_latin": "jæɣ, jæɣ aḍyānā",
+      "marathi": "घळा घळा रडणे",
+      "madiya_dev": "जॅग़ जॅग़ अडयाना",
+      "linkId": 1327
+    },
+    {
+      "english": "to envy",
+      "madiya_latin": "jīvā uynā",
+      "marathi": "मत्सर करणे",
+      "madiya_dev": "जीवा उयना",
+      "linkId": 1270
+    },
+    {
+      "english": "to envy",
+      "madiya_latin": "karavnā",
+      "marathi": "जळणे, मत्सर करणे",
+      "madiya_dev": "करवना",
+      "linkId": 756
+    },
+    {
+      "english": "to feel afraid/ scared, to be frightened",
+      "madiya_latin": "reytā vasnā",
+      "marathi": "भीती वाटणे",
+      "madiya_dev": "रेयता वसना",
+      "linkId": 2516
+    },
+    {
+      "english": "to feel hurt",
+      "madiya_latin": "jīvātuk dalgnā",
+      "marathi": "मनाला लागणे",
+      "madiya_dev": "जीवातुक दल्गना",
+      "linkId": null
+    },
+    {
+      "english": "to feel sick, to be unwell",
+      "madiya_latin": "bāobāo  āyanā",
+      "marathi": "कसेतरी होणे, बरे नसणे",
+      "madiya_dev": "बाओबाओ  आयना",
+      "linkId": null
+    },
+    {
+      "english": "to feel well / good",
+      "madiya_latin": "jīvātuk bes maṃdānā",
+      "marathi": "जीवाला बरे वाटणे",
+      "madiya_dev": "जीवातुक बेस मंदाना",
+      "linkId": 1294
+    },
+    {
+      "english": "to get upset, to be displeased (with someone)",
+      "madiya_latin": "koṭul kiyanā",
+      "marathi": "नाराज होणे",
+      "madiya_dev": "कोटुल कियना",
+      "linkId": 1020
+    },
+    {
+      "english": "to get/become angry",
+      "madiya_latin": "oṃg āynā",
+      "marathi": "रागावणे",
+      "madiya_dev": "ओंग आयना",
+      "linkId": null
+    },
+    {
+      "english": "to have compassion / sympathy",
+      "madiya_latin": "jīvā noynā",
+      "marathi": "दया येणे",
+      "madiya_dev": "जीवा नोयना",
+      "linkId": 1274
+    },
+    {
+      "english": "to hurt (somebody)",
+      "madiya_latin": "jīvā noypī kiyanā",
+      "marathi": "मन दुखावणे",
+      "madiya_dev": "जीवा नोयपी कियना",
+      "linkId": 1280
+    },
+    {
+      "english": "to love",
+      "madiya_latin": "jīvā kiyanā",
+      "marathi": "जीव लावणे, प्रेम करणे",
+      "madiya_dev": "जीवा कियना",
+      "linkId": 1272
+    },
+    {
+      "english": "to sympathize with someone, to feel compassion for",
+      "madiya_latin": "mān vasnā",
+      "marathi": "दया येणे",
+      "madiya_dev": "मान वसना",
+      "linkId": 2246
+    },
+    {
+      "english": "to worry",
+      "madiya_latin": "ālsnā",
+      "marathi": "काळजी करणे",
+      "madiya_dev": "आलसना",
+      "linkId": 244
+    },
+    {
+      "english": "to worry",
+      "madiya_latin": "ālīʔ kiynā",
+      "marathi": "चिंता करणे",
+      "madiya_dev": "आलीअ् कियना",
+      "linkId": 249
+    },
+    {
+      "english": "to wriggle in agony /in suffering",
+      "madiya_latin": "jīvā pārknā",
+      "marathi": "मन/ जीव तडफडणे",
+      "madiya_dev": "जीवा पार्कना",
+      "linkId": 1282
+    }
+  ],
+  "महिना/Months": [
+    {
+      "english": "January",
+      "madiya_latin": "pus nellā",
+      "marathi": "जानेवारी",
+      "madiya_dev": "पूस नेल्ला",
+      "linkId": null
+    },
+    {
+      "english": "February",
+      "madiya_latin": "māa nellā",
+      "marathi": "फेब्रुवारी",
+      "madiya_dev": "माअ नेल्ला",
+      "linkId": 2223
+    },
+    {
+      "english": "March",
+      "madiya_latin": "doɣāḍ nellā",
+      "marathi": "मार्च",
+      "madiya_dev": "दोग़ाड नेल्ला",
+      "linkId": 3290
+    },
+    {
+      "english": "April",
+      "madiya_latin": "cait nellā",
+      "marathi": "एप्रिल",
+      "madiya_dev": "चैत नेल्ला",
+      "linkId": 1109
+    },
+    {
+      "english": "May",
+      "madiya_latin": "ḍoṃgā nellā",
+      "marathi": "मे",
+      "madiya_dev": "डोंगा नेल्ला",
+      "linkId": 1200
+    },
+    {
+      "english": "June",
+      "madiya_latin": "kumuḍ nellā",
+      "marathi": "जून",
+      "madiya_dev": "कुमुड नेल्ला",
+      "linkId": 924
+    },
+    {
+      "english": "July",
+      "madiya_latin": "suklā nellā",
+      "marathi": "जुलै",
+      "madiya_dev": "सुक्ला नेल्ला",
+      "linkId": 1544
+    },
+    {
+      "english": "August",
+      "madiya_latin": "porā nellā",
+      "marathi": "ऑगस्ट",
+      "madiya_dev": "पोरा नेल्ला",
+      "linkId": 1935
+    },
+    {
+      "english": "September",
+      "madiya_latin": "novā nellā",
+      "marathi": "सप्टेंबर",
+      "madiya_dev": "नोवा नेल्ला",
+      "linkId": 3185
+    },
+    {
+      "english": "October",
+      "madiya_latin": "dasrā nellā",
+      "marathi": "ऑक्टोबर",
+      "madiya_dev": "दसरा नेल्ला",
+      "linkId": 3205
+    },
+    {
+      "english": "November",
+      "madiya_latin": "divāḻ nellā",
+      "marathi": "नोव्हेंबर",
+      "madiya_dev": "दिवाळ नेल्ला",
+      "linkId": 3250
+    },
+    {
+      "english": "December",
+      "madiya_latin": "pāṃḍ nellā",
+      "marathi": "डिसेंबर",
+      "madiya_dev": "पांड नेल्ला",
+      "linkId": 1688
+    }
+  ],
+  "मासा/Fish": [
+    {
+      "english": "a type of fish",
+      "madiya_latin": "allī",
+      "marathi": "एक प्रकारचा मासा",
+      "madiya_dev": "अल्ली",
+      "linkId": 119
+    },
+    {
+      "english": "a type of fish",
+      "madiya_latin": "boṭṭe mīnū",
+      "marathi": "एक प्रकारचा मासा",
+      "madiya_dev": "बोट्टे मीनू",
+      "linkId": 2155
+    },
+    {
+      "english": "a type of fish",
+      "madiya_latin": "kāṃɣgān mīnū",
+      "marathi": "एक प्रकारचा मासा",
+      "madiya_dev": "कांग़गान मीनू",
+      "linkId": 854
+    },
+    {
+      "english": "a type of fish",
+      "madiya_latin": "kaymūl mīnū",
+      "marathi": "एक प्रकारचा मासा",
+      "madiya_dev": "कयमूल मीनू",
+      "linkId": 752
+    },
+    {
+      "english": "a type of fish",
+      "madiya_latin": "koṃḍāl mīnū",
+      "marathi": "एक प्रकारचा मासा",
+      "madiya_dev": "कोंडाल मीनू",
+      "linkId": 1071
+    },
+    {
+      "english": "a type of fish",
+      "madiya_latin": "maḍkāṃjī (/māḍkāṃjī mīnū)",
+      "marathi": "एक प्रकारचा मासा",
+      "madiya_dev": "मडकांजी (/माडकांजी मीनू)",
+      "linkId": 2196
+    },
+    {
+      "english": "a type of fish",
+      "madiya_latin": "moyye mīnū",
+      "marathi": "एक प्रकारचा मासा",
+      "madiya_dev": "मोय्ये मीनू",
+      "linkId": 2453
+    },
+    {
+      "english": "a type of fish",
+      "madiya_latin": "mutte mīnū",
+      "marathi": "एक प्रकारचा मासा",
+      "madiya_dev": "मुत्ते मीनू",
+      "linkId": 2351
+    },
+    {
+      "english": "a type of fish",
+      "madiya_latin": "nārī",
+      "marathi": "एक प्रकारचा मासा",
+      "madiya_dev": "नारी",
+      "linkId": 3036
+    },
+    {
+      "english": "a type of fish",
+      "madiya_latin": "poṭṭūm mīnū",
+      "marathi": "एक प्रकारचा मासा",
+      "madiya_dev": "पोट्टूम मीनू",
+      "linkId": 1905
+    },
+    {
+      "english": "a type of fish",
+      "madiya_latin": "rāatul mīnū",
+      "marathi": "एक प्रकारचा मासा",
+      "madiya_dev": "रातुल मीनू",
+      "linkId": 2477
+    },
+    {
+      "english": "catfish",
+      "madiya_latin": "vāḍī mīnū",
+      "marathi": "शिवडा मासा",
+      "madiya_dev": "वाडी मीनू",
+      "linkId": 2711
+    },
+    {
+      "english": "fish",
+      "madiya_latin": "kike",
+      "marathi": "मासा",
+      "madiya_dev": "किके",
+      "linkId": null
+    },
+    {
+      "english": "fish",
+      "madiya_latin": "mīnū",
+      "marathi": "मासा",
+      "madiya_dev": "मीनू",
+      "linkId": 2316
+    }
+  ],
+  "शिकार/Fishing,Hunting मासेमारी,": [
+    {
+      "english": "a type of wicker basket used to catch fish.",
+      "madiya_latin": "ḍuṃkā",
+      "marathi": "एक प्रकारची मासे पकडण्यासाठीची वेताची टोपली",
+      "madiya_dev": "डुंका",
+      "linkId": 1165
+    },
+    {
+      "english": "bag in which stones to be used in a catapult are kept",
+      "madiya_latin": "piṭe jorkā",
+      "marathi": "गलोलीसाठी लागणारे दगड ठेवण्यासाठीची पिशवी",
+      "madiya_dev": "पिटे जोरका",
+      "linkId": 1705
+    },
+    {
+      "english": "battleaxe",
+      "madiya_latin": "parsī",
+      "marathi": "फरशी, परशू",
+      "madiya_dev": "परसी",
+      "linkId": 1602
+    },
+    {
+      "english": "boat",
+      "madiya_latin": "oḍā",
+      "marathi": "होडी, डोंगा",
+      "madiya_dev": "ओडा",
+      "linkId": 618
+    },
+    {
+      "english": "bow",
+      "madiya_latin": "villī",
+      "marathi": "धनुष्य",
+      "madiya_dev": "विल्ली",
+      "linkId": 2758
+    },
+    {
+      "english": "catapult",
+      "madiya_latin": "guṃṭīl",
+      "marathi": "गलोल",
+      "madiya_dev": "गुंटील",
+      "linkId": 2923
+    },
+    {
+      "english": "fishhook with small pins",
+      "madiya_latin": "dogā",
+      "marathi": "मासे पकडण्याचा छोट्या पिना लावलेला गळ",
+      "madiya_dev": "दोगा",
+      "linkId": 3288
+    },
+    {
+      "english": "fishing  hook",
+      "madiya_latin": "māʔcum",
+      "marathi": "(मासे पकडण्यासाठीच्या) गळाचा आकडा",
+      "madiya_dev": "माअ्चुम",
+      "linkId": 2221
+    },
+    {
+      "english": "fishing net",
+      "madiya_latin": "isrolī",
+      "marathi": "मासे पकडण्याचे जाळे",
+      "madiya_dev": "इसरोली",
+      "linkId": 333
+    },
+    {
+      "english": "fishing rod",
+      "madiya_latin": "māʔcum lāṭī",
+      "marathi": "गळ (मासे पकडण्यासाठी)",
+      "madiya_dev": "माअ्चुम लाटी",
+      "linkId": 2222
+    },
+    {
+      "english": "hunt",
+      "madiya_latin": "veṭā",
+      "marathi": "शिकार",
+      "madiya_dev": "वेटा",
+      "linkId": 2773
+    },
+    {
+      "english": "hunting net",
+      "madiya_latin": "vaddī",
+      "marathi": "शिकारीला वापरायची जाळी",
+      "madiya_dev": "वद्दी",
+      "linkId": 2677
+    },
+    {
+      "english": "javelin",
+      "madiya_latin": "goɣkkā",
+      "marathi": "भाला",
+      "madiya_dev": "गोग़क्का",
+      "linkId": 2956
+    },
+    {
+      "english": "oar",
+      "madiya_latin": "ukūḍ",
+      "marathi": "वल्हं",
+      "madiya_dev": "उकूड",
+      "linkId": 371
+    },
+    {
+      "english": "spindle",
+      "madiya_latin": "kivī",
+      "marathi": "जाळी करण्यासाठीचे रीळ, ज्या काडीभोवती जाळे गुंडाळतात ती काडी",
+      "madiya_dev": "किवी",
+      "linkId": 882
+    },
+    {
+      "english": "stick or club to hang a net",
+      "madiya_latin": "kolā",
+      "marathi": "जाळी अडकवण्यासाठीची काडी",
+      "madiya_dev": "कोला",
+      "linkId": 1054
+    },
+    {
+      "english": "to catch fish with a fishhook",
+      "madiya_latin": "kūsnā",
+      "marathi": "गळ लावून मासे पकडणे",
+      "madiya_dev": "कूसना",
+      "linkId": 953
+    }
+  ],
+  "रंग/Colours": [
+    {
+      "english": "black",
+      "madiya_latin": "kāryāl",
+      "marathi": "काळा",
+      "madiya_dev": "कारयाल",
+      "linkId": 831
+    },
+    {
+      "english": "brown",
+      "madiya_latin": "reṃgāl",
+      "marathi": "तपकिरी",
+      "madiya_dev": "रेंगाल",
+      "linkId": 2530
+    },
+    {
+      "english": "green",
+      "madiya_latin": "jābral",
+      "marathi": "हिरवा",
+      "madiya_dev": "जाबरल",
+      "linkId": 1241
+    },
+    {
+      "english": "green",
+      "madiya_latin": "Jābur",
+      "marathi": "हिरवा",
+      "madiya_dev": "जाबुर",
+      "linkId": 1242
+    },
+    {
+      "english": "red",
+      "madiya_latin": "errāl",
+      "marathi": "लाल",
+      "madiya_dev": "एर्राल",
+      "linkId": 550
+    },
+    {
+      "english": "red",
+      "madiya_latin": "netrāl",
+      "marathi": "लाल",
+      "madiya_dev": "नेत्राल",
+      "linkId": 3126
+    },
+    {
+      "english": "yellow",
+      "madiya_latin": "kamkāl",
+      "marathi": "पिवळा",
+      "madiya_dev": "कमकाल",
+      "linkId": 738
+    }
+  ],
+  "वस्तू/Objects": [
+    {
+      "english": "a typeof bamboo basket",
+      "madiya_latin": "ḍavlā",
+      "marathi": "एक प्रकारची बांबूची टोपली",
+      "madiya_dev": "डवला",
+      "linkId": 1140
+    },
+    {
+      "english": "a type of bamboo basket",
+      "madiya_latin": "jibbī",
+      "marathi": "एक प्रकारची बांबूची टोपली",
+      "madiya_dev": "जिब्बी",
+      "linkId": 1256
+    },
+    {
+      "english": "a type of bamboo basket",
+      "madiya_latin": "muḍkā",
+      "marathi": "बांबूची एक प्रकारची टोपली",
+      "madiya_dev": "मुडका",
+      "linkId": 2340
+    },
+    {
+      "english": "a type of bamboo basket",
+      "madiya_latin": "ḍālā",
+      "marathi": "बांबूची एक प्रकारची टोपली",
+      "madiya_dev": "डाला",
+      "linkId": 1152
+    },
+    {
+      "english": "a type of bamboo basket, a big sized measuring unit for grain",
+      "madiya_latin": "kuccā",
+      "marathi": "बांबूची एक प्रकारची  टोपली, धान्य मोजण्याचे मोठे माप",
+      "madiya_dev": "कुच्चा",
+      "linkId": 893
+    },
+    {
+      "english": "a type of bamboo basket, a medium sized measuring unit for grains.",
+      "madiya_latin": "ḍūṭī",
+      "marathi": "एक प्रकारची बांबूची टोपली, धान्य मोजण्याचे  मध्यम आकाराचे माप",
+      "madiya_dev": "डूटी",
+      "linkId": 1168
+    },
+    {
+      "english": "a type of bamboo basket, a small measuring unit to weigh grain",
+      "madiya_latin": "konḍrā",
+      "marathi": "बांबूची एक प्रकारची टोपली, धान्य मोजण्याचे छोटे  माप",
+      "madiya_dev": "कोंड्रा",
+      "linkId": 1072
+    },
+    {
+      "english": "a type of bamboo basket, the smallest measuring unit for grains.",
+      "madiya_latin": "viyā",
+      "marathi": "बांबूची एक प्रकारची टोपली, धान्य मोजण्याचे हे सर्वात छोटे माप",
+      "madiya_dev": "विया",
+      "linkId": 2754
+    },
+    {
+      "english": "a type of broom",
+      "madiya_latin": "jāṭī",
+      "marathi": "खराटा",
+      "madiya_dev": "जाटी",
+      "linkId": 1230
+    },
+    {
+      "english": "a type of flat bamboo basket",
+      "madiya_latin": "jolī",
+      "marathi": "बांबूची एक ताटासारखी टोपली",
+      "madiya_dev": "जोली",
+      "linkId": 1324
+    },
+    {
+      "english": "bag",
+      "madiya_latin": "jorkā",
+      "marathi": "पिशवी",
+      "madiya_dev": "जोरका",
+      "linkId": 1319
+    },
+    {
+      "english": "bamboo barrel",
+      "madiya_latin": "ḍomme",
+      "marathi": "बांबूचे पिंप",
+      "madiya_dev": "डोम्मे",
+      "linkId": 1191
+    },
+    {
+      "english": "bamboo basket",
+      "madiya_latin": "gullā",
+      "marathi": "बांबूची टोपली",
+      "madiya_dev": "गुल्ला",
+      "linkId": 2918
+    },
+    {
+      "english": "bamboo mat",
+      "madiya_latin": "māɣī",
+      "marathi": "बांबूची चटई",
+      "madiya_dev": "माग़ी",
+      "linkId": 2235
+    },
+    {
+      "english": "big square wooden stand",
+      "madiya_latin": "baḍḍī",
+      "marathi": "लाकडाचा मोठ्ठा चौकोन",
+      "madiya_dev": "बड्डी",
+      "linkId": 1984
+    },
+    {
+      "english": "book",
+      "madiya_latin": "pustak",
+      "marathi": "पुस्तक",
+      "madiya_dev": "पुस्तक",
+      "linkId": 1805
+    },
+    {
+      "english": "bottle",
+      "madiya_latin": "tisā",
+      "marathi": "बाटली",
+      "madiya_dev": "तिसा",
+      "linkId": 1401
+    },
+    {
+      "english": "bowl",
+      "madiya_latin": "baṭkī",
+      "marathi": "वाटी",
+      "madiya_dev": "बटकी",
+      "linkId": 1982
+    },
+    {
+      "english": "bowl made of leaves",
+      "madiya_latin": "ḍoppā",
+      "marathi": "द्रोण",
+      "madiya_dev": "डोप्पा",
+      "linkId": 1190
+    },
+    {
+      "english": "broom",
+      "madiya_latin": "epɔɣ, gaḍse",
+      "marathi": "घरातले झाडण्याचा  कुंचा, झाडू",
+      "madiya_dev": "एपॉग़, गडसे",
+      "linkId": 524
+    },
+    {
+      "english": "broom to sweep the house",
+      "madiya_latin": "nūṃgaepɔɣ",
+      "marathi": "झाडू",
+      "madiya_dev": "नूंगएपॉग़",
+      "linkId": 3095
+    },
+    {
+      "english": "bundle",
+      "madiya_latin": "muṭā",
+      "marathi": "गाठोडे",
+      "madiya_dev": "मुटा",
+      "linkId": 2337
+    },
+    {
+      "english": "charpoy - a bed made by weaving ropes in a wooden frame",
+      "madiya_latin": "kaṭūl",
+      "marathi": "खाट",
+      "madiya_dev": "कटूल",
+      "linkId": 717
+    },
+    {
+      "english": "coin",
+      "madiya_latin": "cillar baṃḍī",
+      "marathi": "नाणे",
+      "madiya_dev": "चिल्लर बंडी",
+      "linkId": 1089
+    },
+    {
+      "english": "comb",
+      "madiya_latin": "icāḻ",
+      "marathi": "फणी, कंगवा",
+      "madiya_dev": "इचाळ",
+      "linkId": 278
+    },
+    {
+      "english": "container made of leaves",
+      "madiya_latin": "ḍeḍā",
+      "marathi": "पानांपासून बनवलेले भांडे",
+      "madiya_dev": "डेडा",
+      "linkId": 1173
+    },
+    {
+      "english": "cover, lid",
+      "madiya_latin": "muccā",
+      "marathi": "झाकण",
+      "madiya_dev": "मुच्चा",
+      "linkId": 2334
+    },
+    {
+      "english": "cover, lid",
+      "madiya_latin": "mucce",
+      "marathi": "झाकण",
+      "madiya_dev": "मुच्चे",
+      "linkId": 2335
+    },
+    {
+      "english": "earthen pot",
+      "madiya_latin": "aḍkā",
+      "marathi": "मातीचे मडके",
+      "madiya_dev": "अडका",
+      "linkId": 34
+    },
+    {
+      "english": "earthen stove",
+      "madiya_latin": "oydūl",
+      "marathi": "चूल",
+      "madiya_dev": "ओयदूल",
+      "linkId": 643
+    },
+    {
+      "english": "earthern pot",
+      "madiya_latin": "kuṃḍā",
+      "marathi": "मडके",
+      "madiya_dev": "कुंडा",
+      "linkId": 949
+    },
+    {
+      "english": "firewood",
+      "madiya_latin": "kisguṭe",
+      "marathi": "शेकोटीतले, चुलीतले लाकूड",
+      "madiya_dev": "किसगुटे",
+      "linkId": 883
+    },
+    {
+      "english": "flint stone",
+      "madiya_latin": "ādurbaṃḍā",
+      "marathi": "गारगोटी",
+      "madiya_dev": "आदुरबंडा",
+      "linkId": 198
+    },
+    {
+      "english": "food-container which is hung at a height",
+      "madiya_latin": "uṭuṃjī",
+      "marathi": "शिंकाळे, अन्न वर अडकवून  ठेवायचे साधन",
+      "madiya_dev": "उटुंजी",
+      "linkId": 385
+    },
+    {
+      "english": "frying pan, griddle",
+      "madiya_latin": "ārtāṭā",
+      "marathi": "तवा",
+      "madiya_dev": "आरताटा",
+      "linkId": 233
+    },
+    {
+      "english": "hand-mill made of stone, used in households to grind grain",
+      "madiya_latin": "jattā",
+      "marathi": "जाते",
+      "madiya_dev": "जत्ता",
+      "linkId": 1209
+    },
+    {
+      "english": "iron swing",
+      "madiya_latin": "kaccī ukāḍ",
+      "marathi": "लोखंडी झोपाळा",
+      "madiya_dev": "कच्ची उकाड",
+      "linkId": 370
+    },
+    {
+      "english": "kerosene lamp",
+      "madiya_latin": "cimlī",
+      "marathi": "रॉकेलचा दिवा",
+      "madiya_dev": "चिमली",
+      "linkId": 1086
+    },
+    {
+      "english": "ladder",
+      "madiya_latin": "nīsān",
+      "marathi": "शिडी",
+      "madiya_dev": "नीसान",
+      "linkId": 3081
+    },
+    {
+      "english": "laddle made from a bottle gourd",
+      "madiya_latin": "pāɣās",
+      "marathi": "दुधी भोपळ्यापासून केलेला डाव",
+      "madiya_dev": "पाग़ास",
+      "linkId": 1643
+    },
+    {
+      "english": "ladle, serving spoon",
+      "madiya_latin": "ukūḍ",
+      "marathi": "डाव, वाढायचा चमचा",
+      "madiya_dev": "उकूड",
+      "linkId": 371
+    },
+    {
+      "english": "low wooden seat",
+      "madiya_latin": "kuttūl",
+      "marathi": "बसायचा पाट",
+      "madiya_dev": "कुत्तूल",
+      "linkId": 911
+    },
+    {
+      "english": "mat",
+      "madiya_latin": "kettī",
+      "marathi": "चटई",
+      "madiya_dev": "केत्ती",
+      "linkId": 958
+    },
+    {
+      "english": "matchbox",
+      "madiya_latin": "kisḍabbā",
+      "marathi": "आगपेटी",
+      "madiya_dev": "किसडब्बा",
+      "linkId": 884
+    },
+    {
+      "english": "mortar",
+      "madiya_latin": "āʔkī",
+      "marathi": "उखळ",
+      "madiya_dev": "आअ्की",
+      "linkId": 150
+    },
+    {
+      "english": "nail",
+      "madiya_latin": "mollā",
+      "marathi": "खिळा",
+      "madiya_dev": "मोल्ला",
+      "linkId": 2457
+    },
+    {
+      "english": "pestle",
+      "madiya_latin": "usmāl",
+      "marathi": "मुसळ",
+      "madiya_dev": "उस्माल",
+      "linkId": 457
+    },
+    {
+      "english": "piece of cloth, rag",
+      "madiya_latin": "jule",
+      "marathi": "फडके",
+      "madiya_dev": "जुले",
+      "linkId": 1298
+    },
+    {
+      "english": "piece of cloth, rag",
+      "madiya_latin": "murve",
+      "marathi": "फडके",
+      "madiya_dev": "मुरवे",
+      "linkId": 2375
+    },
+    {
+      "english": "plastic bag",
+      "madiya_latin": "jillī",
+      "marathi": "प्लॅस्टिकची पिशवी",
+      "madiya_dev": "जिल्ली",
+      "linkId": 1260
+    },
+    {
+      "english": "plate",
+      "madiya_latin": "daḍīyā",
+      "marathi": "ताट",
+      "madiya_dev": "दडीया",
+      "linkId": 3198
+    },
+    {
+      "english": "plate made of leaves",
+      "madiya_latin": "kuḍī",
+      "marathi": "पत्रावळ",
+      "madiya_dev": "कुडी",
+      "linkId": 907
+    },
+    {
+      "english": "pot",
+      "madiya_latin": "biṃde",
+      "marathi": "हंडा, घागर",
+      "madiya_dev": "बिंदे",
+      "linkId": 2029
+    },
+    {
+      "english": "quilt",
+      "madiya_latin": "gamaḍī",
+      "marathi": "गोधडी",
+      "madiya_dev": "गमडी",
+      "linkId": 2852
+    },
+    {
+      "english": "reel",
+      "madiya_latin": "nūl",
+      "marathi": "रीळ",
+      "madiya_dev": "नूल",
+      "linkId": 3090
+    },
+    {
+      "english": "ring shaped pad made of cloth kept on the head to carry heavy things",
+      "madiya_latin": "umæɣ",
+      "marathi": "चुंबळ",
+      "madiya_dev": "उमॅग़",
+      "linkId": 418
+    },
+    {
+      "english": "rod",
+      "madiya_latin": "salākī",
+      "marathi": "सळई",
+      "madiya_dev": "सलाकी",
+      "linkId": 1514
+    },
+    {
+      "english": "rope",
+      "madiya_latin": "noṃḍe",
+      "marathi": "दोरी",
+      "madiya_dev": "नोंडे",
+      "linkId": 3187
+    },
+    {
+      "english": "saucepan",
+      "madiya_latin": "kaṃcuḻ",
+      "marathi": "कढई",
+      "madiya_dev": "कंचुळ",
+      "linkId": 787
+    },
+    {
+      "english": "small bowl made of leaves",
+      "madiya_latin": "cippā",
+      "marathi": "छोटा द्रोण",
+      "madiya_dev": "चिप्पा",
+      "linkId": 1085
+    },
+    {
+      "english": "small earthern pot",
+      "madiya_latin": "kopā",
+      "marathi": "छोटे मडके",
+      "madiya_dev": "कोपा",
+      "linkId": 1040
+    },
+    {
+      "english": "small wooden box for tobacco",
+      "madiya_latin": "poggātā goṭṭā",
+      "marathi": "तंबाखूची लाकडी डबी",
+      "madiya_dev": "पोग्गाता गोट्टा",
+      "linkId": 1880
+    },
+    {
+      "english": "small, broken piece  of an earthern pot",
+      "madiya_latin": "kille",
+      "marathi": "माठाचा तुकडा, खापर",
+      "madiya_dev": "किल्ले",
+      "linkId": 880
+    },
+    {
+      "english": "stick",
+      "madiya_latin": "ḍuḍḍī",
+      "marathi": "काठी",
+      "madiya_dev": "डुड्डी",
+      "linkId": 1160
+    },
+    {
+      "english": "strip of a charpoy",
+      "madiya_latin": "peṭṭā",
+      "marathi": "खाटेची पट्टी",
+      "madiya_dev": "पेट्टा",
+      "linkId": 1832
+    },
+    {
+      "english": "swing, cradle, baby’s cradle made of cloth",
+      "madiya_latin": "ukāḍ",
+      "marathi": "झोपाळा, पाळणा, बाळाची झोळी",
+      "madiya_dev": "उकाड",
+      "linkId": 369
+    },
+    {
+      "english": "teeth cleaning twig",
+      "madiya_latin": "palkyāɣ",
+      "marathi": "दात घासण्याची काडी",
+      "madiya_dev": "पल्क्याग़",
+      "linkId": 1608
+    },
+    {
+      "english": "thick horizontal wooden plank",
+      "madiya_latin": "ballā",
+      "marathi": "लाकडाची आडवी जाड पट्टी",
+      "madiya_dev": "बल्ला",
+      "linkId": 1991
+    },
+    {
+      "english": "top (toy)",
+      "madiya_latin": "buṃgur",
+      "marathi": "खेळण्यातला भोवरा",
+      "madiya_dev": "बुंगुर",
+      "linkId": 2049
+    },
+    {
+      "english": "toy",
+      "madiya_latin": "kāɣsnād",
+      "marathi": "खेळणे (नाम)",
+      "madiya_dev": "काग़सनाद",
+      "linkId": 813
+    },
+    {
+      "english": "twig used to stitch a leaf plate together",
+      "madiya_latin": "inā",
+      "marathi": "पत्रावळ करण्याची काडी",
+      "madiya_dev": "इना",
+      "linkId": 307
+    },
+    {
+      "english": "umbrella made of bamboo",
+      "madiya_latin": "rekī",
+      "marathi": "बांबूपासून बनवलेली छत्री",
+      "madiya_dev": "रेकी",
+      "linkId": 2509
+    },
+    {
+      "english": "vessel",
+      "madiya_latin": "gaṃjī",
+      "marathi": "भांडे",
+      "madiya_dev": "गंजी",
+      "linkId": 2857
+    },
+    {
+      "english": "water bottle made from bottle gourd",
+      "madiya_latin": "boɣkā",
+      "marathi": "दुधी भोपळ्यापासून बनवलेली पाण्याची बाटली",
+      "madiya_dev": "बोग़का",
+      "linkId": 2146
+    },
+    {
+      "english": "whetstone, a stone used to sharpen a knife or an axe",
+      "madiya_latin": "mesil baṃḍā",
+      "marathi": "(चाकू, कुऱ्हाडीला) धार लावायचा दगड",
+      "madiya_dev": "मेसिल बंडा",
+      "linkId": 2419
+    },
+    {
+      "english": "winnower",
+      "madiya_latin": "etī",
+      "marathi": "सूप",
+      "madiya_dev": "एती",
+      "linkId": 507
+    }
+  ],
+  "वार/Weekdays": [
+    {
+      "english": "Monday",
+      "madiya_latin": "somārām",
+      "marathi": "सोमवार",
+      "madiya_dev": "सोमाराम",
+      "linkId": null
+    },
+    {
+      "english": "Tuesday",
+      "madiya_latin": "maṃglārām",
+      "marathi": "मंगळवार",
+      "madiya_dev": "मंगलाराम",
+      "linkId": 2217
+    },
+    {
+      "english": "Wednesday",
+      "madiya_latin": "budārām",
+      "marathi": "बुधवार",
+      "madiya_dev": "बुदाराम",
+      "linkId": 2043
+    },
+    {
+      "english": "Thursday",
+      "madiya_latin": "bestārām",
+      "marathi": "गुरुवार",
+      "madiya_dev": "बेसताराम",
+      "linkId": 2120
+    },
+    {
+      "english": "Friday",
+      "madiya_latin": "suklārām",
+      "marathi": "शुक्रवार",
+      "madiya_dev": "सुक्लाराम",
+      "linkId": 1545
+    },
+    {
+      "english": "Saturday",
+      "madiya_latin": "sanārām",
+      "marathi": "शनिवार",
+      "madiya_dev": "सनाराम",
+      "linkId": 1502
+    },
+    {
+      "english": "Sunday",
+      "madiya_latin": "aitārām",
+      "marathi": "रविवार",
+      "madiya_dev": "ऐताराम",
+      "linkId": 587
+    }
+  ],
+  "व्यवसाय/Professions": [
+    {
+      "english": "blacksmith",
+      "madiya_latin": "kamār",
+      "marathi": "लोहार",
+      "madiya_dev": "कमार",
+      "linkId": 742
+    },
+    {
+      "english": "blacksmith",
+      "madiya_latin": "kātī",
+      "marathi": "लोहार",
+      "madiya_dev": "काती",
+      "linkId": null
+    },
+    {
+      "english": "carpenter",
+      "madiya_latin": "vaḍlā",
+      "marathi": "सुतार",
+      "madiya_dev": "वडला",
+      "linkId": 2666
+    },
+    {
+      "english": "fisherman",
+      "madiya_latin": "jārām",
+      "marathi": "कोळी, मच्छीमार",
+      "madiya_dev": "जाराम",
+      "linkId": 1246
+    },
+    {
+      "english": "goldsmith",
+      "madiya_latin": "kamsāl",
+      "marathi": "सोनार",
+      "madiya_dev": "कमसाल",
+      "linkId": 741
+    },
+    {
+      "english": "potter",
+      "madiya_latin": "kummā",
+      "marathi": "कुंभार",
+      "madiya_dev": "कुम्मा",
+      "linkId": 927
+    },
+    {
+      "english": "potter",
+      "madiya_latin": "kopā",
+      "marathi": "कुंभार",
+      "madiya_dev": "कोपा",
+      "linkId": 1039
+    },
+    {
+      "english": "tailor",
+      "madiya_latin": "koṭvāl",
+      "marathi": "शिंपी",
+      "madiya_dev": "कोटवाल",
+      "linkId": 1016
+    },
+    {
+      "english": "tailor",
+      "madiya_latin": "getteṃg koṭvāl",
+      "marathi": "शिंपी",
+      "madiya_dev": "गेत्तेंग कोटवाल",
+      "linkId": 2946
+    },
+    {
+      "english": "to work on contract basis",
+      "madiya_latin": "jitām kiyanā",
+      "marathi": "कंत्राटी काम करणे",
+      "madiya_dev": "जिताम कियना",
+      "linkId": null
+    },
+    {
+      "english": "a bundle of East Indian ebony leaves",
+      "madiya_latin": "muḍkā, piniyā, piḍīyā",
+      "marathi": "तेंदूपत्त्याचा पुडा",
+      "madiya_dev": "मुडका, पिनिया, पिडीया",
+      "linkId": 2340
+    },
+    {
+      "english": "potter’s wheel",
+      "madiya_latin": "gāḍāgāre",
+      "marathi": "कुंभाराचे चाक",
+      "madiya_dev": "गाडागारे",
+      "linkId": 2862
+    }
+  ],
+  "शिवी/Curse words": [
+    {
+      "english": "a curse/bad word",
+      "madiya_latin": "pūkanākā   (pūk = vagina, nākā= lick)",
+      "marathi": "एक शिवी",
+      "madiya_dev": "पूकनाका (पूक= योनी; नाका=चाट)",
+      "linkId": null
+    },
+    {
+      "english": "a curse/bad word",
+      "madiya_latin": "penḍā nākā (penḍā=vagina, nākā= lick)",
+      "marathi": "एक शिवी",
+      "madiya_dev": "पेंडानाका (पेंडा=योनी; नाका=चाट)",
+      "linkId": null
+    },
+    {
+      "english": "a curse/bad word",
+      "madiya_latin": "buḍḍā uʔkā (buḍḍā=penis, uʔkā=lick)",
+      "marathi": "एक शिवी",
+      "madiya_dev": "बुड्डा उअ्का (बुड्डा = लिंग, शिस्न; उअ्का = चाट, चोख)",
+      "linkId": null
+    },
+    {
+      "english": "a curse/bad word",
+      "madiya_latin": "moḍḍā jikā (moḍḍā/moḍḍī=navel, jikā= lick+C5)",
+      "marathi": "एक शिवी",
+      "madiya_dev": "मोड्डा जिका  (मोड्डा= नाभी, बेंबी; जिका=चाट)",
+      "linkId": null
+    },
+    {
+      "english": "a curse/bad word - widwo",
+      "madiya_latin": "rāṃḍe",
+      "marathi": "विधवा - एक शिवी",
+      "madiya_dev": "रांडे",
+      "linkId": 2493
+    },
+    {
+      "english": "a curse/bad word",
+      "madiya_latin": "iyammā",
+      "marathi": "एक शिवी",
+      "madiya_dev": "इयम्मा",
+      "linkId": null
+    },
+    {
+      "english": "a worn out donkey",
+      "madiya_latin": "moṃḍīgāḍdī",
+      "marathi": "झिजलेला गाढव",
+      "madiya_dev": "मोंडीगाडदी",
+      "linkId": 2466
+    },
+    {
+      "english": "Don’t  you have any sense?",
+      "madiya_latin": "nikū bud mantā, ile (/ilo)?",
+      "marathi": "अक्कल आहे का नाही?",
+      "madiya_dev": "निकू बुद मंता, इले (/इलो)?",
+      "linkId": 2037
+    },
+    {
+      "english": "donkey",
+      "madiya_latin": "gāḍdī",
+      "marathi": "गाढव",
+      "madiya_dev": "गाडदी",
+      "linkId": 2861
+    },
+    {
+      "english": "Even the tiger doesn’t eat her!",
+      "madiya_latin": "tānū ḍuvāl telā tino. /tānū ḍuvāl āyī tino.",
+      "marathi": "वाघ सुद्धा तिला खात नाही!",
+      "madiya_dev": "तानू डुवाल तेला तिनो. /तानू डुवाल आयी तिनो.",
+      "linkId": 1163
+    },
+    {
+      "english": "hyena - a curse word",
+      "madiya_latin": "goṃdre",
+      "marathi": "तरस -एक शिवी",
+      "madiya_dev": "गोंदरे",
+      "linkId": 2980
+    },
+    {
+      "english": "paunchy donkey",
+      "madiya_latin": "poṭṭāgaṃjgāḍdī",
+      "marathi": "ढेरपोट्या गाढव",
+      "madiya_dev": "पोट्टागंजगाडदी",
+      "linkId": 1899
+    },
+    {
+      "english": "penis- a curse/bad word",
+      "madiya_latin": "ḍokkur",
+      "marathi": "लिंग, शिस्न- एक शिवी",
+      "madiya_dev": "डोक्कुर",
+      "linkId": 1181
+    },
+    {
+      "english": "thief- a curse, bad word",
+      "madiya_latin": "kalle",
+      "marathi": "चोर, चोरटा",
+      "madiya_dev": "कल्ले",
+      "linkId": 775
+    },
+    {
+      "english": "thief-donkey",
+      "madiya_latin": "kallegāḍdī",
+      "marathi": "चोर गाढ़व",
+      "madiya_dev": "कल्लेगाडदी",
+      "linkId": 776
+    }
+  ],
+  "शेती/Farming": [
+    {
+      "english": "a bundle of  saplings of grains",
+      "madiya_latin": "piniyā",
+      "marathi": "पुडा  (धान्याच्या रोपाचा)",
+      "madiya_dev": "पिनिया",
+      "linkId": 1713
+    },
+    {
+      "english": "a bundle of  saplings of grains",
+      "madiya_latin": "piḍīyā",
+      "marathi": "पुडा  (धान्याच्या रोपाचा)",
+      "madiya_dev": "पिडीया",
+      "linkId": 1710
+    },
+    {
+      "english": "a structure made of grain ears to store grains / crops",
+      "madiya_latin": "veṭayā",
+      "marathi": "धान ठेवायला ओंब्या बांधून तयार केलेली ढोली",
+      "madiya_dev": "वेटया",
+      "linkId": 2772
+    },
+    {
+      "english": "barren land, land which is not cultivated",
+      "madiya_latin": "pāḍ polām",
+      "marathi": "पडीक जमीन, ज्यावर शेती करत  नाहीत अशी जमीन",
+      "madiya_dev": "पाड पोलाम",
+      "linkId": 1649
+    },
+    {
+      "english": "bucket (made of leather) for drawing water from a well with the help of a pulley",
+      "madiya_latin": "entām",
+      "marathi": "मोट",
+      "madiya_dev": "एन्ताम",
+      "linkId": 519
+    },
+    {
+      "english": "chaff",
+      "madiya_latin": "pirī",
+      "marathi": "धान्य चुरुन झाल्यानंतर उरलेले ताट, तनीस",
+      "madiya_dev": "पिरी",
+      "linkId": 1725
+    },
+    {
+      "english": "compost",
+      "madiya_latin": "kattum",
+      "marathi": "खत",
+      "madiya_dev": "कत्तुम",
+      "linkId": 730
+    },
+    {
+      "english": "compost, dung",
+      "madiya_latin": "nāpī kattum",
+      "marathi": "शेणखत",
+      "madiya_dev": "नापी कत्तुम",
+      "linkId": 3033
+    },
+    {
+      "english": "cut /harvested grain",
+      "madiya_latin": "koḍ",
+      "marathi": "कापलेले धान्य",
+      "madiya_dev": "कोड",
+      "linkId": 1022
+    },
+    {
+      "english": "embankment of a field made of mud",
+      "madiya_latin": "naḍḍī",
+      "marathi": "शेताचा मातीचा बांध",
+      "madiya_dev": "नड्डी",
+      "linkId": 2997
+    },
+    {
+      "english": "farm",
+      "madiya_latin": "polām",
+      "marathi": "शेत",
+      "madiya_dev": "पोलाम",
+      "linkId": 1945
+    },
+    {
+      "english": "farm / field",
+      "madiya_latin": "daṃḍ",
+      "marathi": "शेत",
+      "madiya_dev": "दंड",
+      "linkId": 3212
+    },
+    {
+      "english": "farm hut",
+      "madiya_latin": "ketūl",
+      "marathi": "शेतातील झोपडी",
+      "madiya_dev": "केतूल",
+      "linkId": 957
+    },
+    {
+      "english": "farm waste, weed",
+      "madiya_latin": "cīḍā",
+      "marathi": "शेतातीला कचरा, तण",
+      "madiya_dev": "चीडा",
+      "linkId": 1099
+    },
+    {
+      "english": "grass, weed",
+      "madiya_latin": "roṃḍā",
+      "marathi": "गवत, तण",
+      "madiya_dev": "रोंडा",
+      "linkId": 2552
+    },
+    {
+      "english": "harvest, yield",
+      "madiya_latin": "panṭā",
+      "marathi": "पीक",
+      "madiya_dev": "पनटा",
+      "linkId": 1593
+    },
+    {
+      "english": "heap of  harvested and dried ears of grains",
+      "madiya_latin": "kuppā",
+      "marathi": "धान्याच्या कापलेल्या, वाळलेल्या ओंब्यांचा ढीग",
+      "madiya_dev": "कुप्पा",
+      "linkId": 915
+    },
+    {
+      "english": "heap of dried harvested  ears of grain",
+      "madiya_latin": "pākī",
+      "marathi": "धान्याच्या कापलेल्या वाळलेल्या ओंब्यांचा ढीग",
+      "madiya_dev": "पाकी",
+      "linkId": 1639
+    },
+    {
+      "english": "long bamboo, staff",
+      "madiya_latin": "lāṭī",
+      "marathi": "लांब बांबू , काठी",
+      "madiya_dev": "लाटी",
+      "linkId": 2571
+    },
+    {
+      "english": "long stick, used to poke the ox",
+      "madiya_latin": "tutir",
+      "marathi": "बैलाला टोचायची लांब काडी",
+      "madiya_dev": "तुतिर",
+      "linkId": 1423
+    },
+    {
+      "english": "place where harvested, dried grain is stored",
+      "madiya_latin": "kaḍā",
+      "marathi": "कापलेले, वाळलेले धान्य ठेवण्याची जागा",
+      "madiya_dev": "कडा",
+      "linkId": 724
+    },
+    {
+      "english": "pond in the field",
+      "madiya_latin": "boḍḍī",
+      "marathi": "शेततळे",
+      "madiya_dev": "बोड्डी",
+      "linkId": 2157
+    },
+    {
+      "english": "puddle on the farm",
+      "madiya_latin": "kaḍvā",
+      "marathi": "शेतातील  डबके",
+      "madiya_dev": "कडवा",
+      "linkId": 723
+    },
+    {
+      "english": "rope made from crop chaff",
+      "madiya_latin": "veṭayā",
+      "marathi": "धान्याच्या तनीसापासून बनवलेली पेड घातलेली दोरी",
+      "madiya_dev": "वेटया",
+      "linkId": 2772
+    },
+    {
+      "english": "seed",
+      "madiya_latin": "pennem",
+      "marathi": "बी",
+      "madiya_dev": "पेन्नेम",
+      "linkId": 1846
+    },
+    {
+      "english": "small farm",
+      "madiya_latin": "jorā",
+      "marathi": "छोटे, दोन तीन बांद्यांचे शेती",
+      "madiya_dev": "जोरा",
+      "linkId": 1320
+    },
+    {
+      "english": "sprout",
+      "madiya_latin": "uyum",
+      "marathi": "कोंब",
+      "madiya_dev": "उयुम",
+      "linkId": 425
+    },
+    {
+      "english": "square plot in a field used to sow  grains",
+      "madiya_latin": "miṭṭe",
+      "marathi": "बांदी,  धान्य पेरण्यासाठी शेतीतली चौकोनी तुकडा",
+      "madiya_dev": "मिट्टे",
+      "linkId": 2279
+    },
+    {
+      "english": "standing crop",
+      "madiya_latin": "nittāṃg/ niltāṃg vaṃjiṃg",
+      "marathi": "उभे धान",
+      "madiya_dev": "नित्तांग /निलतांग वंजिंग",
+      "linkId": null
+    },
+    {
+      "english": "There is no yield. /There is famine.",
+      "madiya_latin": "panṭā vāyo.",
+      "marathi": "पीक आले नाही./ दुष्काळ पडला.",
+      "madiya_dev": "पनटा वायो.",
+      "linkId": 1594
+    },
+    {
+      "english": "to clear a forest for cultivation",
+      "madiya_latin": "peṃdā naḍaknā",
+      "marathi": "शेतीसाठी जंगल तोडणे",
+      "madiya_dev": "पेंदा नडकना",
+      "linkId": null
+    },
+    {
+      "english": "to germinate (grains), to sprout",
+      "madiya_latin": "moḍtānā",
+      "marathi": "उगवणे, कोंब येणे",
+      "madiya_dev": "मोडताना",
+      "linkId": 2442
+    },
+    {
+      "english": "to get a yield/ crop",
+      "madiya_latin": "annam vāynā",
+      "marathi": "पिक येणे",
+      "madiya_dev": "अन्नम वायना",
+      "linkId": 70
+    },
+    {
+      "english": "to plough a farm/to till the land",
+      "madiya_latin": "puatānā",
+      "marathi": "शेत नांगरणे",
+      "madiya_dev": "पुअताना",
+      "linkId": 1752
+    },
+    {
+      "english": "to sow",
+      "madiya_latin": "vitnā",
+      "marathi": "पेरणे",
+      "madiya_dev": "वितना",
+      "linkId": 2743
+    },
+    {
+      "english": "to sprout, to grow (crop)",
+      "madiya_latin": "mītānā",
+      "marathi": "उगवणे",
+      "madiya_dev": "मीताना",
+      "linkId": null
+    },
+    {
+      "english": "to thresh grains",
+      "madiya_latin": "visnā",
+      "marathi": "धान्य चुरणे , मळणे",
+      "madiya_dev": "विसना",
+      "linkId": 2759
+    },
+    {
+      "english": "vegetable farm on the river bank",
+      "madiya_latin": "lakkā",
+      "marathi": "नदीच्या काठावर असलेला भाजीपाल्याचा मळा",
+      "madiya_dev": "लक्का",
+      "linkId": 2554
+    },
+    {
+      "english": "wooden pipe",
+      "madiya_latin": "tumī",
+      "marathi": "लाकडाची नळी, पाईप",
+      "madiya_dev": "तुमी",
+      "linkId": 1425
+    }
+  ],
+  "सण/Festivals": [
+    {
+      "english": "Diwali",
+      "madiya_latin": "divāḻ",
+      "marathi": "दिवाळी",
+      "madiya_dev": "दिवाळ",
+      "linkId": 3249
+    },
+    {
+      "english": "festival celebrated  to commence sowing of the new crop",
+      "madiya_latin": "vijjā paṃḍūm",
+      "marathi": "पेरणीच्या आधी साजरा होणारा बियाणाचा सण",
+      "madiya_dev": "विज्जा पंडूम",
+      "linkId": 2734
+    },
+    {
+      "english": "festival celebrated as a gratitude to the oxen",
+      "madiya_latin": "porā",
+      "marathi": "पोळा",
+      "madiya_dev": "पोरा",
+      "linkId": 1934
+    },
+    {
+      "english": "festival celebrated in the field",
+      "madiya_latin": "tyāɣām paṃḍūm",
+      "marathi": "एका सण ज्यात शेतात पूजा करतात.",
+      "madiya_dev": "त्याग़ाम पंडूम",
+      "linkId": 1497
+    },
+    {
+      "english": "festival celebrated to protect the village",
+      "madiya_latin": "avān amacnād",
+      "marathi": "गावाचे रक्षण करण्यासाठी साजरा होणारा सण",
+      "madiya_dev": "अवान अमचनाद",
+      "linkId": null
+    },
+    {
+      "english": "festival of maize",
+      "madiya_latin": "novā paṃḍūm",
+      "marathi": "मक्याचा सण",
+      "madiya_dev": "नोवा पंडूम",
+      "linkId": 3186
+    },
+    {
+      "english": "festival of rice flour",
+      "madiya_latin": "piṃḍī paṃḍūm",
+      "marathi": "तांदुळाच्या पिठीचा  सण",
+      "madiya_dev": "पिंडी पंडूम",
+      "linkId": 1750
+    },
+    {
+      "english": "Holi- a festival of colours",
+      "madiya_latin": "doɣāḍ",
+      "marathi": "होळी",
+      "madiya_dev": "दोग़ाड",
+      "linkId": 3289
+    },
+    {
+      "english": "worship of the Mahua flowers (Madhuca longifolia)",
+      "madiya_latin": "burrīṃg",
+      "marathi": "मोहाच्या फुलांची  पूजा",
+      "madiya_dev": "बुर्रींग",
+      "linkId": 2047
+    },
+    {
+      "english": "festival",
+      "madiya_latin": "anūm",
+      "marathi": "सण",
+      "madiya_dev": "अनूम",
+      "linkId": 66
+    },
+    {
+      "english": "festival",
+      "madiya_latin": "polvā",
+      "marathi": "सण",
+      "madiya_dev": "पोलवा",
+      "linkId": 1944
+    },
+    {
+      "english": "festival, religious ceremony\r\nworship",
+      "madiya_latin": "paṃḍūm",
+      "marathi": "सण, पूजा",
+      "madiya_dev": "पंडूम",
+      "linkId": 1637
+    },
+    {
+      "english": "non-festive day, a day on which no festivities are held",
+      "madiya_latin": "sāgur (/sagur)",
+      "marathi": "भाकड दिवस",
+      "madiya_dev": "सागुर (/सगुर)",
+      "linkId": 1519
+    }
+  ],
+  "म्हणी/Phrase,Proverbवाक्प्रचार,": [
+    {
+      "english": "A mute (a man of few words) is not as staightforward as he seems.                    Appearances are deceptive.",
+      "madiya_latin": "mukāl punvāye  nukāṃg dosītoɣ.",
+      "marathi": "मुका (कमी बोलणारा) माणूस साधा वाटतो तसा नसतो.                       जसे दिसते तसे नसते.",
+      "madiya_dev": "मुकाल पुनवाये नुकांग दोसीतोग़.",
+      "linkId": null
+    },
+    {
+      "english": "As you sow, so shall you reap.",
+      "madiya_latin": "bedrām kiyanā, adrām niatanā.",
+      "marathi": "जसे करावे, तसे भरावे.",
+      "madiya_dev": "बेद्राम कियना, अद्राम निअतना.",
+      "linkId": 2098
+    },
+    {
+      "english": "I foam at the mouth. (fig. to feel taxed)",
+      "madiya_latin": "nāvā toḍḍītagā bomūl pestā.",
+      "marathi": "माझ्या तोंडाला फेस आला.",
+      "madiya_dev": "नावा तोड्डीतगा बोमूल पेस्ता.",
+      "linkId": null
+    },
+    {
+      "english": "If you’re bored, then go and tie a wooden log around your neck (/then go and  jump into a well).",
+      "madiya_latin": "kaṭlā vātek, koṭlā veḍā.",
+      "marathi": "कंटाळा आला तर लोढणे बांधून घे.",
+      "madiya_dev": "कटला वातेक, कोटला वेडा.",
+      "linkId": 715
+    },
+    {
+      "english": "It makes one’s mouth water.",
+      "madiya_latin": "toḍḍītuk æɣ pesītā.",
+      "marathi": "तोंडाला पाणी सुटते.",
+      "madiya_dev": "तोड्डीतुक अॅग़ पेसीता.",
+      "linkId": null
+    },
+    {
+      "english": "Losing  or winning is beyond our control.",
+      "madiya_latin": "ārem āynā, gelsnā māvā kayde ile (/ilo).",
+      "marathi": "हारजीत आपल्या हातात नसते.",
+      "madiya_dev": "आरेम आयना, गेल्सना मावा कयदे इले (/इलो).",
+      "linkId": 240
+    },
+    {
+      "english": "One cannot clap with one hand./It takes two to tango. / It takes two to make a quarrel.",
+      "madiya_latin": "uṃdiy kayde ṭaplā neko.",
+      "marathi": "एका हाताने टाळी वाजत नाही.",
+      "madiya_dev": "उंदिय कयदे टपला नेको.",
+      "linkId": null
+    },
+    {
+      "english": "Only from a distance the mountains look beautiful.",
+      "madiya_latin": "jektā agākū meṭṭā bese disītā.",
+      "marathi": "दुरून डोंगर साजरे.",
+      "madiya_dev": "जेकता अगाकू मेट्टा बेसे दिसीता.",
+      "linkId": null
+    },
+    {
+      "english": "The same humdrums in every house!",
+      "madiya_latin": "lonklonk (/loʔk loʔk) idrāme / adrāme maṃtā.",
+      "marathi": "घरोघरी असेच/तसेच असते.",
+      "madiya_dev": "लोन्कलोन्क (/लोअ्क लोअ्क) इद्रामे / अद्रामे मंता.",
+      "linkId": 2631
+    },
+    {
+      "english": "There is no control on one’s tongue, on what one is saying.",
+      "madiya_latin": "venjāɣtuk aḍām ilo.",
+      "marathi": "जिभेला अडसर नाही./ \r\nजिभेला हाड नाही.",
+      "madiya_dev": "वेंजाग़तुक अडाम इलो.",
+      "linkId": null
+    },
+    {
+      "english": "There is usually no one around during the time of distress.",
+      "madiya_latin": "ālsuḻ taske bore ere manor.",
+      "marathi": "चिंतेच्या वेळी कोणीच जवळ नसते.",
+      "madiya_dev": "आलसुळ तस्के बोरे एरे मनोर.",
+      "linkId": null
+    },
+    {
+      "english": "Tit for tat.",
+      "madiya_latin": "bedrāmtā adrāme.",
+      "marathi": "जशास तसे.",
+      "madiya_dev": "बेद्रामता अद्रामे.",
+      "linkId": null
+    },
+    {
+      "english": "to be an opportunist/ to enjoy the fruits of someone else’s labour",
+      "madiya_latin": "tāɣtā uḍīs kālk āatānā",
+      "marathi": "अंथरूण दिसले की पसरले पाय/ आयत्या बिळावर नागोबा",
+      "madiya_dev": "ताग़ता उडीस काल्क आअताना",
+      "linkId": null
+    },
+    {
+      "english": "to be disappointed/embarrased",
+      "madiya_latin": "mokum reytānā",
+      "marathi": "चेहरा पडणे",
+      "madiya_dev": "मोकुम रेयताना",
+      "linkId": null
+    },
+    {
+      "english": "to be short-tempered, to get angry easily",
+      "madiya_latin": "mosoɣtagā oṃgī (/oṃg) maṃdānā",
+      "marathi": "नाकावर राग असणे",
+      "madiya_dev": "मोसोग़तगा ओंगी (/ओंग) मंदाना",
+      "linkId": null
+    },
+    {
+      "english": "to brag, to boast",
+      "madiya_latin": "poṃguḻ poṃguḻ vaḍaknā",
+      "marathi": "बढाया मारणे",
+      "madiya_dev": "पोंगुळ पोंगुळ वडकना",
+      "linkId": null
+    },
+    {
+      "english": "to chat",
+      "madiya_latin": "ṭeṭyāɣ ṭeṭyāɣ vaḍaknā",
+      "marathi": "बडबड  करणे",
+      "madiya_dev": "टेट्याग़ टेट्याग़ वडकना",
+      "linkId": null
+    },
+    {
+      "english": "to exaggerate while narrating",
+      "madiya_latin": "ney okīs veatānā",
+      "marathi": "तेल लावून सांगणे/ वाढवून सांगणे",
+      "madiya_dev": "नेय ओकीस वेअताना",
+      "linkId": null
+    },
+    {
+      "english": "to exaggerate, to spice up a story",
+      "madiya_latin": "uvūrmīrayā okīs veatānā",
+      "marathi": "तिखटमीठ लावून सांगणे",
+      "madiya_dev": "उवूरमीरया ओकीस वेअताना",
+      "linkId": null
+    },
+    {
+      "english": "to exaggerate, to spice up a story",
+      "madiya_latin": "uvūrmīrayā vāṭīs veatānā",
+      "marathi": "तिखटमीठ टाकून सांगणे",
+      "madiya_dev": "उवूरमीरया वाटीस वेअताना",
+      "linkId": null
+    },
+    {
+      "english": "to have an eye on someone/something",
+      "madiya_latin": "koṃḍā maṃdānā",
+      "marathi": "डोळा असणे",
+      "madiya_dev": "कोंडा मंदाना",
+      "linkId": null
+    },
+    {
+      "english": "to have an eye on someone/something",
+      "madiya_latin": "koṃḍā kiyanā",
+      "marathi": "डोळा ठेवणे",
+      "madiya_dev": "कोंडा कियना",
+      "linkId": null
+    },
+    {
+      "english": "to implore, to beg, to plead",
+      "madiya_latin": "kayk (/kaykū) kālk aryānā",
+      "marathi": "हातापाया पडणे",
+      "madiya_dev": "कय्क (/कयकू) काल्क अरयाना",
+      "linkId": null
+    },
+    {
+      "english": "to make one’s mouth water/to drool",
+      "madiya_latin": "toḍḍītuk æɣ pesnā",
+      "marathi": "तोंडाला पाणी सुटणे",
+      "madiya_dev": "तोड्डीतुक अॅग़ पेसना",
+      "linkId": null
+    },
+    {
+      "english": "to make quick retorts constantly, to always have a quick comeback",
+      "madiya_latin": "pollotā pollo iynā",
+      "marathi": "आरेला कारे करणे,  शब्द खाली न पडू देणे",
+      "madiya_dev": "पोल्लोता पोल्लो इयना",
+      "linkId": null
+    },
+    {
+      "english": "to slog for someone/something.",
+      "madiya_latin": "nettūr vatīʔ kiyanā",
+      "marathi": "रक्त आटवणे",
+      "madiya_dev": "नेत्तूर वतीअ् कियना",
+      "linkId": null
+    },
+    {
+      "english": "to speak bluntly",
+      "madiya_latin": "paḍe vaḍaknā",
+      "marathi": "मनाला येईल ते बोलणे",
+      "madiya_dev": "पडे वडकना",
+      "linkId": 1582
+    },
+    {
+      "english": "to stand by someone (through thick and thin)",
+      "madiya_latin": "jīvātuk  jīvā  iynā",
+      "marathi": "जीवाला जीव देणे",
+      "madiya_dev": "जीवातुक जीवा इयना",
+      "linkId": 1292
+    },
+    {
+      "english": "to try to do two things simultaneously/ to try to get the benefit of two opportunities",
+      "madiya_latin": "reṃḍū oḍānagā kālkū vāṭnā",
+      "marathi": "दोन (होड्यांवर) डगरींवर पाय ठेवणे",
+      "madiya_dev": "रेंडू ओडानगा कालकू वाटना",
+      "linkId": null
+    },
+    {
+      "english": "You will come to know, when there’s a full moon./you will know the truth soon.",
+      "madiya_latin": "punām āsor puṃdākīn.",
+      "marathi": "पौर्णिमा आली की ओळखशील./ थोड्याच दिवसात  सत्य समजेल.",
+      "madiya_dev": "पुनाम आसोर पुंदाकीन.",
+      "linkId": null
+    }
+  ]
+}
